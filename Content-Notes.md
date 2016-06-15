@@ -89,14 +89,14 @@ Quality Index allows us the rate quality of the products / services as a separat
 * Environment friendliness?
 * Flexibility (under Quality?): phoneblocks vs. normal phones
 
-**Profit Oriented Economy**
+**Profit Oriented Economy**  
 Current Formula: Lower the cost, Maximize the Sales Price, Multiply it with Number of Sales
 try to make the visual of the formula (lowering cost - maximizing sales price * number of sales) and it needs to be extended
 
-**Burden of the Consumer**
+**Burden of the Consumer**  
 [A game that the user tries to find the correct organization - Shows the benefits of the organizations for a limited time, hide them and ask the user to find the best one?]
 
-**Quality?**
+**Quality?**  
 The consumers will vote for the importance of the parameter(s). The experts should measure the parameters and enter their results to the system. The system should make the distribution based on these inputs.
 
 Check Overview page + Wealth Economy docs in google docs
