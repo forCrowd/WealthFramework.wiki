@@ -1,5 +1,7 @@
 *** HOT ***
 
+* /development -> coni2k - contributing notes?
+
 * remove old initial_manual.cs
 * resourcePoolEditor.js - templateUrl: '/_system/js/app/directives/resourcePoolEditor/resourcePoolEditor.html?v=0.58.0b'
 
