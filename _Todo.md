@@ -1,6 +1,6 @@
 *** HOT ***
 
-* 360 reasons to destroy - https://t.co/BHdHwjfSfR
+* 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
 * expand('User' - brings all user info ?!?!?
 http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries
