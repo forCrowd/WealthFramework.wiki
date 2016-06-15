@@ -1,13 +1,5 @@
 *** HOT ***
 
-git rebase -i HEAD~3  
-git push origin --force  
-doesnt work with notepad++ ?  
-
-* short description for cmrp
-* content for editor? new content or new resourcepool - content in a content? or page as a new entity?
-* route update (_system/)
-* application manager - allows admin to update appSettings & restarts the app?
 * 360 reasons to destroy - https://t.co/BHdHwjfSfR
 
 * expand('User' - brings all user info ?!?!?
@@ -175,6 +167,7 @@ Or in some cases, it should do it automatically (like in resourcePoolEditor samp
 * New Features
 
 * Misc
+ * application manager - allows admin to update appSettings & restarts the app?
  * isAnonymous -> add as a guest role
  * permissions - instead of enableresourcepooladdition field to control whether user can enter userresourcepoolrate, handle it with permissions - if the user has a right to enter or not? same goes for FieldIndex ratings
  * Database performance: Suggests to create a separate username field with index http://blogs.msdn.com/b/webdev/archive/2015/02/11/improve-performance-by-optimizing-queries-for-asp-net-identity-and-other-membership-providers.aspx
