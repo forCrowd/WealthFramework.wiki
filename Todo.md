@@ -164,8 +164,6 @@ Or in some cases, it should do it automatically (like in resourcePoolEditor samp
  * http://www.asp.net/web-api/overview/testing-and-debugging/mocking-entity-framework-when-unit-testing-aspnet-web-api-2
  * dependecy injection necessary? - Autofac, Ninject, Unity or ? Check their websites - Check Asp.Net Identity as a sample
 
-* New Features
-
 * Misc
  * application manager - allows admin to update appSettings & restarts the app?
  * isAnonymous -> add as a guest role
