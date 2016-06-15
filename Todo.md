@@ -1,25 +1,14 @@
 *** HOT ***
 
-move documents to wiki? so don't have to worry about creating commits for minor changes?
-
-.github/ folder
-https://help.github.com/articles/helping-people-contribute-to-your-project/
-contributing.md
-issue.md
-pull request.md
-
-continues integration
-travis ci
-
-issue tracker
-zenhub
-waffle.io
+git rebase -i HEAD~3  
+git push origin --force  
+doesnt work with notepad++ ?  
 
 * short description for cmrp
 * content for editor? new content or new resourcepool - content in a content? or page as a new entity?
 * route update (_system/)
 * application manager - allows admin to update appSettings & restarts the app?
-* 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
+* 360 reasons to destroy - https://t.co/BHdHwjfSfR
 
 * expand('User' - brings all user info ?!?!?
 http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries
@@ -29,19 +18,27 @@ http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-qu
 
 * number of sales fix - item.numberOfSales / element.numberOfSales - Total Cost Index
 
-Low sales vs high sale case - is this correct?
-Org1 price 100 sales 5
-Org2 price 150 sales 100
-Org3 price 200 sales 100
-Org4 price 300 sales 5
-still Org1 gets the most?
+Low sales vs high sale case - is this correct?  
+* Org1 price 100 sales 5
+* Org2 price 150 sales 100
+* Org3 price 200 sales 100
+* Org4 price 300 sales 5
+* still Org1 gets the most?
 
 ---
-After Therion
-get backup of pubxml files (app.min.js addition to publish) and other files in gitignore + unsynced
+After Therion  
+get backup of pubxml files (app.min.js addition to publish) and other files in gitignore + unsynced  
 gpg keys? https://help.github.com/articles/checking-for-existing-gpg-keys/
 
 ---
+* Tech / Tools
+ * Typescript
+ * angular2
+ * Asp.Net Core
+ * OData v4
+ * Continues Integration - Travis CI? JetBrains?
+ * Issue tracker - zenhub, waffle.io
+
 * Busines Rules
  * possible error; if one child element will have 2 indexes, UI is not going to work correctly?
  * directincome type must use fixed value
