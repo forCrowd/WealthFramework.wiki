@@ -1,5 +1,8 @@
 *** HOT ***
 
+* remove old initial_manual.cs
+* resourcePoolEditor.js - templateUrl: '/_system/js/app/directives/resourcePoolEditor/resourcePoolEditor.html?v=0.58.0b'
+
 * 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
 * expand('User' - brings all user info ?!?!?
