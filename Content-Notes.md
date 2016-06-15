@@ -1,12 +1,11 @@
 **Articles**
 * formula calculation
-* capitalism is dead but why can't we get rid of it?
-* Antidote of capitalism?
-* Machine readable licenses
+* Capitalism is dead but why can't we get rid of it?
+* Antidote
+* Machine readable licenses?
 * organization.json
-* Difficulty of lying - Blue polar bear
-* Utopia: Students pick a github 'up-for-grabs' issue of facebook for in their lessons - link that goes to ... and donation message
 * TEDs
+* Difficulty of lying - Blue polar bear
 * http://www.ted.com/talks/audrey_choi_how_to_make_a_profit_while_making_a_difference - not very strong but..
 * Review google docs
 * Candy crush revenue
