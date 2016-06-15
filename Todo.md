@@ -23,13 +23,13 @@ get backup of pubxml files (app.min.js addition to publish) and other files in g
 gpg keys? https://help.github.com/articles/checking-for-existing-gpg-keys/
 
 ---
-* Tech / Tools
+* Major Updates
+ * New UI - admin
  * Typescript
  * angular2
  * Asp.Net Core
  * OData v4
  * Continues Integration - Travis CI? JetBrains?
- * Issue tracker - zenhub, waffle.io
 
 * Busines Rules
  * possible error; if one child element will have 2 indexes, UI is not going to work correctly?
@@ -219,6 +219,7 @@ multiplier - n/a
 result of datetime (ticks) index is bit useless? need reference a start or end date as a reference?
 
 * 3rd party - Check & Review Later
+ * Issue tracker - zenhub, waffle.io
  * google search console - sitemap
  * breeze save error extension http://breeze.github.io/doc-breeze-labs/save-error-extensions.html
  * breeze metadata helper http://breeze.github.io/doc-breeze-labs/metadata-helper.html
