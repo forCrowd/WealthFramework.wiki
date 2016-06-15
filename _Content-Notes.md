@@ -1,5 +1,5 @@
 **Articles**
-* formula calculation
+* Formula calculation
 * Capitalism is dead but why can't we get rid of it?
 * Antidote
 * Machine readable licenses?
