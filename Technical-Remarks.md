@@ -3,6 +3,7 @@ Remarks about the project, external libraries etc.
 * ng-show / if: if it will be on/off frequently (and takes time to render), use show
 if it will be drawn once based on a certain condition and probably it will not change its state, use if?
 * aspnet 5: It seems it's not ready or at least not easy to publish at the moment / coni2k - 28 Jan. '16
+ * also smarterasp.net doesn't support it yet - coni2k - Jun. '16
 * webApi auth: Cookieauth was necessary to use browser to reach auth pages - elmah.axd for instance and /api/..
 * google analytics: Apparently ignoring localhost + test filters only works for future visits?
 * source-map: original position name & column props are null
