@@ -5,7 +5,7 @@ if it will be drawn once based on a certain condition and probably it will not c
 * aspnet 5: It seems it's not ready or at least not easy to publish at the moment / coni2k - 28 Jan. '16
  * also smarterasp.net doesn't support it yet - coni2k - Jun. '16
 * webApi auth: Cookieauth was necessary to use browser to reach auth pages - elmah.axd for instance and /api/..
-* google analytics: Apparently ignoring localhost + test filters only works for future visits?
+* google analytics: Apparently 'ignoring localhost + test filters' only works for future visits?
 * source-map: original position name & column props are null
 * server-side controller: return Ok(string.Empty); With just Ok(), it return the response with no content-type. Apparetnly Firefox default for no content-type is xml and logs 'no element found' message on console.
 * client-side entities: set initial values (userElementSet[] etc.) to prevent !== 'undefined' checks! - breeze doens't allow this
