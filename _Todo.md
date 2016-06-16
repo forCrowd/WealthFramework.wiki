@@ -1,5 +1,7 @@
 *** HOT ***
 
+* readme update - vs2015
+
 * /development -> coni2k - contributing notes?
 
 * remove old initial_manual.cs
