@@ -40,6 +40,6 @@ If you right click it and click Show All Applications, you should see both ngCli
 [[Images/Getting-Started/Step7.png]]
 
 * Navigate to home page of ngClient application with your browser  
-http://localhost:15002/
+[http://localhost:15002/](http://localhost:15002/)
 
 [[Images/Getting-Started/Step8.png]]
