@@ -17,5 +17,8 @@ SS4
 * Set startup projects: Go to Solution Explorer - WealthEconomy - Right click & Properties - Common Properties - Startup Project tab. Choose 'Multiple startup projects' option and in the list, set ngClient & WebApi projects to 'Start'.  
 SS5
 * Set Start Actions (Optional): Go to Solution Explorer - ngClient - Right click & Properties - Web tab. Choose 'Don't open a page. Wait for a request from an external application.' in 'Start Action' block. Apply same action to WebApi project as well. If you skip this step, it will keep opening two pages each time you run the application.
+SS6
 * Run the application by Debug - Start Without Debugging.
+SS7
 * Navigate to [http://localhost:15002/](http://localhost:15002/) with your browser
+SS8
