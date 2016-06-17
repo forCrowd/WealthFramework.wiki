@@ -1,10 +1,10 @@
 * alpha team
-* gitter
-* slack?
 * social network - BTF
 * personal dev network https://www.facebook.com/lists/10151319136553665
 
 chats/forums  
+* gitter
+* slack?
 * stackoverflow?
 * https://webchat.freenode.net/
 * https://news.ycombinator.com/
