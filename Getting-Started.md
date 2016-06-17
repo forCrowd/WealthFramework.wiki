@@ -5,7 +5,7 @@ https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
 https://nodejs.org/en/download/
 * Download and install Github Desktop  
 https://desktop.github.com/
-* Download the project from our Github page  
+* Clone the project from its Github page  
 https://github.com/forCrowd/WealthEconomy  
 SS1
 * Open solution file with Visual Studio  
