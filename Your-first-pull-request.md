@@ -2,7 +2,7 @@ This is a little bit fun attempt to let you make your first pull request to our 
 
 In our application, we created a contributors page that you can simply add your name and your details if you like.
 
-In order to continue, first follow the steps in Getting Started page and make the project ready in your computer.
+In order to continue, first follow the steps in Getting Started page and make the project ready in your computer.  
 [[Getting Started]]
 
 * After completing these steps, go to Contributors page and see the page your going to edit.  
