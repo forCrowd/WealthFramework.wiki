@@ -55,6 +55,7 @@ My perfect README contains the following:
 * https://www.citizensbank.com/
 * live broadcast? younow? haai? https://www.livecoding.tv/
 * https://opencollective.com/yeoman
+* https://github.com/nayafia/lemonade-stand
 
 ***
 * grants
