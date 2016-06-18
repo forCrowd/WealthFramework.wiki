@@ -21,7 +21,7 @@ articles
 * https://appear.in/
 
 contributers
-* freecodecamp nonprofits
+* freecodecamp nonprofits https://www.freecodecamp.com/nonprofits-form
 * yourfirstpr (pull request)
 * upforgrabs - first timer only http://up-for-grabs.net/#/
 
