@@ -42,6 +42,10 @@ If you right click it and click Show All Applications, you should see both ngCli
 * Navigate to home page of ngClient application with your browser  
 [http://localhost:15002/](http://localhost:15002/)
 
+![Alt attribute text Here](Images/Getting-Started/Step8.png)
+[![Alt attribute text Here](Images/Getting-Started/Step8.png)](http://Yoursite.com)
+[![Alt attribute text Here](Images/Getting-Started/Step8.png)](Images/Getting-Started/Step8.png)
+
 [[Images/Getting-Started/Step8.png]](Images/Getting-Started/Step8.png)
 [[Images/Getting-Started/Step8.png]]([Images/Getting-Started/Step8.png])
 [[Images/Getting-Started/Step8.png]]([[Images/Getting-Started/Step8.png]])
