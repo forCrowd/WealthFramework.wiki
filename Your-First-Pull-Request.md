@@ -5,7 +5,7 @@ In our application, we created a 'Contributors' page. With this quick tutorial, 
 * In order to continue, first follow the steps in 'Getting Started' page and make the project ready on your computer.  
 [[Getting Started]]
 
-* After completing 'Getting Started' step, open 'Contributors' page in your browser and see it before you edit.
+* Open and see 'Contributors' page in your browser before you edit.
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
 
 [![Step 1](Images/Your-First-Pull-Request/Step1.png?v=1)](Images/Your-First-Pull-Request/Step1.png?v=1)
