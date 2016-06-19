@@ -1,11 +1,11 @@
 This is a bit experimental and fun attempt to help you getting familiar with our project and make your first pull request to our project.
 
-In our application, we created a contributors page. With this quick tutorial, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request.
+In our application, we created a 'Contributors' page. With this quick tutorial, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request.
 
-* In order to continue, first follow the steps in Getting Started page and make the project ready in your computer.  
+* In order to continue, first follow the steps in 'Getting Started' page and make the project ready in your computer.  
 [[Getting Started]]
 
-* After completing 'Getting Started' step, go to Contributors page and see the page that you are going to edit.  
+* After completing 'Getting Started' step, go to 'Contributors' page and see the page that you are going to edit.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
 
 [![Step 1](Images/Your-First-Pull-Request/Step1.png?v=1)](Images/Your-First-Pull-Request/Step1.png?v=1)
@@ -32,7 +32,7 @@ http://fontawesome.io/icons/
 
 * After completing your changes, open Solution Explorer - 6. Solution Items - SolutionItems\Documents\CHANGELOG.md file.
 
-* Add a new version line by increasing the middle number by one. Under it, add 'New contributor: [your name or your nickname].
+* Add a new version line by increasing the middle number by one. Under it, add 'New contributor: [your name or your nickname]'.
 
 [![Step 5](Images/Your-First-Pull-Request/Step5.png?v=1)](Images/Your-First-Pull-Request/Step5.png?v=1)
 
@@ -40,7 +40,7 @@ http://fontawesome.io/icons/
 
 [![Step 6](Images/Your-First-Pull-Request/Step6.png?v=1)](Images/Your-First-Pull-Request/Step6.png?v=1)
 
-* Click 'Pull Request'. Change your target branch to 'forCrowd/publish' from dropdown. Enter the same version number into 'Title' textbox. Click 'Send Pull Request'. Horraay, you sent your first pull request!
+* Click 'Pull Request'. Change your target branch to 'forCrowd/publish' from dropdown. Enter the same version number into 'Title' textbox and click 'Send Pull Request'. Hooray, you sent your first pull request!
 
 [![Step 7](Images/Your-First-Pull-Request/Step7.png?v=1)](Images/Your-First-Pull-Request/Step7.png?v=1)
 
