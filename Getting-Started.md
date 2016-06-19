@@ -47,3 +47,5 @@ If you right click it and click Show All Applications, you should see both ngCli
 [http://localhost:15002/](http://localhost:15002/)
 
 [![Step 9](Images/Getting-Started/Step9.png?v=2)](Images/Getting-Started/Step9.png?v=2)
+
+Please feel free to contact us for issues, questions or suggestions.
