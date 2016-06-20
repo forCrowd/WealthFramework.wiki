@@ -33,8 +33,7 @@ https://github.com/forCrowd/WealthEconomy
 
 [![Step 4](Images/Getting-Started/Step4.png?v=1)](Images/Getting-Started/Step4.png?v=1)
 
-* Build the solution. This time it will start restoring **nuget** packages, again wait for all packages to be downloaded.
- * Click **Build** - **Build Solution** on the menu
+* Build the solution by clicking **Build** - **Build Solution** on the menu. This time it will start restoring **nuget** packages, again wait for all packages to be downloaded.
 
 [![Step 5](Images/Getting-Started/Step5.png?v=1)](Images/Getting-Started/Step5.png?v=1)
 
