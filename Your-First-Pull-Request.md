@@ -33,7 +33,7 @@ http://fontawesome.io/icons/
 
 * After completing your changes, open Solution Explorer - 6. Solution Items - SolutionItems\Documents\CHANGELOG.md file.
 
-* Add a new version line by increasing the middle number by one. Under it, add 'New contributor: [your name or your nickname]'.
+* Add a new version line by increasing the middle number by one and making the last number zero (e.g. 0.59.0 or 0.59.1 will become 0.60.0). Under it, add a new line: 'New contributor: [your name or your nickname]'.
 
 [![Step 5](Images/Your-First-Pull-Request/Step5.png?v=1)](Images/Your-First-Pull-Request/Step5.png?v=1)
 
