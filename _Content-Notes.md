@@ -1,3 +1,5 @@
+[[_Internal]]
+
 **Articles**
 * Formula calculation
 * Capitalism is dead but why can't we get rid of it?
