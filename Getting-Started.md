@@ -1,4 +1,4 @@
-In order to run this project on a Windows operating system, follow these steps (click on the images to enlarge them):
+In order to run this project on a **Windows** operating system, follow these steps (click on the images to enlarge them):
 
 * Download and install **Visual Studio 2015 Community Edition**  
 https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
