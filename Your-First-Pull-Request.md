@@ -10,7 +10,7 @@ In our application, we created a 'Contributors' page. With this quick tutorial, 
 
 [![Step 1](Images/Your-First-Pull-Request/Step1.png?v=1)](Images/Your-First-Pull-Request/Step1.png?v=1)
 
-* In Visual Studio open Solution Explorer - 1. Presentation Layer - ngClient\\_system\content\contributors.html file.
+* In Visual Studio open Solution Explorer - 1. Presentation Layer - ngClient\\_system\views\content\contributors.html file.
 
 [![Step 2](Images/Your-First-Pull-Request/Step2.png?v=1)](Images/Your-First-Pull-Request/Step2.png?v=1)
 
