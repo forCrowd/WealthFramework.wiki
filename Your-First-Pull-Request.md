@@ -45,12 +45,11 @@ http://fontawesome.io/icons/
 
 [![Step 7](Images/Your-First-Pull-Request/Step7.png?v=1)](Images/Your-First-Pull-Request/Step7.png?v=1)
 
-*  Hooray, you sent your first pull request! When we get your request, we will contact you through your 'Pull Request' page after having a quick meeting (1).
+* Hooray, you sent your first pull request! When we get your request, we will gather for a quick meeting to review your changes and let you know our decision through your 'Pull Request' page.
 
-[![Step 8](Images/Your-First-Pull-Request/Step8.png?v=1)](Images/Your-First-Pull-Request/Step8.png?v=1)
+[![Step 8](Images/Your-First-Pull-Request/Step8.png?v=1)](Images/Your-First-Pull-Request/Step8.png?v=1)  
+_Photo by [One Wiki to Rule Them All](http://lotr.wikia.com/wiki/Ents) / CC BY-SA_
 
 * If your changes are okay, they will be published to our website with the next update.
 
 Hope you enjoyed our quick trip. Please feel free to contact us for issues, questions or suggestions.
-
-(1) Photo by [One Wiki to Rule Them All](http://lotr.wikia.com/wiki/Ents) / CC BY-SA
