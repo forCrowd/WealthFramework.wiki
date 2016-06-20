@@ -2,10 +2,7 @@
 
 * readme update - vs2015
 
-* /development -> coni2k - contributing notes?
-
-* remove old initial_manual.cs
-* resourcePoolEditor.js - templateUrl: '/_system/js/app/directives/resourcePoolEditor/resourcePoolEditor.html?v=0.58.0b'
+* coni2k vs SH
 
 * 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
