@@ -63,6 +63,6 @@ https://github.com/forCrowd/WealthEconomy
 
 [![Step 11](Images/Getting-Started/Step11.png?v=3)](Images/Getting-Started/Step11.png?v=3)
 
-Installation is now complete, you can play around with our project on your computer.
+Setup is now complete, you can play around with our project on your computer.
 
 Please feel free to contact us for issues, questions or suggestions.
