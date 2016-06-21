@@ -3,10 +3,12 @@ This is a bit experimental and fun attempt to help you getting familiar with our
 In our application, we created a **Contributors** page.  
 https://wealth.forcrowd.org/_system/content/contributors
 
-With this tutorial, by using **Visual Studio** and **Github Desktop**, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request (click on the images to enlarge them):
+With this tutorial, by using **Visual Studio** and **Github Desktop**, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request.
 
-In order to continue, you need to complete **Getting Started** page and make the project ready on your computer.  
+Before starting to this tutorial, you need to complete **Getting Started** page and make the project ready on your computer.  
 [[Getting Started]]
+
+Here are steps for your first pull request (click on the images to enlarge them):
 
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
@@ -19,17 +21,17 @@ In order to continue, you need to complete **Getting Started** page and make the
  * Double click on **contributors.html**.
  * Copy sample **tr** block.
  * Paste it between last **tr** and **tbody** in the table.
- * Edit this new row with your own details:
- * **Your name & nickname**
- * **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?
- * **Skills (Optional)**: What would be your top skills (max 5)?
- * **Experience (Optional)**: Years of experience in your area?
- * **Contacts (Optional)**: Your contact details. Use Font Awesome icons for different websites.  
-http://fontawesome.io/icons/
- * **Joined on**: The date that you're making this contribution in **day**, **month**, **year** format with numeric values.
- * About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.
+ * Edit this new row with your own details (\*):  
+  . **Your name & nickname**  
+  . **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?  
+  . **Skills (Optional)**: What would be your top skills (max 5)?  
+  . **Experience (Optional)**: How many years of experience do you have in your area?  
+  . **Contacts (Optional)**: Add your contact details, each item as a separate `li` element (max 5). Use [Font Awesome](http://fontawesome.io/icons/) for different icons.  
+  . **Joined on**: The date that you're making this contribution in **day**, **month**, **year** format with numeric values.
  * Click **Save** icon on the menu to save your changes.
-
+ 
+\* About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.  
+ 
 [![Step 2](../Images/Your-First-Pull-Request/Step2.png?v=3)](../Images/Your-First-Pull-Request/Step2.png?v=3)
 
 * 3/6) Refresh your browser to see your changes.  
