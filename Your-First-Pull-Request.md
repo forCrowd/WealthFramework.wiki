@@ -1,6 +1,6 @@
 This is a bit experimental and fun attempt to help you getting familiar with our project and make your first pull request.
 
-In our application, we created a **Contributors** page. With this quick tutorial, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request.
+In our application, we created a **Contributors** page. With this tutorial, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request (click on the images to enlarge them):
 
 * 1/7) In order to continue, first follow the steps in **Getting Started** page and make the project ready on your computer.  
 [[Getting Started]]
