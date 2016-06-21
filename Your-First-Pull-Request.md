@@ -1,4 +1,4 @@
-This is a bit experimental and fun attempt to help you getting familiar with our project and make your first pull request.
+This is a bit experimental and fun attempt to help you to get familiar with our project and make your first pull request.
 
 In our application, we created a **Contributors** page.  
 https://wealth.forcrowd.org/_system/content/contributors
