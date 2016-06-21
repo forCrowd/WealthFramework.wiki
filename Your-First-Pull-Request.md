@@ -1,20 +1,23 @@
 This is a bit experimental and fun attempt to help you getting familiar with our project and make your first pull request.
 
-In our application, we created a **Contributors** page. With this tutorial, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request (click on the images to enlarge them):
+In our application, we created a **Contributors** page.  
+https://wealth.forcrowd.org/_system/content/contributors
 
-* 1/7) In order to continue, first follow the steps in **Getting Started** page and make the project ready on your computer.  
+With this tutorial, by using **Visual Studio** and **Github Desktop**, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request (click on the images to enlarge them):
+
+In order to continue, you need to complete **Getting Started** page and make the project ready on your computer.  
 [[Getting Started]]
 
-* 2/7) Open and see **Contributors** page in your browser before you edit.  
+* 1/6) Open and see **Contributors** page in your browser before you edit.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
 
-[![Step 2](Images/Your-First-Pull-Request/Step2.png?v=2)](Images/Your-First-Pull-Request/Step2.png?v=2)
+[![Step 1](../Images/Your-First-Pull-Request/Step1.png?v=3)](../Images/Your-First-Pull-Request/Step1.png?v=3)  
 
-* 3/7) In **Visual Studio** open and update **contributors.html** file.
+* 2/6) In **Visual Studio** open and update **contributors.html** file.
  * Click **View** - **Solution Explorer** on the menu.
  * Type **contributors.html** into **Search textbox**.
  * Double click on **contributors.html**.
- * Copy sample **tr** block in the beginning of the file.
+ * Copy sample **tr** block.
  * Paste it between last **tr** and **tbody** in the table.
  * Edit this new row with your own details:
  * **Your name & nickname**
@@ -27,14 +30,14 @@ http://fontawesome.io/icons/
  * About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.
  * Click **Save** icon on the menu to save your changes.
 
-[![Step 3](Images/Your-First-Pull-Request/Step3.png?v=2)](Images/Your-First-Pull-Request/Step3.png?v=2)
+[![Step 2](../Images/Your-First-Pull-Request/Step2.png?v=3)](../Images/Your-First-Pull-Request/Step2.png?v=3)
 
-* 4/7) Refresh your browser to see your changes.  
+* 3/6) Refresh your browser to see your changes.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
 
-[![Step 4](Images/Your-First-Pull-Request/Step4.png?v=2)](Images/Your-First-Pull-Request/Step4.png?v=2)
+[![Step 3](../Images/Your-First-Pull-Request/Step3.png?v=3)](../Images/Your-First-Pull-Request/Step3.png?v=3)
 
-* 5/7) Open and update **CHANGELOG.md** file.
+* 4/6) Open and update **CHANGELOG.md** file.
  * In **Solution Explorer**, type **CHANGELOG.md** into **Search textbox**.
  * Determine **new version number**:  
    . See **last version number** in the file.  
@@ -51,23 +54,23 @@ For example: **0.59.0** becomes **0.60.0**, or again **0.59.1** becomes **0.60.0
 
 ```
 
-[![Step 5](Images/Your-First-Pull-Request/Step5.png?v=2)](Images/Your-First-Pull-Request/Step5.png?v=2)
+[![Step 4](../Images/Your-First-Pull-Request/Step4.png?v=3)](../Images/Your-First-Pull-Request/Step4.png?v=3)
 
-* 6/7) In **Github Desktop**, **Commit** your changes and **Sync**.
+* 5/6) In **Github Desktop**, **Commit** your changes and **Sync**.
  * Go to **Changes** tab.
  * Fill **Summary** textbox with **new version number**.
  * Click **Commit to Master**.
  * Click **Sync**.
 
-[![Step 6](Images/Your-First-Pull-Request/Step6.png?v=2)](Images/Your-First-Pull-Request/Step6.png?v=2)
+[![Step 5](../Images/Your-First-Pull-Request/Step5.png?v=3)](../Images/Your-First-Pull-Request/Step5.png?v=3)
 
-* 7/7) Send your changes as a **Pull Request**.
+* 6/6) Send your changes as a **Pull Request**.
  * Click **Pull Request**.
  * Change your target branch to **forCrowd/publish** from dropdown.
  * Enter **new version number** into **Title** textbox.
  * Click **Send Pull Request**.
 
-[![Step 7](Images/Your-First-Pull-Request/Step7.png?v=2)](Images/Your-First-Pull-Request/Step7.png?v=2)
+[![Step 6](../Images/Your-First-Pull-Request/Step6.png?v=3)](../Images/Your-First-Pull-Request/Step6.png?v=3)
 
 Hooray, you sent your first pull request!
 
