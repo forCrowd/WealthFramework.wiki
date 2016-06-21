@@ -8,7 +8,7 @@ With this tutorial, by using **Visual Studio** and **Github Desktop**, you can a
 Before starting to this tutorial, you need to complete **Getting Started** page and make the project ready on your computer.  
 [[Getting Started]]
 
-Here are steps for your first pull request (click on the images to enlarge them):
+Here are the steps for your first pull request (click on the images to enlarge them):
 
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
