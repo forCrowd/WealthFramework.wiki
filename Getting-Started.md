@@ -59,7 +59,7 @@ https://github.com/forCrowd/WealthEconomy
 
 [![Step 10](Images/Getting-Started/Step10.png?v=3)](Images/Getting-Started/Step10.png?v=3)
 
-* 11/11) Open **ngClient** application in your browser by navigating to the following link  
+* 11/11) Open **ngClient** application in your browser by navigating to the following link:  
 [http://localhost:15002/](http://localhost:15002/)
 
 [![Step 11](Images/Getting-Started/Step11.png?v=3)](Images/Getting-Started/Step11.png?v=3)
