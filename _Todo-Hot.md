@@ -1,10 +1,14 @@
 [[_Internal]]
 
 test new npm case on a new computer  
-update readme.md  
-contributors page intro  
+readme.md - ok?  
+contributors page intro - medium link  
++  
+If you have a question or an issue, please feel free to contact us...?
 
-twitter: Our attempt for @yourfirstpr: contributors page.
+twitter: Our attempt for @yourfirstpr + first timer only + bitesize: contributors page.
+
+create the issue both on ours + yourfirstpr
 
 ***
 your first pr  
