@@ -1,6 +1,7 @@
 [[_Internal]]
 
 update this..
+https://github.com/MunGell/awesome-for-beginners
 
 test new npm case on a new computer  
 readme.md - ok?  
