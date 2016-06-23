@@ -1,4 +1,4 @@
-This is a bit experimental and fun attempt to help you to get familiar with our project and make your first pull request.
+This is an experimental attempt to help you to get familiar with our project and make your first pull request.
 
 In our application, we created a **Contributors** page.  
 https://wealth.forcrowd.org/_system/content/contributors
@@ -13,7 +13,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
 
-[![Step 1](Images/Your-First-Pull-Request/Step1.png?v=3)](Images/Your-First-Pull-Request/Step1.png?v=3)  
+[![Step 1](Images/First-Mission-Contributors-Page/Step1.png?v=3)](Images/First-Mission-Contributors-Page/Step1.png?v=3)  
 
 * 2/6) In **Visual Studio** open and update **contributors.html** file.
  * Click **View** - **Solution Explorer** on the menu.
@@ -32,12 +32,12 @@ Here are the steps for your first pull request (click on the images to enlarge t
  
 \* About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.  
  
-[![Step 2](Images/Your-First-Pull-Request/Step2.png?v=3)](Images/Your-First-Pull-Request/Step2.png?v=3)
+[![Step 2](Images/First-Mission-Contributors-Page/Step2.png?v=3)](Images/First-Mission-Contributors-Page/Step2.png?v=3)
 
 * 3/6) Refresh your browser to see your changes.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
 
-[![Step 3](Images/Your-First-Pull-Request/Step3.png?v=3)](Images/Your-First-Pull-Request/Step3.png?v=3)
+[![Step 3](Images/First-Mission-Contributors-Page/Step3.png?v=3)](Images/First-Mission-Contributors-Page/Step3.png?v=3)
 
 * 4/6) Open and update **CHANGELOG.md** file.
  * In **Solution Explorer**, type **CHANGELOG.md** into **Search textbox**.
@@ -56,7 +56,7 @@ For example: **0.59.0** becomes **0.60.0**, or again **0.59.1** becomes **0.60.0
 
 ```
 
-[![Step 4](Images/Your-First-Pull-Request/Step4.png?v=3)](Images/Your-First-Pull-Request/Step4.png?v=3)
+[![Step 4](Images/First-Mission-Contributors-Page/Step4.png?v=3)](Images/First-Mission-Contributors-Page/Step4.png?v=3)
 
 * 5/6) In **Github Desktop**, **Commit** your changes and **Sync**.
  * Go to **Changes** tab.
@@ -64,7 +64,7 @@ For example: **0.59.0** becomes **0.60.0**, or again **0.59.1** becomes **0.60.0
  * Click **Commit to Master**.
  * Click **Sync**.
 
-[![Step 5](Images/Your-First-Pull-Request/Step5.png?v=3)](Images/Your-First-Pull-Request/Step5.png?v=3)
+[![Step 5](Images/First-Mission-Contributors-Page/Step5.png?v=3)](Images/First-Mission-Contributors-Page/Step5.png?v=3)
 
 * 6/6) Send your changes as a **Pull Request**.
  * Click **Pull Request**.
@@ -72,7 +72,7 @@ For example: **0.59.0** becomes **0.60.0**, or again **0.59.1** becomes **0.60.0
  * Enter **new version number** into **Title** textbox.
  * Click **Send Pull Request**.
 
-[![Step 6](Images/Your-First-Pull-Request/Step6.png?v=3)](Images/Your-First-Pull-Request/Step6.png?v=3)
+[![Step 6](Images/First-Mission-Contributors-Page/Step6.png?v=3)](Images/First-Mission-Contributors-Page/Step6.png?v=3)
 
 Hooray, you sent your first pull request!
 
