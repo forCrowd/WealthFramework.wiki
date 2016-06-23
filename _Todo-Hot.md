@@ -1,5 +1,7 @@
 [[_Internal]]
 
+update this..
+
 test new npm case on a new computer  
 readme.md - ok?  
 contributors page intro - medium link  
