@@ -1,7 +1,7 @@
 [[_Internal]]
 
-update this by adding links
-https://github.com/MunGell/awesome-for-beginners
+update this by adding links  
+https://github.com/MunGell/awesome-for-beginners  
 https://github.com/search?utf8=%E2%9C%93&q=is%3Aopen+label%3Ayour-first-pr&type=Issues&ref=searchresults
 
 test new npm case on a new computer  
