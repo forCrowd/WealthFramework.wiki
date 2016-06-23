@@ -1,12 +1,20 @@
-This is an experimental attempt to help you to get familiar with our project and make your first pull request.
+This is an experimental attempt to help you to get familiar with our project and make [your first pull request](https://yourfirstpr.github.io/).
 
-In our application, we created a **Contributors** page.  
-https://wealth.forcrowd.org/_system/content/contributors
+We created a page on our website that lists our [contributors](https://wealth.forcrowd.org/_system/content/contributors).
 
-With this tutorial, by using **Visual Studio** and **Github Desktop**, you can add your name and some optional details about yourself to this page and send these changes to us as a pull request.
+Your mission dear potential contributor, should you choose to accept it, is to fork our project, update this html page by adding your name and some optional details and send it to us as a pull request.
 
-Before starting to this tutorial, you need to complete **Getting Started** page and make the project ready on your computer.  
+After reviewing it, we will publish your changes to our website with the next update and your mission will be completed.
+
+Before starting to this one, you need to complete **Getting Started** tutorial and make the project ready on your computer.  
 [[Getting Started]]
+
+Please note that tutorials only cover **Windows**, **Visual Studio** and **Github Desktop** scenario at the moment.
+
+If you wonder why we are not using an actual task, please read our article on Medium.  
+[First Mission: Contributors Page]()
+
+***
 
 Here are the steps for your first pull request (click on the images to enlarge them):
 
@@ -76,8 +84,8 @@ For example: **0.59.0** becomes **0.60.0**, or again **0.59.1** becomes **0.60.0
 
 Hooray, you sent your first pull request!
 
-After reviewing your changes, we will contact you back through your **Pull Request** page. If everything is okay, they will be published to our website with the next update.
+After reviewing your changes, we will contact you back through your **Pull Request** page. As mentioned earlier, if everything is okay, they will be published to our website with the next update.
 
 Hope you enjoyed our quick tutorial.
 
-Please feel free to contact us for issues, questions or suggestions.
+Please feel free to contact us for issues, suggestions or for new missions.
