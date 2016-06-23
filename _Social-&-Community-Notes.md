@@ -39,6 +39,7 @@ contributing etc
 code of conduct  
 * http://contributor-covenant.org/
 * http://www.ashedryden.com/blog/codes-of-conduct-101-faq
+* http://hood.ie/code-of-conduct
 
 My perfect README contains the following:  
 *     Project Title
