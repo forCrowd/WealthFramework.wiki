@@ -2,7 +2,8 @@
 
 *** HOT ***
 
-* readme update - vs2015
+* update this item  
+https://github.com/forCrowd/WealthEconomy/issues/79
 
 * coni2k vs SH
 
