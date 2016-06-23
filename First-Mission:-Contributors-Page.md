@@ -88,4 +88,4 @@ After reviewing your changes, we will contact you back through your **Pull Reque
 
 Hope you enjoyed our quick tutorial.
 
-Please feel free to contact us for issues, suggestions or for new missions.
+Please feel free to contact us for issues, suggestions or new missions.
