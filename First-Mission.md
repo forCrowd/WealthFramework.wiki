@@ -12,7 +12,7 @@ Before starting to this one, you need to complete **Getting Started** tutorial a
 Please note that tutorials only cover **Windows**, **Visual Studio** and **Github Desktop** scenario at the moment.
 
 If you wonder why we are not using an actual task, please read our article on Medium.  
-[First Mission: Contributors Page]()
+[First Mission: Contributors Page](https://medium.com/@forCrowd/first-mission-contributors-page-df24e6e70705#.60d0cwlo4)
 
 ***
 
