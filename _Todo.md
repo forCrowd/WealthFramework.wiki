@@ -2,9 +2,6 @@
 
 *** HOT ***
 
-* update this item  
-https://github.com/forCrowd/WealthEconomy/issues/79
-
 * coni2k vs SH
 
 * 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
