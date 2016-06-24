@@ -109,6 +109,9 @@ try to make the visual of the formula (lowering cost - maximizing sales price * 
 **Quality?**  
 The consumers will vote for the importance of the parameter(s). The experts should measure the parameters and enter their results to the system. The system should make the distribution based on these inputs.
 
+Total Cost Index -> Total Cost of Ownership Index?  
+https://en.wikipedia.org/wiki/Total_cost_of_ownership
+
 Check Overview page + Wealth Economy docs in google docs
 
 ***
