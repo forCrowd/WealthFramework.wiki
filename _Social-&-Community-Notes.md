@@ -40,6 +40,7 @@ code of conduct
 * http://contributor-covenant.org/
 * http://www.ashedryden.com/blog/codes-of-conduct-101-faq
 * http://hood.ie/code-of-conduct
+* https://opensource.com/life/16/3/contributor-guidelines-template-and-tips?sc_cid=701600000011jJVAAY
 
 My perfect README contains the following:  
 *     Project Title
