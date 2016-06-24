@@ -1,5 +1,13 @@
 [[_Internal]]
 
+**Wiki**
+* Setup - Optional settings
+* Troubleshooting: what to check
+ * settings files
+ * database
+ * packages
+ * system tray
+
 **Articles**
 * Formula calculation
 * Capitalism is dead but why can't we get rid of it?
