@@ -60,6 +60,7 @@ My perfect README contains the following:
 * live broadcast? younow? haai? https://www.livecoding.tv/
 * https://opencollective.com/yeoman
 * https://github.com/nayafia/lemonade-stand
+* http://outercurve.org/whatwedo/
 
 ***
 * grants
