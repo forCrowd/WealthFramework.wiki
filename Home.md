@@ -1,6 +1,6 @@
 Welcome to the Wealth Economy wiki!
 
 - [[Getting Started]]
-- [[First Mission Contributors Page]]
+- [[First Mission]]
 - [[Troubleshooting]]
 - [[Technical Remarks]]
