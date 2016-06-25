@@ -44,6 +44,10 @@ Wealth Economy is a project that aims to calculate (measure) the organizations' 
 * http://foundry.mediumra.re/variant/builder.html
 * Gitter - ExhibitArts 19:47 If anyone needs a good logo for their non-profit project let me know.
 * https://learning.mozilla.org/web-literacy/
+* http://keenthemes.com/preview/metronic/
+* https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S
+* https://almsaeedstudio.com/preview
+* http://fezvrasta.github.io/bootstrap-material-design/#about
 
 ***
 differences between current & new  
