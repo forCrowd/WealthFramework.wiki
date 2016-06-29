@@ -1,6 +1,22 @@
 [[_Internal]]
 
-webapi.publish root?  
-smarterasp.net password change (islam.html)  
-1>Update the password to use a more stronger password.  
-2>Update the file permission from the file manager panel to control the file permission of your website files. For some folder which doesn't need write permission, you should update the file permission to read-only.
+coni2k vs SH
+
+360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
+
+expand('User' - brings all user info ?!?!? http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-queries
+
+UseFixedValue doesn't work at all! fix it! also check resourcePool.UseFixedResourcePoolRate case!
+
+number of sales fix - item.numberOfSales / element.numberOfSales - Total Cost Index
+
+Low sales vs high sale case - is this correct?
+
+Org1 price 100 sales 5
+Org2 price 150 sales 100
+Org3 price 200 sales 100
+Org4 price 300 sales 5
+still Org1 gets the most?
+After Therion
+get backup of pubxml files (app.min.js addition to publish) and other files in gitignore + unsynced
+gpg keys? https://help.github.com/articles/checking-for-existing-gpg-keys/
