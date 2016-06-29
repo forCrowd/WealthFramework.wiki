@@ -1,6 +1,7 @@
 [[_Internal]]
 
-Bug: Cannot read property 'userInteracted' of undefined at userInteracted https://wealth.forcrowd.org/_system/js/app/controllers/content/PriorityIndexController.js:33:0
+Bug: Cannot read property 'userInteracted' of undefined at userInteracted https://wealth.forcrowd.org/_system/js/app/controllers/content/PriorityIndexController.js:33:0  
+Is this happening because of timeout?
 
 coni2k vs SH
 
