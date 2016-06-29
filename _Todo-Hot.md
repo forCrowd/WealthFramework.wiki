@@ -3,9 +3,6 @@
 Bug: Cannot read property 'userInteracted' of undefined at userInteracted https://wealth.forcrowd.org/_system/js/app/controllers/content/PriorityIndexController.js:33:0  
 Is this happening because of timeout?
 
-gpg keys? https://help.github.com/articles/checking-for-existing-gpg-keys/
-seems okay, test it!
-
 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
 expand('User' - brings all user info ?!?!? http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-queries
