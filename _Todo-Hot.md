@@ -4,6 +4,7 @@ Bug: Cannot read property 'userInteracted' of undefined at userInteracted https:
 Is this happening because of timeout?
 
 gpg keys? https://help.github.com/articles/checking-for-existing-gpg-keys/
+seems okay, test it!
 
 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
