@@ -1,5 +1,7 @@
 [[_Internal]]
 
+Bug: Cannot read property 'userInteracted' of undefined at userInteracted https://wealth.forcrowd.org/_system/js/app/controllers/content/PriorityIndexController.js:33:0
+
 coni2k vs SH
 
 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
