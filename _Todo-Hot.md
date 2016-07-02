@@ -9,6 +9,8 @@ Bug: <error errorId="e41b18be-3a35-498b-973d-f2e14b90c30d" application="/LM/W3SV
  at forCrowd.WealthEconomy.BusinessObjects.UserQueryVisitor.Visit(DbScanExpression expression) in D:\Development\Projects\GitHub\forCrowd\WealthEconomy\BusinessObjects\UserQueryVisitor.cs:line 28
  at System.Data.Entity.Core.Common.CommandTrees.DbScanExpression.Accept[TResultType](DbExpressionVisitor`1 visitor)
 
+package.json - dependencies vs devDependencies - if ngClient will become a package, which packages are necessary to use it, put them in 'dep', which ones are required to for dev, put them in 'dev'.
+
 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
 expand('User' - brings all user info ?!?!? http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-queries
