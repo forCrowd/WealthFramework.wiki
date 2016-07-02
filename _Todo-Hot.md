@@ -2,14 +2,27 @@
 
 continue with typescript + angular 1.x?
 
+typescript + gulp works  
+check typescript2 solution D:\Development\Projects\Temp\TypeScriptTest2  
+gulpfile.js + tsconfig.json  
+https://www.typescriptlang.org/docs/handbook/gulp.html  
+
+* https://www.typescriptlang.org/docs/handbook/asp-net-4.html
+* https://code.visualstudio.com/Docs/languages/typescript
+* http://www.dotnetcurry.com/angularjs/1016/angularjs-typescript-single-page-apps-spa
+* http://www.developerhandbook.com/typescript/writing-angularjs-1-x-with-typescript/
+* https://github.com/tastejs/todomvc/tree/gh-pages/examples/typescript-angular
+
+***
+
+package.json - dependencies vs devDependencies - if ngClient will become a package, which packages are necessary to use it, put them in 'dep', which ones are required to for dev, put them in 'dev'.
+
 Bug: Cannot read property 'userInteracted' of undefined at userInteracted https://wealth.forcrowd.org/_system/js/app/controllers/content/PriorityIndexController.js:33:0  
 Is this happening because of timeout?
 
 Bug: <error errorId="e41b18be-3a35-498b-973d-f2e14b90c30d" application="/LM/W3SVC/1026774205/ROOT" host="WIN5129" type="System.Security.SecurityException" message="Unauthenticated access" source="forCrowd.WealthEconomy.BusinessObjects" detail="System.Web.HttpUnhandledException (0x80004005): Exception of type 'System.Web.HttpUnhandledException' was thrown. ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.Security.SecurityException: Unauthenticated access
  at forCrowd.WealthEconomy.BusinessObjects.UserQueryVisitor.Visit(DbScanExpression expression) in D:\Development\Projects\GitHub\forCrowd\WealthEconomy\BusinessObjects\UserQueryVisitor.cs:line 28
  at System.Data.Entity.Core.Common.CommandTrees.DbScanExpression.Accept[TResultType](DbExpressionVisitor`1 visitor)
-
-package.json - dependencies vs devDependencies - if ngClient will become a package, which packages are necessary to use it, put them in 'dep', which ones are required to for dev, put them in 'dev'.
 
 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
