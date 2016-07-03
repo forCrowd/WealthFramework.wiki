@@ -6,7 +6,9 @@ typescript + gulp works
 check typescript2 solution D:\Development\Projects\Temp\TypeScriptTest2  
 gulpfile.js + tsconfig.json  
 https://www.typescriptlang.org/docs/handbook/gulp.html  
-it should be able to convert ts to js + bundle + minify after opening the project
+it should be able to convert ts to js + bundle + minify after opening the project  
+typings?  
+resharper?  
 
 * https://www.typescriptlang.org/docs/handbook/asp-net-4.html
 * https://code.visualstudio.com/Docs/languages/typescript
