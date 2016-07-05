@@ -1,7 +1,8 @@
 [[_Internal]]
 
 exclude d.ts files  
-what to do with libs have no d.ts?
+what to do with libs have no d.ts?  
+jasmine tests?
 
 continue with typescript + angular 1.x?
 
