@@ -3,6 +3,7 @@
 exclude d.ts files  
 what to do with libs have no d.ts?  
 jasmine tests?
+breeze.d.ts -> adapter interface
 
 continue with typescript + angular 1.x?
 
