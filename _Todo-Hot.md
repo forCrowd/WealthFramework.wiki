@@ -1,5 +1,8 @@
 [[_Internal]]
 
+exclude d.ts files
+what to do with libs have no d.ts?
+
 continue with typescript + angular 1.x?
 
 typescript + gulp works  
