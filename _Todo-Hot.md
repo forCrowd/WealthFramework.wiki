@@ -4,6 +4,9 @@ compare js/app.js -> ts/app.js - looks good
 
 appSettings.js is still js?
 
+js -> app.min.js.map  
+ts -> app.js.map?
+
 exclude d.ts files  
 what to do with libs have no d.ts?  
 jasmine tests?
