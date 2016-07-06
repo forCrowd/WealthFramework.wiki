@@ -1,6 +1,8 @@
 [[_Internal]]
 
-compare js/app.js -> ts/app.js
+compare js/app.js -> ts/app.js - looks good  
+
+appSettings.js is still js?
 
 exclude d.ts files  
 what to do with libs have no d.ts?  
