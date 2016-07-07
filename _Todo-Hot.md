@@ -27,6 +27,12 @@ breeze.d.ts -> adapter interface
 
 _all.ts file?  
 
+how to work with sourcemap files in ts?  
+
+check these config settings  
+"noImplicitAny": false,
+"noEmitOnError": true,
+
 ***
 
 continue with typescript + angular 1.x?  
