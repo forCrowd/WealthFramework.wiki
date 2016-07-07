@@ -31,7 +31,8 @@ how to work with sourcemap files in ts?
 
 check these config settings  
 "noImplicitAny": false,  
-"noEmitOnError": true,
+"noEmitOnError": true,  
+https://www.typescriptlang.org/docs/handbook/compiler-options.html
 
 ***
 
