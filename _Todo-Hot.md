@@ -30,7 +30,7 @@ _all.ts file?
 how to work with sourcemap files in ts?  
 
 check these config settings  
-"noImplicitAny": false,
+"noImplicitAny": false,  
 "noEmitOnError": true,
 
 ***
