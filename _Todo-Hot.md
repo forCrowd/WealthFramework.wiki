@@ -25,9 +25,11 @@ what to do with libs have no d.ts?
 jasmine tests?
 breeze.d.ts -> adapter interface
 
-continue with typescript + angular 1.x?
+_all.ts file?  
 
 ***
+
+continue with typescript + angular 1.x?  
 
 typescript + gulp works  
 check typescript2 solution D:\Development\Projects\Temp\TypeScriptTest2  
