@@ -22,7 +22,7 @@ ts -> app.js.map?
 
 exclude d.ts files  
 what to do with libs have no d.ts?  
-jasmine tests?
+jasmine tests?  
 breeze.d.ts -> adapter interface
 
 _all.ts file?  
