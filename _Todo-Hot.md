@@ -1,5 +1,18 @@
 [[_Internal]]
 
+does tsd auto download?
+npm install tsd  
+tsd init  
+tsd install angular --save  
+
+typescriptApp.d.ts  
+gen-ts-refs: Adds all of your TypeScript file paths into a file named typescriptApp.d.ts. This file will be used to support code help in some editors as well as aid with compilation of TypeScript files.  
+ts-lint: Runs a “linting” task to ensure that your code follows specific guidelines defined in the tsline.js file.
+
+http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp
+
+***
+
 compare js/app.js -> ts/app.js - looks good  
 
 appSettings.js is still js?
@@ -14,6 +27,8 @@ breeze.d.ts -> adapter interface
 
 continue with typescript + angular 1.x?
 
+***
+
 typescript + gulp works  
 check typescript2 solution D:\Development\Projects\Temp\TypeScriptTest2  
 gulpfile.js + tsconfig.json  
@@ -21,6 +36,8 @@ https://www.typescriptlang.org/docs/handbook/gulp.html
 it should be able to convert ts to js + bundle + minify after opening the project  
 typings?  
 resharper?  
+
+***
 
 * https://www.typescriptlang.org/docs/handbook/asp-net-4.html
 * https://code.visualstudio.com/Docs/languages/typescript
