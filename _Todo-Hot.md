@@ -1,5 +1,8 @@
 [[_Internal]]
 
+continue with controller + resharper  
+resharper license is okay  
+
 does tsd auto download?
 npm install tsd  
 tsd init  
