@@ -60,6 +60,8 @@ resharper?
 
 ***
 
+resourcePoolEditor.js -> controller, controllerAs?  
+
 package.json - dependencies vs devDependencies - if ngClient will become a package, which packages are necessary to use it, put them in 'dep', which ones are required to for dev, put them in 'dev'.
 
 Bug: Cannot read property 'userInteracted' of undefined at userInteracted https://wealth.forcrowd.org/_system/js/app/controllers/content/PriorityIndexController.js:33:0  
