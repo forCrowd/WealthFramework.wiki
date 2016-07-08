@@ -1,5 +1,8 @@
 [[_Internal]]
 
+continue with entities  
+how to add UserResourcePool to angular? old system, or ts brings something new?  
+
 continue with controller + resharper  
 resharper license is okay  
 
