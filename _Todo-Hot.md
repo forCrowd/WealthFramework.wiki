@@ -12,7 +12,10 @@ typescriptApp.d.ts
 gen-ts-refs: Adds all of your TypeScript file paths into a file named typescriptApp.d.ts. This file will be used to support code help in some editors as well as aid with compilation of TypeScript files.  
 ts-lint: Runs a “linting” task to ensure that your code follows specific guidelines defined in the tsline.js file.
 
-http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp
+http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp  
+
+ts generics ?
+https://www.typescriptlang.org/docs/handbook/generics.html  
 
 ***
 
