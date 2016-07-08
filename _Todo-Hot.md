@@ -40,6 +40,8 @@ check these config settings
 "noEmitOnError": true,  
 https://www.typescriptlang.org/docs/handbook/compiler-options.html
 
+registrations inside or outside of module? difference?
+
 ***
 
 continue with typescript + angular 1.x?  
