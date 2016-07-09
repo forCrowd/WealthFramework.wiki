@@ -1,5 +1,7 @@
 [[_Internal]]
 
+update gitignore for new ts files - /ts/app.js
+
 continue with entities  
 how to add UserResourcePool to angular? old system, or ts brings something new?  
 
