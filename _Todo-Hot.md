@@ -47,6 +47,27 @@ https://www.typescriptlang.org/docs/handbook/compiler-options.html
 
 registrations inside or outside of module? difference?
 
+this works but only after defining controllers  
+//angular.module('main').controller(Controllers);  
+angular.module("tsAngularApp", []).controller(TypeScriptAndAngular.Controllers).directive(TypeScriptAndAngular.Directives);}  
+
+***
+
+The http://definitelytyped.org site provides a Node.js module named tsd that can be used to install TypeScript type definition files that are used to provide enhanced code help in various editors. Install the tsd module globally by running the following command:  
+
+npm install tsd@next -g  
+
+Run the following command:  
+ 
+tsd init  
+
+Open the tsd.json file that is generated in the root of typescriptDemo and change the following properties to include “tools” in the path as shown next:  
+
+"path": "tools/typings",  
+"bundle": "tools/typings/tsd.d.ts"
+
+Let’s use tsd to install a TypeScript definition file for Angular (an angular.d.ts file) and update the tsd.json file with the Angular file details as well. Run the following command:
+
 ***
 
 continue with typescript + angular 1.x?  
