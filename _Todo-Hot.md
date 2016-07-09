@@ -67,6 +67,7 @@ resharper?
 * http://www.developerhandbook.com/typescript/writing-angularjs-1-x-with-typescript/
 * https://github.com/tastejs/todomvc/tree/gh-pages/examples/typescript-angular
 * http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp
+* https://johnpapa.net/typescriptpost4/
 
 ***
 
