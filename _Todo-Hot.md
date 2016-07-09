@@ -1,14 +1,41 @@
 [[_Internal]]
 
-update gitignore for new ts files - /ts/app.js
+* ts debugging + sourcemaps - js -> app.min.js.map | ts -> app.js.map?
 
-continue with entities  
-how to add UserResourcePool to angular? old system, or ts brings something new?  
+* gitignore - new ts files - /ts/app.js - d.ts files?
 
-continue with controller + resharper  
-resharper license is okay  
+* appSettings.js is still js?
 
-does tsd auto download?
+* jasmine tests?  
+
+* breeze.d.ts -> adapter interface
+
+* _all.ts file?  
+
+* resharper license is okay  
+
+* gulpfile.js + tsconfig.json https://www.typescriptlang.org/docs/handbook/gulp.html  
+
+* what to do with libs have no d.ts?  
+
+* ts generics - https://www.typescriptlang.org/docs/handbook/generics.html  
+
+* tsconfig
+
+"noImplicitAny": false,  
+"noEmitOnError": true,  
+https://www.typescriptlang.org/docs/handbook/compiler-options.html
+
+* registrations
+
+inside or outside of module? difference?
+
+this works but only after defining controllers  
+//angular.module('main').controller(Controllers);  
+angular.module("tsAngularApp", []).controller(TypeScriptAndAngular.Controllers).directive(TypeScriptAndAngular.Directives);}  
+
+* tsd
+does tsd auto download?  
 npm install tsd  
 tsd init  
 tsd install angular --save  
@@ -18,40 +45,6 @@ gen-ts-refs: Adds all of your TypeScript file paths into a file named typescript
 ts-lint: Runs a “linting” task to ensure that your code follows specific guidelines defined in the tsline.js file.
 
 http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp  
-
-ts generics ?
-https://www.typescriptlang.org/docs/handbook/generics.html  
-
-***
-
-compare js/app.js -> ts/app.js - looks good  
-
-appSettings.js is still js?
-
-js -> app.min.js.map  
-ts -> app.js.map?
-
-exclude d.ts files  
-what to do with libs have no d.ts?  
-jasmine tests?  
-breeze.d.ts -> adapter interface
-
-_all.ts file?  
-
-how to work with sourcemap files in ts?  
-
-check these config settings  
-"noImplicitAny": false,  
-"noEmitOnError": true,  
-https://www.typescriptlang.org/docs/handbook/compiler-options.html
-
-registrations inside or outside of module? difference?
-
-this works but only after defining controllers  
-//angular.module('main').controller(Controllers);  
-angular.module("tsAngularApp", []).controller(TypeScriptAndAngular.Controllers).directive(TypeScriptAndAngular.Directives);}  
-
-***
 
 The http://definitelytyped.org site provides a Node.js module named tsd that can be used to install TypeScript type definition files that are used to provide enhanced code help in various editors. Install the tsd module globally by running the following command:  
 
@@ -68,20 +61,16 @@ Open the tsd.json file that is generated in the root of typescriptDemo and chang
 
 Let’s use tsd to install a TypeScript definition file for Angular (an angular.d.ts file) and update the tsd.json file with the Angular file details as well. Run the following command:
 
-***
+* links
 
-continue with typescript + angular 1.x?  
-
-typescript + gulp works  
-check typescript2 solution D:\Development\Projects\Temp\TypeScriptTest2  
-gulpfile.js + tsconfig.json  
-https://www.typescriptlang.org/docs/handbook/gulp.html  
-it should be able to convert ts to js + bundle + minify after opening the project  
-typings?  
-resharper?  
-
-***
-
+* http://blog.belatrixsf.com/component-based-development-with-angular-and-typescript/
+* https://www.typescriptlang.org/docs/handbook/classes.html
+* http://thisthattechnology.blogspot.nl/2014/04/beginner-angular-typescript-scope-vs.html
+* http://almerosteyn.com/2016/02/angular15-component-typescript
+* https://kwilson.io/blog/writing-cleaner-angularjs-with-typescript-and-controlleras/
+* https://www.npmjs.com/package/gulp-typescript
+* https://hstefanski.wordpress.com/2015/07/22/converting-an-angular-app-to-typescript/
+* http://blog.scottlogic.com/2014/08/26/StrongTypingWithAngularJS.html
 * https://www.typescriptlang.org/docs/handbook/asp-net-4.html
 * https://code.visualstudio.com/Docs/languages/typescript
 * http://www.dotnetcurry.com/angularjs/1016/angularjs-typescript-single-page-apps-spa
@@ -93,6 +82,8 @@ resharper?
 ***
 
 resourcePoolEditor.js -> controller, controllerAs?  
+
+***
 
 package.json - dependencies vs devDependencies - if ngClient will become a package, which packages are necessary to use it, put them in 'dep', which ones are required to for dev, put them in 'dev'.
 
