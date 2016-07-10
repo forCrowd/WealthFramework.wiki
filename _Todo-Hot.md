@@ -1,5 +1,7 @@
 [[_Internal]]
 
+* gulp typescript error messages?
+
 * gitignore - d.ts files?
 
 * appSettings.js is still js?
