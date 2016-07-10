@@ -2,7 +2,7 @@
 
 * ts debugging + sourcemaps - js -> app.min.js.map | ts -> app.js.map?
 
-* gitignore - new ts files - /ts/app.js - d.ts files?
+* gitignore - d.ts files?
 
 * appSettings.js is still js?
 
