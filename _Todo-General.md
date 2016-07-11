@@ -6,7 +6,7 @@
  * angular2
  * Asp.Net Core
  * OData v4
- * Continues Integration - Travis CI? JetBrains?
+ * Continues Integration - Appveyor || Travis CI || JetBrains?
 
 * Busines Rules
  * possible error; if one child element will have 2 indexes, UI is not going to work correctly?
