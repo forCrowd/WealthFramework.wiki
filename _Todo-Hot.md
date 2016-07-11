@@ -1,7 +1,5 @@
 [[_Internal]]
 
-* gulp typescript error messages?
-
 * gitignore - d.ts files?
 
 * appSettings.js is still js?
@@ -11,8 +9,6 @@
 * breeze.d.ts -> adapter interface
 
 * _all.ts file?  
-
-* resharper license is okay  
 
 * gulpfile.js + tsconfig.json https://www.typescriptlang.org/docs/handbook/gulp.html  
 
