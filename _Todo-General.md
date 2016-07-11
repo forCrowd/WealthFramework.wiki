@@ -1,9 +1,8 @@
 [[_Internal]]
 
 * Major Updates
- * New UI - admin
- * Typescript
  * angular2
+ * New UI - admin
  * Asp.Net Core
  * OData v4
  * Continues Integration - Appveyor || Travis CI || JetBrains?
