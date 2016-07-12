@@ -5,7 +5,7 @@
  * New UI - admin
  * Asp.Net Core
  * OData v4
- * Continues Integration - Appveyor || Travis CI || JetBrains?
+ * Continues Integration - Appveyor || Travis CI || JetBrains || https://dependencyci.com/?
 
 * Busines Rules
  * possible error; if one child element will have 2 indexes, UI is not going to work correctly?
