@@ -1,5 +1,15 @@
 [[_Internal]]
 
+* breeze pr is okay, see whether its going to be accepted?
+
+* current version should be okay as well (coni2k) - publish + merge etc.?
+
+* tsconfig.json - "./lib" ?
+
+* smartasp.net - .net core?
+
+---
+
 * appSettings.js is still js?
 
 * jasmine tests?  
