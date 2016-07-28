@@ -1,20 +1,14 @@
 [[_Internal]]
 
-* gitignore - d.ts files?
-
 * appSettings.js is still js?
 
 * jasmine tests?  
-
-* breeze.d.ts -> adapter interface
 
 * _all.ts file?  
 
 * gulpfile.js + tsconfig.json https://www.typescriptlang.org/docs/handbook/gulp.html  
 
 * what to do with libs have no d.ts?  
-
-* ts generics - https://www.typescriptlang.org/docs/handbook/generics.html  
 
 * tsconfig
 
@@ -30,11 +24,7 @@ this works but only after defining controllers
 //angular.module('main').controller(Controllers);  
 angular.module("tsAngularApp", []).controller(TypeScriptAndAngular.Controllers).directive(TypeScriptAndAngular.Directives);}  
 
-* tsd
-does tsd auto download?  
-npm install tsd  
-tsd init  
-tsd install angular --save  
+* typings
 
 typescriptApp.d.ts  
 gen-ts-refs: Adds all of your TypeScript file paths into a file named typescriptApp.d.ts. This file will be used to support code help in some editors as well as aid with compilation of TypeScript files.  
