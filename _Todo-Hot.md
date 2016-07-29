@@ -1,13 +1,6 @@
 [[_Internal]]
 
-* live also should start using settings in its new location!
-check gitignore, csproj etc
-
----
-
 * breeze pr is okay, see whether its going to be accepted?
-
-* current version should be okay as well (coni2k) - publish + merge etc.?
 
 * tsconfig.json - "./lib" ?
 
