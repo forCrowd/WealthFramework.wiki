@@ -1,21 +1,9 @@
 [[_Internal]]
 
-* check gulp - default task - setup doesn't get completed
-
-* settings part is okay as well?
-
-update default.aspx - with new versions..  
-live also should start using settings in its new location!
-
+* live also should start using settings in its new location!
 check gitignore, csproj etc
 
-new issue?
-
-old tsconfig + appSettings
-
 ---
-
-* this closes #...
 
 * breeze pr is okay, see whether its going to be accepted?
 
