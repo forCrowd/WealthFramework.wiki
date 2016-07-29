@@ -1,5 +1,20 @@
 [[_Internal]]
 
+* settings part is okay as well?
+
+update default.aspx - with new versions..  
+live also should start using settings in its new location!
+
+check gitignore, csproj etc
+
+new issue?
+
+old tsconfig + appSettings
+
+---
+
+* this closes #...
+
 * breeze pr is okay, see whether its going to be accepted?
 
 * current version should be okay as well (coni2k) - publish + merge etc.?
@@ -10,21 +25,9 @@
 
 ---
 
-* appSettings.js is still js?
-
 * jasmine tests?  
 
 * _all.ts file?  
-
-* gulpfile.js + tsconfig.json https://www.typescriptlang.org/docs/handbook/gulp.html  
-
-* what to do with libs have no d.ts?  
-
-* tsconfig
-
-"noImplicitAny": false,  
-"noEmitOnError": true,  
-https://www.typescriptlang.org/docs/handbook/compiler-options.html
 
 * registrations
 
@@ -33,29 +36,6 @@ inside or outside of module? difference?
 this works but only after defining controllers  
 //angular.module('main').controller(Controllers);  
 angular.module("tsAngularApp", []).controller(TypeScriptAndAngular.Controllers).directive(TypeScriptAndAngular.Directives);}  
-
-* typings
-
-typescriptApp.d.ts  
-gen-ts-refs: Adds all of your TypeScript file paths into a file named typescriptApp.d.ts. This file will be used to support code help in some editors as well as aid with compilation of TypeScript files.  
-ts-lint: Runs a “linting” task to ensure that your code follows specific guidelines defined in the tsline.js file.
-
-http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp  
-
-The http://definitelytyped.org site provides a Node.js module named tsd that can be used to install TypeScript type definition files that are used to provide enhanced code help in various editors. Install the tsd module globally by running the following command:  
-
-npm install tsd@next -g  
-
-Run the following command:  
- 
-tsd init  
-
-Open the tsd.json file that is generated in the root of typescriptDemo and change the following properties to include “tools” in the path as shown next:  
-
-"path": "tools/typings",  
-"bundle": "tools/typings/tsd.d.ts"
-
-Let’s use tsd to install a TypeScript definition file for Angular (an angular.d.ts file) and update the tsd.json file with the Angular file details as well. Run the following command:
 
 * links
 
