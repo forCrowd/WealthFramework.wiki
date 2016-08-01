@@ -1,7 +1,8 @@
 [[_Internal]]
 
 * package.json  
-scripts - custom script for fonts?
+scripts - custom script for fonts?  
+https://docs.npmjs.com/misc/scripts
 
 * sync dev with master
  * git checkout master  
