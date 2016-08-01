@@ -1,17 +1,17 @@
 [[_Internal]]
 
-*
-git checkout master  
-git pull  
-git checkout dev  
-git merge master  
+* sync dev with master
+ * git checkout master  
+ * git pull  
+ * git checkout dev  
+ * git merge master  
 to keep dev in sync with master
 
 then when you're ready to put dev into master, first merge in master like above, then ...
 
-git checkout master  
-git merge dev  
-git push origin master  
+ * git checkout master  
+ * git merge dev  
+ * git push origin master  
 
 * breeze pr is okay, see whether its going to be accepted?
 
