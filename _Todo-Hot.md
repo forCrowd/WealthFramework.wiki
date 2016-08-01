@@ -5,8 +5,8 @@
  * git pull  
  * git checkout dev  
  * git merge master  
-to keep dev in sync with master
 
+to keep dev in sync with master  
 then when you're ready to put dev into master, first merge in master like above, then ...
 
  * git checkout master  
