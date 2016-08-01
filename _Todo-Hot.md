@@ -16,7 +16,8 @@ http://stackoverflow.com/questions/16329776/how-to-keep-a-git-branch-in-sync-wit
 
 * tsconfig.json - "./lib" ?
 
-* smartasp.net - .net core?
+* smartasp.net - .net core? - core works!  
+continue with ngclientcore + webapicore?
 
 ---
 
