@@ -1,5 +1,8 @@
 [[_Internal]]
 
+* package.json  
+scripts - custom script for fonts?
+
 * sync dev with master
  * git checkout master  
  * git pull  
@@ -35,13 +38,8 @@ angular.module("tsAngularApp", []).controller(TypeScriptAndAngular.Controllers).
 
 * links
 
-* http://blog.belatrixsf.com/component-based-development-with-angular-and-typescript/
-* https://www.typescriptlang.org/docs/handbook/classes.html
-* http://thisthattechnology.blogspot.nl/2014/04/beginner-angular-typescript-scope-vs.html
-* http://almerosteyn.com/2016/02/angular15-component-typescript
 * https://kwilson.io/blog/writing-cleaner-angularjs-with-typescript-and-controlleras/
-* https://www.npmjs.com/package/gulp-typescript
-* https://hstefanski.wordpress.com/2015/07/22/converting-an-angular-app-to-typescript/
+
 * http://blog.scottlogic.com/2014/08/26/StrongTypingWithAngularJS.html
 * https://www.typescriptlang.org/docs/handbook/asp-net-4.html
 * https://code.visualstudio.com/Docs/languages/typescript
