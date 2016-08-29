@@ -16,8 +16,6 @@ https://docs.npmjs.com/misc/scripts
 
 http://stackoverflow.com/questions/16329776/how-to-keep-a-git-branch-in-sync-with-master
 
-* breeze pr is okay, see whether its going to be accepted?
-
 * tsconfig.json - "./lib" ?
 
 * smartasp.net - .net core? - core works!  
