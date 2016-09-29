@@ -4,7 +4,9 @@
 scripts - custom script for fonts?  
 https://docs.npmjs.com/misc/scripts
 
-* sync dev with master
+* ABOUT MERGE REQUESTS - IF THERE ARE SOME CHANGES NEED TO BE DONE, DO THEM AND THEN MERGE - PR WILL NOT BE MERGED, NEEDS TO BE CLOSED MANUALLY, WHICH IS SORT OF INVALID STATE BUT CURRENTLY THIS IS THE EASIEST WAY?
+
+* THIS IS AFTER PUBLISH, SYNC PUBLISH WITH MASTER
  * git checkout master  
  * git pull  
  * git checkout dev  
