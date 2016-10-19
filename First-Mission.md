@@ -74,7 +74,7 @@ For example: **0.59.0** becomes **0.60.0**, or again **0.59.1** becomes **0.60.0
 
 [![Step 5](Images/First-Mission/Step5.png?v=3)](Images/First-Mission/Step5.png?v=3)
 
-* 6/6) Send your changes as a **Pull Request**.
+* 6/6) Change your **target branch** and send your changes as a **Pull Request**.
  * Click **Pull Request**.
  * Change your target branch to **forCrowd/publish** from dropdown.
  * Enter **new version number** into **Title** textbox.
