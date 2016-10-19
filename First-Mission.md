@@ -28,19 +28,19 @@ Here are the steps for your first pull request (click on the images to enlarge t
  * Type **contributors.html** into **Search textbox**.
  * Double click on **contributors.html**.
  * Copy sample **tr** block.
- * Paste it between last **tr** and **tbody** in the table.
+ * Paste it after **tbody** element in the table.
  * Edit this new row with your own details (\*):  
   . **Your name & nickname**  
   . **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?  
   . **Skills (Optional)**: What would be your top skills (max 5)?  
-  . **Experience (Optional)**: How many years of experience do you have in your area?  
+  . **Experience (Optional)**: How many years of experience do you have in your area? Enter the year that you started working.  
   . **Contacts (Optional)**: Add your contact details, each item as a separate `li` element (max 5). Use [Font Awesome](http://fontawesome.io/icons/) for different icons.  
   . **Joined on**: The date that you're making this contribution in **day**, **month**, **year** format with numeric values.
  * Click **Save** icon on the menu to save your changes.
  
 \* About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.  
  
-[![Step 2](Images/First-Mission/Step2.png?v=3)](Images/First-Mission/Step2.png?v=3)
+[![Step 2](Images/First-Mission/Step2.png?v=4)](Images/First-Mission/Step2.png?v=4)
 
 * 3/6) Refresh your browser to see your changes.  
 [http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
