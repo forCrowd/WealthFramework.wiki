@@ -2,6 +2,8 @@
 
 * fix old prs?
 
+* it takes time to finish gulp actions, should it be mentioned in getting started?
+
 * package.json  
 scripts - custom script for fonts?  
 https://docs.npmjs.com/misc/scripts
