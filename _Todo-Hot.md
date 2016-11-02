@@ -8,8 +8,6 @@ upgradeadapter eklendim mi, patliyor alet?
 calisan ornek bulabilecen mi?
 yoksa uygulamayi direk ng2ye upgrade etmeye mi calismali?
 
-* fix old prs?
-
 * it takes time to finish gulp actions, should it be mentioned in getting started?
 
 * package.json  
