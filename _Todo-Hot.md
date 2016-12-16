@@ -1,18 +1,11 @@
 [[_Internal]]
 
-* contributors page - mission2 - Reviewed on
+* contributors page - mission2 - Reviewed on + sync.
+let them create a new cmrp?
 
 * forcrowd.org - tax + kvk no
 
 * https://github.com/grafana/grafana
-
-* default -> home? layout?
-
-angular1 ve angular2 ayni anda import edilemiyor?
-upgradeadapter eklendim mi, patliyor alet?
-
-calisan ornek bulabilecen mi?
-yoksa uygulamayi direk ng2ye upgrade etmeye mi calismali?
 
 * it takes time to finish gulp actions, should it be mentioned in getting started?
 
