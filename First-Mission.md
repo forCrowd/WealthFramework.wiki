@@ -59,7 +59,7 @@ For example: **0.59.0** becomes **0.59.1**.
 
 **[New version number]**
 
-* ng2Client - Contributor page - [Your github username]
+* ng2Client - Contributors page - [Your github username]
 
 ```
 
