@@ -33,19 +33,19 @@ https://github.com/forCrowd/WealthEconomy
 
 [![Step 7](Images/Getting-Started/Step7.png?v=3)](Images/Getting-Started/Step7.png?v=3)
 
-* 8/11) Set **ngClient** and **WebApi** as your startup projects.
+* 8/11) Set **ngClient2** and **WebApi** as your startup projects.
  * Click **View** - **Solution Explorer** on the menu.
  * In **Solution Explorer**, select **Solution - 'Wealth Economy'** at the top.
  * Right click and click **Properties**.
  * In **Common Properties** - **Startup Project**, select **Multiple startup projects:** option.
- * In projects list, for **ngClient** and **WebApi**, choose **Start** in dropdown in **Action** column.
+ * In projects list, for **ngClient2** and **WebApi**, choose **Start** in dropdown in **Action** column.
  * Click **Apply**.
 
 [![Step 8](Images/Getting-Started/Step8.png?v=3)](Images/Getting-Started/Step8.png?v=3)
 
-* 9/11) (Optional\*) Set **Start Actions** of **ngClient** and **WebApi** projects to **Don't open a page**.
+* 9/11) (Optional\*) Set **Start Actions** of **ngClient2** and **WebApi** projects to **Don't open a page**.
  * Click **View** - **Solution Explorer** on the menu.
- * In **Solution Explorer**, select **ngClient** project.
+ * In **Solution Explorer**, select **ngClient2** project.
  * Right click and click **Properties**.
  * In **Web** tab, **Start Action** block, select **Don't open a page. Wait for a request from an external application.** option.
  * Click **Save** on the menu.
@@ -59,8 +59,8 @@ https://github.com/forCrowd/WealthEconomy
 
 [![Step 10](Images/Getting-Started/Step10.png?v=3)](Images/Getting-Started/Step10.png?v=3)
 
-* 11/11) Open **ngClient** application in your browser by navigating to the following link:  
-[http://localhost:15002/](http://localhost:15002/)
+* 11/11) Open **ngClient2** application in your browser by navigating to the following link:  
+[http://localhost:15003/](http://localhost:15003/)
 
 [![Step 11](Images/Getting-Started/Step11.png?v=3)](Images/Getting-Started/Step11.png?v=3)
 
