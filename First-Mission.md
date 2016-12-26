@@ -1,6 +1,6 @@
 This is an experimental attempt to help you to get familiar with our project and make [your first pull request](https://yourfirstpr.github.io/).
 
-We created a page on our website that lists our [contributors](https://wealth.forcrowd.org/_system/content/contributors).
+We created a page on our website that lists our [contributors](https://wealth.forcrowd.org/app/contributors).
 
 Your mission dear potential contributor, should you choose to accept it, is to fork our project, update this html page by adding your name and some optional details and send it to us as a pull request.
 
@@ -19,14 +19,14 @@ If you wonder why we created a page like this, please read our article on Medium
 Here are the steps for your first pull request (click on the images to enlarge them):
 
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
-[http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
+[http://localhost:15003/app/contributors](http://localhost:15003/app/contributors)
 
 [![Step 1](Images/First-Mission/Step1.png?v=3)](Images/First-Mission/Step1.png?v=3)  
 
-* 2/6) In **Visual Studio** open and update **contributors.html** file.
+* 2/6) In **Visual Studio** open and update **contributors.component.html** file.
  * Click **View** - **Solution Explorer** on the menu.
- * Type **contributors.html** into **Search textbox**.
- * Double click on **contributors.html**.
+ * Type **contributors.component.html** into **Search textbox**.
+ * Double click on **contributors.component.html**.
  * Copy sample **tr** block.
  * Paste it after **tbody** element in the table.
  * Edit this new row with your own details (\*):  
@@ -43,7 +43,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
 [![Step 2](Images/First-Mission/Step2.png?v=4)](Images/First-Mission/Step2.png?v=4)
 
 * 3/6) Refresh your browser to see your changes.  
-[http://localhost:15002/_system/content/contributors](http://localhost:15002/_system/content/contributors)
+[http://localhost:15003/app/contributors](http://localhost:15002/app/contributors)
 
 [![Step 3](Images/First-Mission/Step3.png?v=3)](Images/First-Mission/Step3.png?v=3)
 
@@ -51,16 +51,15 @@ Here are the steps for your first pull request (click on the images to enlarge t
  * In **Solution Explorer**, type **CHANGELOG.md** into **Search textbox**.
  * Determine **new version number**:  
    . See **last version number** in the file.  
-   . **Increase middle number by one**.  
-   . Make the **last number zero**.  
-For example: **0.59.0** becomes **0.60.0**, or again **0.59.1** becomes **0.60.0**.
+   . **Increase the last number by one**.  
+For example: **0.59.0** becomes **0.59.1**.
  * Add your changes in the following format:  
 
 ```
 
 **[New version number]**
 
-* New contributor: [Your name or username]
+* ng2Client - Contributor page - [Your github username]
 
 ```
 
