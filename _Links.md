@@ -25,3 +25,11 @@
 Industries
 * https://biz.yahoo.com/p/sum_conameu.html
 * https://biz.yahoo.com/p/s_conameu.html
+
+Articles & News etc.
+* http://www.huffingtonpost.com/entry/stephen-hawking-capitalism-robots_us_5616c20ce4b0dbb8000d9f15?ir=Technology
+* http://www.pewresearch.org/fact-tank/2015/09/22/the-many-ways-to-measure-economic-inequality/
+* http://www.ted.com/talks/jamie_oliver?utm_campaign=social&utm_medium=referral&utm_source=t.co&utm_content=talk&utm_term=education
+* http://www.ted.com/talks/samuel_cohen_alzheimer_s_is_not_normal_aging_and_we_can_cure_it
+* http://www.ted.com/talks/seth_berkley_the_troubling_reason_why_vaccines_are_made_too_late_if_they_re_made_at_all?language=en
+* https://www.theguardian.com/books/2015/jul/17/postcapitalism-end-of-capitalism-begun?CMP=share_btn_fb
