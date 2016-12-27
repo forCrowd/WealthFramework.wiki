@@ -1,7 +1,6 @@
 [[_Internal]]
 
 * Major Updates
- * angular2
  * New UI - admin
  * Asp.Net Core
  * OData v4
