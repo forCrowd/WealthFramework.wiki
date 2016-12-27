@@ -10,6 +10,8 @@ twitter + github - update related libraries
 * if the error happens to early, it cant display toaster!
 this.logger.logError("Something went wrong, please try again later!", undefined, true);
 
+* angular article?
+
 * breeze
  * core.extend! + breeze multiple define case! - stackoverflow
  * breeze.dataService.odata.js - what was this?
