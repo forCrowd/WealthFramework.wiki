@@ -55,7 +55,7 @@ In order to run this project on a **Windows** operating system, follow these ste
 
 [![Step 10](Images/Getting-Started/Step10.png?v=4)](Images/Getting-Started/Step10.png?v=4)
 
-* 11/12) Run the application by clicking **Debug** - **Start Without Debugging** on the menu. During **build** operation, Visual Studio will start downloading "Nuget" packages, wait for it to be completed.
+* 11/12) Run the application by clicking **Debug** - **Start Without Debugging** on the menu. During **build** operation, Visual Studio will start downloading **Nuget** packages, wait for it to be completed.
 
 [![Step 11](Images/Getting-Started/Step11.png?v=4)](Images/Getting-Started/Step11.png?v=4)
 
