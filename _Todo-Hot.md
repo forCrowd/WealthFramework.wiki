@@ -2,23 +2,21 @@
 
 twitter - [24pullrequests] + looking for example?]
 
+angel..
+
+angular article?
+
 twitter + github - update related libraries
 
 ***
-
-* update!
- * https://github.com/forcrowd/WealthEconomy/wiki/Getting-Started + ng2Client, screenshots, gulp tasks?
- * https://github.com/forCrowd/WealthEconomy/wiki/First-Mission - ng, ng2, screenshots
-
-* angular article?
-
-* if the error happens to early, it cant display toaster!
-this.logger.logError("Something went wrong, please try again later!", undefined, true);
 
 * breeze
  * core.extend! + breeze multiple define case! - stackoverflow
  * breeze.dataService.odata.js - what was this?
  * breeze getRoutePrefix PR!
+
+* if the error happens to early, it cant display toaster!
+this.logger.logError("Something went wrong, please try again later!", undefined, true);
 
 * .html - cache busting didn't work
 
@@ -126,8 +124,6 @@ at the moment, probably there is not going to be a problem, since in routing.ts,
 
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
-
-* it takes time to finish gulp actions, should it be mentioned in getting started?
 
 * package.json  
 create a custom script for fonts and settings with "scripts"
