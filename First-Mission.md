@@ -21,12 +21,11 @@ Here are the steps for your first pull request (click on the images to enlarge t
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
 [http://localhost:15003/app/contributors](http://localhost:15003/app/contributors)
 
-[![Step 1](Images/First-Mission/Step1.png?v=3)](Images/First-Mission/Step1.png?v=3)  
+[![Step 1](Images/First-Mission/Step1.png?v=4)](Images/First-Mission/Step1.png?v=4)  
 
 * 2/6) In **Visual Studio** open and update **contributors.component.html** file.
- * Click **View** - **Solution Explorer** on the menu.
- * Type **contributors.component.html** into **Search textbox**.
- * Double click on **contributors.component.html**.
+ * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
+ * Type **contributors.component.html** into the box and open the file.
  * Copy sample **tr** block.
  * Paste it after **tbody** element in the table.
  * Edit this new row with your own details (\*):  
@@ -45,14 +44,15 @@ Here are the steps for your first pull request (click on the images to enlarge t
 * 3/6) Refresh your browser to see your changes.  
 [http://localhost:15003/app/contributors](http://localhost:15002/app/contributors)
 
-[![Step 3](Images/First-Mission/Step3.png?v=3)](Images/First-Mission/Step3.png?v=3)
+[![Step 3](Images/First-Mission/Step3.png?v=4)](Images/First-Mission/Step3.png?v=4)
 
 * 4/6) Open and update **CHANGELOG.md** file.
- * In **Solution Explorer**, type **CHANGELOG.md** into **Search textbox**.
+ * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
+ * Type **CHANGELOG.md** into the box and open the file.
  * Determine **new version number**:  
    . See **last version number** in the file.  
    . **Increase the last number by one**.  
-For example: **0.59.0** becomes **0.59.1**.
+For example: **0.65.1** becomes **0.65.2**.
  * Add your changes in the following format:  
 
 ```
@@ -63,7 +63,7 @@ For example: **0.59.0** becomes **0.59.1**.
 
 ```
 
-[![Step 4](Images/First-Mission/Step4.png?v=3)](Images/First-Mission/Step4.png?v=3)
+[![Step 4](Images/First-Mission/Step4.png?v=4)](Images/First-Mission/Step4.png?v=4)
 
 * 5/6) In **Github Desktop**, **Commit** your changes and **Sync**.
  * Go to **Changes** tab.
@@ -71,7 +71,7 @@ For example: **0.59.0** becomes **0.59.1**.
  * Click **Commit to Master**.
  * Click **Sync**.
 
-[![Step 5](Images/First-Mission/Step5.png?v=3)](Images/First-Mission/Step5.png?v=3)
+[![Step 5](Images/First-Mission/Step5.png?v=4)](Images/First-Mission/Step5.png?v=4)
 
 * 6/6) Change your **target branch** and send your changes as a **Pull Request**.
  * Click **Pull Request**.
@@ -79,7 +79,7 @@ For example: **0.59.0** becomes **0.59.1**.
  * Enter **new version number** into **Title** textbox.
  * Click **Send Pull Request**.
 
-[![Step 6](Images/First-Mission/Step6.png?v=3)](Images/First-Mission/Step6.png?v=3)
+[![Step 6](Images/First-Mission/Step6.png?v=4)](Images/First-Mission/Step6.png?v=4)
 
 Hooray, you sent your first pull request!
 
