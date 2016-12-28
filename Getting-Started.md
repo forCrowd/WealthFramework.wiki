@@ -29,7 +29,7 @@ In order to run this project on a **Windows** operating system, follow these ste
 
 [![Step 7](Images/Getting-Started/Step7.png?v=3)](Images/Getting-Started/Step7.png?v=3)
 
-* 8/12) After **node** packages, Visual Studio will be start processing **gulp** tasks. Wait for gulp tasks to be completed. At the end, **Task Runner Explorer** window should be like the image below.
+* 8/12) After **node** packages, Visual Studio will start processing **gulp** tasks. Wait for gulp tasks to be completed. At the end, **Task Runner Explorer** window should be like the image below.
 
 [![Step 8](Images/Getting-Started/Step8.png?v=4)](Images/Getting-Started/Step8.png?v=4)
 
@@ -55,14 +55,14 @@ In order to run this project on a **Windows** operating system, follow these ste
 
 [![Step 10](Images/Getting-Started/Step10.png?v=4)](Images/Getting-Started/Step10.png?v=4)
 
-* 11/12) Run the application by clicking **Debug** - **Start Without Debugging** on the menu.
+* 11/12) Run the application by clicking **Debug** - **Start Without Debugging** from the menu. During **build** operation, Visual Studio will start downloading "Nuget" packages, wait for it to be completed.
 
 [![Step 11](Images/Getting-Started/Step11.png?v=4)](Images/Getting-Started/Step11.png?v=4)
 
 * 12/12) Open **ngClient2** application in your browser by navigating to the following link:  
 [http://localhost:15003/](http://localhost:15003/)
 
-[![Step 12](Images/Getting-Started/Step12.png?v=3)](Images/Getting-Started/Step12.png?v=1)
+[![Step 12](Images/Getting-Started/Step12.png?v=4)](Images/Getting-Started/Step12.png?v=1)
 
 Setup is now complete, you can play around with our project on your computer.
 
