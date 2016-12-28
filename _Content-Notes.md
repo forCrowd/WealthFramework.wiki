@@ -57,6 +57,8 @@ differences between current & new
 * owner oriented, contribution oriented
 
 ***
+* Bullet, Pen, Band aid, Ruj - It wouls be better if we could make a difference between the products
+
 * sales price is actually not correct in CMRP samples?
 should it show sales price including cmrp tax instead? it's not clear where the money comes from..?
 or it doesn't matter at the moment? at least mention it in CMRP Rate: The Fountain section?

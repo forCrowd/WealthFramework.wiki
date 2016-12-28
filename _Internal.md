@@ -5,4 +5,5 @@ Internal pages for the project
 * [[_Git Commands]]
 * [[_Social & Community Notes]]
 * [[_Content Notes]]
+* [[_First PRs]]
 * [[_Links]]

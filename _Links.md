@@ -1,5 +1,8 @@
 [[_Internal]]
 
+* https://blog.nrwl.io/essential-angular-2-compilation-cfbebf9bb6e4#.5hkedhec1
+* https://blog.nrwl.io/enable-lazy-loading-in-angular-2-apps-8298916056#.bw9lxq4cd
+
 * https://www.npmjs.com/package/codelyzer
 
 * https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples

@@ -1,16 +1,19 @@
 [[_Internal]]
 
-https://twitter.com/shilpaAB + carmenne?
+twitter - [24pullrequests] + looking for example?]
+
 twitter + github - update related libraries
 
-257 commits
-
 ***
- 
-* if the error happens to early, it cant display toaster!
-this.logger.logError("Something went wrong, please try again later!", undefined, true);
+
+* update!
+ * https://github.com/forcrowd/WealthEconomy/wiki/Getting-Started + ng2Client, screenshots, gulp tasks?
+ * https://github.com/forCrowd/WealthEconomy/wiki/First-Mission - ng, ng2, screenshots
 
 * angular article?
+
+* if the error happens to early, it cant display toaster!
+this.logger.logError("Something went wrong, please try again later!", undefined, true);
 
 * breeze
  * core.extend! + breeze multiple define case! - stackoverflow
@@ -59,10 +62,6 @@ this.logger.logError("Something went wrong, please try again later!", undefined,
  * http://breeze.github.io/doc-js/saving-changes.html#the-save-response
 
 * typescript Object Rest & Spread - can be used in manager page?
-
-* update!
- * https://github.com/forcrowd/WealthEconomy/wiki/Getting-Started + ng2Client, screenshots, gulp tasks?
- * https://github.com/forCrowd/WealthEconomy/wiki/First-Mission - ng, ng2, screenshots
 
 * show info box display at the top, even it's scrolled down?
 
