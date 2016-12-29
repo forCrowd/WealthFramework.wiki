@@ -1,6 +1,6 @@
 [[_Internal]]
 
-twitter - [24pullrequests] + looking for example?]
+twitter - looking for example
 
 angel..
 
@@ -10,10 +10,24 @@ twitter + github - update related libraries
 
 ***
 
+forCrowd labs breeze?
+breezeinitializeAdapterInstance solution
+create a new issue and show that it return void?
+http://stackoverflow.com/questions/23379198/procedure-for-generating-d-ts-from-js-file
+
+send a pull request for OdataFix
+
+create a stackoverflow q&a for systemjs
+
 * breeze
  * core.extend! + breeze multiple define case! - stackoverflow
- * breeze.dataService.odata.js - what was this?
  * breeze getRoutePrefix PR!
+
+***
+
+./dev-settings - systemjs will override...
+
+<%--<html xmlns="http://www.w3.org/1999/xhtml">--%>
 
 * if the error happens to early, it cant display toaster!
 this.logger.logError("Something went wrong, please try again later!", undefined, true);
@@ -33,8 +47,6 @@ this.logger.logError("Something went wrong, please try again later!", undefined,
 * remove comments from minified files?
 
 * angular candeactivate issue is fixed?
-
-* current stack on README
 
 ***
 
