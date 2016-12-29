@@ -10,14 +10,17 @@ twitter + github - update related libraries
 
 ***
 
-forCrowd labs breeze?
-breezeinitializeAdapterInstance solution
-create a new issue and show that it return void?
-http://stackoverflow.com/questions/23379198/procedure-for-generating-d-ts-from-js-file
-
 send a pull request for OdataFix
 
 create a stackoverflow q&a for systemjs
+
+initializeAdapterInstance returns void, instead of the adapter's type.
+Since the return type needs to be determined dynamically, it may not be something easy to fix, but wanted to report it.
+and if possible I'd like to help?
+
+forCrowd labs breeze?
+breezeinitializeAdapterInstance solution
+http://stackoverflow.com/questions/23379198/procedure-for-generating-d-ts-from-js-file
 
 * breeze
  * core.extend! + breeze multiple define case! - stackoverflow
