@@ -38,10 +38,10 @@ In order to run this project on a **Windows** operating system, follow these ste
  * In **Solution Explorer**, select **Solution - 'Wealth Economy'** at the top.
  * Right click and click **Properties**.
  * In **Common Properties** - **Startup Project**, select **Multiple startup projects:** option.
- * In projects list, for **ngClient2** and **WebApi**, choose **Start** in dropdown in **Action** column.
+ * In projects list, for **ngClient2** choose **Start without debugging** and for **WebApi** choose **Start** in dropdown in **Action** column.
  * Click **Apply**.
 
-[![Step 9](Images/Getting-Started/Step9.png?v=4)](Images/Getting-Started/Step9.png?v=4)
+[![Step 9](Images/Getting-Started/Step9.png?v=5)](Images/Getting-Started/Step9.png?v=5)
 
 * 10/12) (Optional\*) Set **Start Actions** of **ngClient2** and **WebApi** projects to **Don't open a page**.
  * Click **View** - **Solution Explorer** on the menu.
