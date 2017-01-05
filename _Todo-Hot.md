@@ -2,58 +2,25 @@
 
 twitter - looking for example
 
-angel..
-
 angular article?
 
-twitter + github - update related libraries
+profile pictures!
 
 ***
 
-send a pull request for OdataFix
+* ng2client - start without debugging
 
-create a stackoverflow q&a for systemjs
-
-initializeAdapterInstance returns void, instead of the adapter's type.
-Since the return type needs to be determined dynamically, it may not be something easy to fix, but wanted to report it.
-and if possible I'd like to help?
-
-forCrowd labs breeze?
-breezeinitializeAdapterInstance solution
-http://stackoverflow.com/questions/23379198/procedure-for-generating-d-ts-from-js-file
-
-* breeze
- * core.extend! + breeze multiple define case! - stackoverflow
- * breeze getRoutePrefix PR!
-
-***
-
-./dev-settings - systemjs will override...
-
-<%--<html xmlns="http://www.w3.org/1999/xhtml">--%>
-
-* if the error happens to early, it cant display toaster!
-this.logger.logError("Something went wrong, please try again later!", undefined, true);
+* article for ng2 sourcemaps?
 
 * .html - cache busting didn't work
 
 * chart has an issue, seek & destroy!
 
-* angular error-handler - don't send 500 error messages back to server?
-
-* app_data? live error notification emails?
-
-* sourcemaps don't work again?
-
-* Do we need Visual Studio's sourcemap generation, probably not?
-
-* remove comments from minified files?
-
-* angular candeactivate issue is fixed?
+http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
+http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
+https://github.com/angular/angular/issues/11722
 
 ***
-
-* gulp src - ignore read?
 
 * merge lib.js + app.js?
 
@@ -62,13 +29,10 @@ this.logger.logError("Something went wrong, please try again later!", undefined,
  * aot?
  * https://github.com/AngularClass/angular2-bootloader
 
-* don't let external to spill?
- * merge import { ToasterConfig } from "angular2-toaster"; + logger.service?
- * merge import { Angulartics2GoogleAnalytics } from "angulartics2"; + google anal service
-
  * Loading - https://www.bennadel.com/blog/3105-creating-a-pre-bootstrap-loading-screen-in-angular-2-rc-1.htm
 
 * gulp publish tasks - try to keep modifiedon attribute the same with original file - without this, filezilla is always trying to overwrite publish with test & prod!
+https://www.npmjs.com/package/gulp-changed
 
 * breezejs DeletedKeys  
  * http://breeze.github.io/doc-js/server-dataserviceadapter.html#a-successful-saveresult
