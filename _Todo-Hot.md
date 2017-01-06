@@ -2,20 +2,24 @@
 
 twitter - looking for example
 
-angular article?
+angular 2 upgrade article?
+
+article for ng2 sourcemaps?
 
 profile pictures!
 
 ***
 
-* ng2client - start without debugging
+* warning: refname 'forCrowd/master' is ambiguous.
 
-* article for ng2 sourcemaps?
+* gulpfile - version issue?!
 
 * .html - cache busting didn't work
 
-* chart has an issue, seek & destroy!
-
+* ng2Client optimization
+tree shaking?
+aot?
+https://github.com/AngularClass/angular2-bootloader
 http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
 http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
 https://github.com/angular/angular/issues/11722
@@ -24,12 +28,7 @@ https://github.com/angular/angular/issues/11722
 
 * merge lib.js + app.js?
 
-* ng2Client optimization
- * tree shaking? http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
- * aot?
- * https://github.com/AngularClass/angular2-bootloader
-
- * Loading - https://www.bennadel.com/blog/3105-creating-a-pre-bootstrap-loading-screen-in-angular-2-rc-1.htm
+* Loading - https://www.bennadel.com/blog/3105-creating-a-pre-bootstrap-loading-screen-in-angular-2-rc-1.htm
 
 * gulp publish tasks - try to keep modifiedon attribute the same with original file - without this, filezilla is always trying to overwrite publish with test & prod!
 https://www.npmjs.com/package/gulp-changed
@@ -116,6 +115,7 @@ continue with ngclientcore + webapicore?
 * open/public intel service
 
 * jasmine tests?  
+https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/  
 
 * package.json - dependencies vs devDependencies - if ngClient will become a package, which packages are necessary to use it, put them in 'dep', which ones are required to for dev, put them in 'dev'.
 
