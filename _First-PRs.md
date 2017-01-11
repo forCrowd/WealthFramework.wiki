@@ -2,6 +2,7 @@
 
 First PRs to WealthEconomy
 
+* https://github.com/dpoehls
 * https://github.com/shilpavijay
 * https://github.com/seannam
 * https://github.com/sandra-dudley

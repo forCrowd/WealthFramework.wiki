@@ -1,5 +1,60 @@
 [[_Internal]]
 
+rollup.js - pull request?
+
+	[00:09:23] TypeError: Cannot read property 'specifier' of undefined
+		at D:\Development\Projects\GitHub\coni2k\WealthEconomy\ng2Client\node_modules\rollup\dist\rollup.js:9557:47
+
+"start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
+
+* check this - systemjs.config.js systemjs-plugin-traceur
+
+* rollup article
+http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
+https://medium.com/@jonnysamps/angular-2-bundling-with-rollup-4738d0148a2c#.qh5q024mu
+https://medium.com/@richavyas/aha-moments-from-ngconf-2016-part-1-angular-2-0-compile-cycle-6f462f68632e#.775d52cnm
+https://www.codementor.io/stevebelovarich/tutorials/use-rollup-to-build-angular-2-web-apps-du1089cq5
+
+jspm vs systemjs builder?
+
+https://github.com/angular/angular-cli
+https://github.com/angular/angular-cli/issues/1941
+
+---
+angular-cli works, but what to do with it?
+
+angular "aot + rollup" works, "aot only" doesn't work?
+
+should i try to use "aot + rollup" on wealth? or try to figure out cli?
+
+---
+
+compile-typescript doesn't work ?!?!?!
+
+/* A lightweight version of app-module, for quick debugging.
+ * just UPDATE !!! replace main.ts file to point to this module.
+ * coni2k - 05 Jan. '17
+*/
+
+* mention admin + sample users in getting started..
+
+* npm install - scripts - gulp default!
+
+rollup environment settings..
+
+rollup tree-shaking test?! with json file? tree shaking only works with es
+
+---
+				OKAY, MAYBE THE TEST.JS IS NOT GOOD - SO TRY A SIMPLE TYPESCRIPT + MODULE ES6 OUTPUT AND COMPARE WITH THE TEST.JS AND SEE ?!!?!?!?
+
+				SYSTEMJS BUILDER FILES WERE MODIFIED! undo those changes!
+				
+				
+				try to make systemjs builder + rollup to work - or directly rollup?
+				
+				
+***
+
 twitter - looking for example
 
 angular 2 upgrade article?
@@ -10,19 +65,31 @@ profile pictures!
 
 ***
 
-* warning: refname 'forCrowd/master' is ambiguous.
+aot notes - commonjs to es2015?
+
+* test npm packages with latest node?!
+
+* test this next time
+* Sync forked master with forCrowd/master
+ * git fetch forCrowd
+ * git merge forCrowd/master
+ * git push origin master
+
+* at the end of 66.3 - don't forget to merge with forcrowd/master!
 
 * gulpfile - version issue?!
 
 * .html - cache busting didn't work
 
 * ng2Client optimization
-tree shaking?
 aot?
-https://github.com/AngularClass/angular2-bootloader
+https://angular.io/docs/ts/latest/cookbook/aot-compiler.html
+tree shaking? - rollup?
+https://github.com/rollup/rollup
+
 http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
 http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
-https://github.com/angular/angular/issues/11722
+https://github.com/AngularClass/angular2-bootloader
 
 ***
 
@@ -60,8 +127,6 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 * check temphire for entity navigation prop usage with typescript? + https://github.com/Breeze/breeze.tooling
 
 * window.location usage and similar exceptions?
-
-* mention admin + sample users in getting started..
 
 * data-z-validate - is gone for now - replace with a manual..?
 [ngClass]="{ 'has-error': elementField.entityAspect.getValidationErrors('Name').length > 0 }"

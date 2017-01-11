@@ -1,7 +1,7 @@
 [[_Internal]]
 
 * Major Updates
- * New UI - admin
+ * New UI - admin - 2 weeks
  * Asp.Net Core
  * OData v4
  * Continues Integration - Appveyor || Travis CI || JetBrains || https://dependencyci.com/?
