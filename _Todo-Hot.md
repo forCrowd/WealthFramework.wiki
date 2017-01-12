@@ -1,5 +1,35 @@
 [[_Internal]]
 
+systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
+go back to commonjs and moduleId = module.id
+take a note and if you can find a better approach later on, apply..
+
+app-dev again app\dev?
+main-aot.ts doesn't get compiled with tsconfig-aot, why?
+
+continue with
+1. __moduleName explanation? window.aot explanation?
+2. gulp has to merge 3 tasks + ngc + tsc + rollup
+3. optimize rollup process - understand all items - rxjs commonjs ?!?!
+if it's not in commonjs block, does it add without shaking the tree? test it!
+
+***
+
+data.js last one?
+import "datajs";
+import "breeze.ajax.angular";
+import "breeze.dataService.odata";
+import "breeze.modelLibrary.backingStore";
+import "breeze.uriBuilder.odata";
+
+https://johnpapa.net/es5-es2015-typescript/
+
+crazy circular dependency - chart config + item!
+
+is it possbile to use "es2015" in tsconfig.json (currently it fails after AOT + rollup -> Uncaught ReferenceError: module is not defined)
+
+https://kangax.github.io/compat-table/es5/
+
 rollup.js - pull request?
 
 	[00:09:23] TypeError: Cannot read property 'specifier' of undefined
