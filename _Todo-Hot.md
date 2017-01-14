@@ -1,39 +1,39 @@
 [[_Internal]]
 
+***
+
+continue with lib.min.js + app.min.js merge!
+
+***
+
+aot + css? ngchart+editor css files are in app.min.css now?
+
+sourcemaps!
+
 systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
 go back to commonjs and moduleId = module.id
 take a note and if you can find a better approach later on, apply..
 
-app-dev again app\dev?
-main-aot.ts doesn't get compiled with tsconfig-aot, why?
+AOT CORRECT VS + TS CONFIGURATION! medium ?!!?
 
-continue with
+tsconfig-aot.json - /app/dev/app.module.ts note ?!
+
 1. __moduleName explanation? window.aot explanation?
-2. gulp has to merge 3 tasks + ngc + tsc + rollup
-3. optimize rollup process - understand all items - rxjs commonjs ?!?!
-if it's not in commonjs block, does it add without shaking the tree? test it!
 
 ***
 
-data.js last one?
-import "datajs";
-import "breeze.ajax.angular";
-import "breeze.dataService.odata";
-import "breeze.modelLibrary.backingStore";
-import "breeze.uriBuilder.odata";
+browser sync? https://www.browsersync.io/docs/gulp
 
 https://johnpapa.net/es5-es2015-typescript/
 
 crazy circular dependency - chart config + item!
 
-is it possbile to use "es2015" in tsconfig.json (currently it fails after AOT + rollup -> Uncaught ReferenceError: module is not defined)
-
 https://kangax.github.io/compat-table/es5/
 
 rollup.js - pull request?
 
-	[00:09:23] TypeError: Cannot read property 'specifier' of undefined
-		at D:\Development\Projects\GitHub\coni2k\WealthEconomy\ng2Client\node_modules\rollup\dist\rollup.js:9557:47
+[00:09:23] TypeError: Cannot read property 'specifier' of undefined
+	at D:\Development\Projects\GitHub\coni2k\WealthEconomy\ng2Client\node_modules\rollup\dist\rollup.js:9557:47
 
 "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
 
@@ -45,26 +45,11 @@ https://medium.com/@jonnysamps/angular-2-bundling-with-rollup-4738d0148a2c#.qh5q
 https://medium.com/@richavyas/aha-moments-from-ngconf-2016-part-1-angular-2-0-compile-cycle-6f462f68632e#.775d52cnm
 https://www.codementor.io/stevebelovarich/tutorials/use-rollup-to-build-angular-2-web-apps-du1089cq5
 
-jspm vs systemjs builder?
-
 https://github.com/angular/angular-cli
 https://github.com/angular/angular-cli/issues/1941
 
 ---
-angular-cli works, but what to do with it?
-
-angular "aot + rollup" works, "aot only" doesn't work?
-
-should i try to use "aot + rollup" on wealth? or try to figure out cli?
-
----
-
-compile-typescript doesn't work ?!?!?!
-
-/* A lightweight version of app-module, for quick debugging.
- * just UPDATE !!! replace main.ts file to point to this module.
- * coni2k - 05 Jan. '17
-*/
+* cmrp not found case ?!?!
 
 * mention admin + sample users in getting started..
 
