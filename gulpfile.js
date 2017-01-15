@@ -13,6 +13,8 @@ gulp.task("watch-save", function () {
 
 gulp.task("commit", function (cb) {
 
+    var flag = false;
+
     return gulp.src(src)
         .pipe(git.add({ args: "-A" }))
                 .on("end", function () {
@@ -20,6 +22,12 @@ gulp.task("commit", function (cb) {
                 })
         .pipe(git.commit("Updated"))
         .on("end", function () {
+
+            if (!flag) {
+                flag = true;
+                console.log("flagged!");
+                return cb();
+            }
 
             console.log("commit pipe ended!");
 
