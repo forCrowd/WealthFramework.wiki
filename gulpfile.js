@@ -33,7 +33,7 @@ gulp.task("save", function () {
                             console.log("commit pipe ended!");
 
                             return git.push("origin", "master", function (error) {
-                                console.log("push pipe ended!");
+                                console.log("push pipe ended !");
 
                                 if (error) {
                                     console.log("error", error);
