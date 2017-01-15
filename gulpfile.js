@@ -13,7 +13,7 @@ gulp.task("save", function () {
 
     var flag = false;
 
-    console.log("add pipe ended!");
+    console.log("savin..");
 
     return gulp.src(src)
         .pipe(git.add({ args: "-A" }))
