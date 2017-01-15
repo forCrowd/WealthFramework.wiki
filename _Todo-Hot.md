@@ -1,7 +1,5 @@
 [[_Internal]]
 
-test 11
-
 // TODO Build AOT!
 // TODO Compile AOT TS!
 // TODO runPublish!
