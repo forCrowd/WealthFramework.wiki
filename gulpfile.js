@@ -14,6 +14,8 @@ gulp.task("commit", function () {
             .pipe(git.add({ args: "-A" }))
             .pipe(git.commit("Updated"));
 
+        console.log("test");
+
         resolve();
     });
 });
