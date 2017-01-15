@@ -17,18 +17,22 @@ gulp.task("watch-save", function () {
 });
 
 /* Private methods */
+
+//var src = [allFiles, "!./node_modules/**/*"];
+//var src = [allFiles, "!./node_modules/*"];
+var src = ['!node_modules/', './*'];
  
 // Run git add 
 // src is the file(s) to add (or ./*) 
 gulp.task("add", function(){
-  return gulp.src("./*")
-    .pipe(git.add({args: "-f"}));
+  return gulp.src(src)
+    .pipe(git.add({args: "-A"}));
 });
   
 // Run git commit 
 // src are the files to commit (or ./*) 
 gulp.task('commit', function(){
-  return gulp.src('./*')
+  return gulp.src(src)
     .pipe(git.commit('Updated'));
 });
 
