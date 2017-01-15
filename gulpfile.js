@@ -17,6 +17,5 @@ gulp.task("commit", function(){
 gulp.task("push", function () {
 	return git.push("origin", "master", function(error) {
 		if (error) throw error;
-		console.log("finito!");
 	});
 });
