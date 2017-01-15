@@ -18,8 +18,6 @@ gulp.task("watch-save", function () {
 
 /* Private methods */
 
-//var src = [allFiles, "!./node_modules/**/*"];
-//var src = [allFiles, "!./node_modules/*"];
 var src = ['!node_modules/', './*'];
  
 // Run git add 
