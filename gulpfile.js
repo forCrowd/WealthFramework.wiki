@@ -7,12 +7,19 @@ var gulp = require('gulp'),
 gulp.task("default", ["watch-save"]);
 
 gulp.task("watch-save", function () {
-    gulp.watch(src, ["add", "commit", "push"]);
+    gulp.watch(src, ["save"]);
 });
 
-gulp.task("add", function(){
-  return gulp.src(src)
-    .pipe(git.add({args: "-A"}));
+gulp.task("save", function(){
+  
+  gulp.src(src)
+    .pipe(git.add({args: "-A"}))
+	.pipe(git.commit("Updated"));
+	
+	return git.push("origin", "master", function(error) {
+		if (error) throw error;
+		console.log("finito!");
+	});
 });
   
 gulp.task('commit', function(){
