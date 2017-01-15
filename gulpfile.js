@@ -5,7 +5,7 @@ var gulp = require('gulp'),
 gulp.task("default", ["watch-save"]);
 
 gulp.task("watch-save", function () {
-    gulp.watch(src, ["push"]);
+    gulp.watch(src, ["commit", "push"]);
 });
 
 gulp.task("commit", function(){  
