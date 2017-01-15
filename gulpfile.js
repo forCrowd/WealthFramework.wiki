@@ -11,34 +11,27 @@ gulp.task("watch-save", function () {
 
 gulp.task("save", function () {
 
-    var flag = false;
-
-    console.log("savin..");
+    // Somehow git.add - "end" block gets called twice and mess things up!
+    // This flag prevents the first call and second call runs without any issues / coni2k - 15 Dec. '17
+    var firstCall = false;
 
     return gulp.src(src)
         .pipe(git.add({ args: "-A" }))
+        .on("end", function () {
+
+            if (!firstCall) {
+                firstCall = true;
+                return;
+            }
+
+            return gulp.src(src)
+                .pipe(git.commit("Updated"))
                 .on("end", function () {
-                    console.log("add pipe ended!");
-
-                    if (!flag) {
-                        flag = true;
-                        console.log("flagged!");
-                        return;
-                    }
-
-                    return gulp.src(src)
-                        .pipe(git.commit("Updated"))
-                        .on("end", function () {
-
-                            console.log("commit pipe ended!");
-
-                            return git.push("origin", "master", function (error) {
-                                console.log("push pipe ended !");
-
-                                if (error) {
-                                    console.log("error", error);
-                                };
-                            });
-                        });
+                    return git.push("origin", "master", function (error) {
+                        if (error) {
+                            console.log("error", error);
+                        };
+                    });
                 });
+        });
 });
