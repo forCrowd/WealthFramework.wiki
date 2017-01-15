@@ -1,15 +1,11 @@
 [[_Internal]]
 
-local/test/prod-settings will include common-settings!
-
 // TODO Build AOT!
 // TODO Compile AOT TS!
 // TODO runPublish!
 // TODO Compile TS!
 
-aot + css? ngchart+editor css files are in app.min.css now?
-
-sourcemaps!
+fonts -> copy-fonts
 
 systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
 go back to commonjs and moduleId = module.id
@@ -92,8 +88,6 @@ aot notes - commonjs to es2015?
  * git push origin master
 
 * at the end of 66.3 - don't forget to merge with forcrowd/master!
-
-* gulpfile - version issue?!
 
 * .html - cache busting didn't work
 
