@@ -8,7 +8,7 @@ gulp.task("watch-save", function () {
     gulp.watch(src, ["commit", "push"]);
 });
 
-gulp.task("commit", function () {
+gulp.task("commit", function (cb) {
 
     return new Promise(function (resolve, reject) {
 
@@ -17,6 +17,7 @@ gulp.task("commit", function () {
             .pipe(git.commit("Updated"))
             .on("end", function () {
                 console.log("pipe ended!");
+                return cb();
             });
 
         console.log("test");
