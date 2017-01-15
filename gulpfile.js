@@ -13,7 +13,6 @@ gulp.task("commit", function(){
 		gulp.src(src)
 		.pipe(git.add({args: "-A"}))
 		.pipe(git.commit("Updated"));
-		
 		resolve();
   };
 });
