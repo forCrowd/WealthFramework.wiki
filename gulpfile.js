@@ -9,7 +9,9 @@ gulp.task("watch-save", function () {
 });
 
 gulp.task("commit", function () {
+
     return new Promise(function (resolve, reject) {
+
         gulp.src(src)
             .pipe(git.add({ args: "-A" }))
             .pipe(git.commit("Updated"));
