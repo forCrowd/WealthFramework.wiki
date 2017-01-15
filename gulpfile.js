@@ -26,7 +26,9 @@ gulp.task("commit", function (cb) {
 
                     console.log("push pipe ended!");
 
-                    if (error) throw error;
+                    if (error) {
+                        console.log("error", error);
+                    };
                 });
             });
         });
