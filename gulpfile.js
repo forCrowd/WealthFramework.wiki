@@ -20,27 +20,25 @@ gulp.task("save", function () {
                 .on("end", function () {
                     console.log("add pipe ended!");
 
+                    if (!flag) {
+                        flag = true;
+                        console.log("flagged!");
+                        return;
+                    }
+
                     return gulp.src(src)
+                        .pipe(git.commit("Updated"))
+                        .on("end", function () {
 
-        .pipe(git.commit("Updated"))
-        .on("end", function () {
+                            console.log("commit pipe ended!");
 
-            if (!flag) {
-                flag = true;
-                console.log("flagged!");
-                return;
-            }
+                            return git.push("origin", "master", function (error) {
+                                console.log("push pipe ended!");
 
-            console.log("commit pipe ended!");
-
-            return git.push("origin", "master", function (error) {
-
-                console.log("push pipe ended!");
-
-                if (error) {
-                    console.log("error", error);
-                };
-            });
-        });
+                                if (error) {
+                                    console.log("error", error);
+                                };
+                            });
+                        });
                 });
 });
