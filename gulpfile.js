@@ -10,20 +10,28 @@ gulp.task("watch-save", function () {
 
 gulp.task("commit", function (cb) {
 
-    return new Promise(function (resolve, reject) {
+    //return new Promise(function (resolve, reject) {
 
-        gulp.src(src)
-            .pipe(git.add({ args: "-A" }))
-            .pipe(git.commit("Updated"))
-            .on("end", function () {
-                console.log("pipe ended!");
-                return cb();
+    return gulp.src(src)
+        .pipe(git.add({ args: "-A" }))
+        .pipe(git.commit("Updated"))
+        .on("end", function () {
+
+            console.log("commit pipe ended!");
+
+            return git.push("origin", "master", function (error) {
+                if (error) throw error;
+
+                console.log("push pipe ended!");
             });
 
-        console.log("test");
+            //return cb();
+        });
 
-        resolve();
-    });
+    console.log("test");
+
+    //    resolve();
+    //});
 });
 
 gulp.task("push", function () {
