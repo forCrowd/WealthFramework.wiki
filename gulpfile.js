@@ -20,9 +20,12 @@ gulp.task("commit", function (cb) {
             console.log("commit pipe ended!");
 
             return git.push("origin", "master", function (error) {
-                if (error) throw error;
 
                 console.log("push pipe ended!");
+
+                if (error) throw error;
+
+                //console.log("push pipe ended!");
             });
 
             //return cb();
