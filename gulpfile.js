@@ -26,7 +26,7 @@ gulp.task("commit", function (cb) {
             if (!flag) {
                 flag = true;
                 console.log("flagged!");
-                return cb();
+                return;
             }
 
             console.log("commit pipe ended!");
