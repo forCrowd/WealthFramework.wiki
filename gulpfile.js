@@ -31,7 +31,7 @@ gulp.task("commit", function (cb) {
 
             console.log("commit pipe ended!");
 
-            Rx.Observable.timer(1000).subscribe(function () {
+            //Rx.Observable.timer(1000).subscribe(function () {
 
                 console.log("about to..");
 
@@ -43,7 +43,7 @@ gulp.task("commit", function (cb) {
                         console.log("error", error);
                     };
                 });
-            });
+            //});
         });
 
     console.log("test");
