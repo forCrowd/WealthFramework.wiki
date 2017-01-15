@@ -19,7 +19,9 @@ gulp.task("save", function () {
         .pipe(git.add({ args: "-A" }))
                 .on("end", function () {
                     console.log("add pipe ended!");
-                })
+
+                    return gulp.src(src)
+
         .pipe(git.commit("Updated"))
         .on("end", function () {
 
@@ -40,4 +42,5 @@ gulp.task("save", function () {
                 };
             });
         });
+                });
 });
