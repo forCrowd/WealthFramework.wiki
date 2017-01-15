@@ -8,10 +8,14 @@ gulp.task("watch-save", function () {
     gulp.watch(src, ["commit", "push"]);
 });
 
-gulp.task("commit", function(){  
-  return gulp.src(src)
-    .pipe(git.add({args: "-A"}))
-	.pipe(git.commit("Updated"));
+gulp.task("commit", function(){
+	return new Promise(function(resolve, reject) {
+		gulp.src(src)
+		.pipe(git.add({args: "-A"}))
+		.pipe(git.commit("Updated"));
+		
+		resolve();
+  };
 });
 
 gulp.task("push", function () {
