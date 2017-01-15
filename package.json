@@ -1,0 +1,23 @@
+{
+    "name": "wealth-economy.wiki",
+    "version": "1.0.0",
+    "description": "",
+    "main": "Home.md",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/forCrowd/WealthEconomy.wiki.git"
+    },
+    "author": "forCrowd Foundation",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/forCrowd/WealthEconomy.wiki/issues"
+    },
+    "homepage": "https://github.com/forCrowd/WealthEconomy.wiki#readme",
+    "devDependencies": {
+        "gulp": "3.9.1",
+		"gulp-git": "1.12.0"
+    }
+}
