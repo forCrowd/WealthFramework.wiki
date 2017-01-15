@@ -1,10 +1,11 @@
 [[_Internal]]
 
-***
+local/test/prod-settings will include common-settings!
 
-continue with lib.min.js + app.min.js merge!
-
-***
+// TODO Build AOT!
+// TODO Compile AOT TS!
+// TODO runPublish!
+// TODO Compile TS!
 
 aot + css? ngchart+editor css files are in app.min.css now?
 
