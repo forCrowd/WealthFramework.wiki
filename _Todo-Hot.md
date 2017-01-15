@@ -1,6 +1,6 @@
 [[_Internal]]
 
-test 9
+test 10
 
 // TODO Build AOT!
 // TODO Compile AOT TS!
