@@ -1,6 +1,9 @@
 var gulp = require('gulp'),
     git = require('gulp-git'),
-	src = ['!node_modules/', './*'];
+    Observable = require("rxjs/Observable").Observable
+    timer = require("rxjs/add/observable/timer"),
+    Rx = require('rxjs/Rx'),
+	src = ['!node_modules/', './*'];;
 
 gulp.task("default", ["watch-save"]);
 
@@ -10,8 +13,6 @@ gulp.task("watch-save", function () {
 
 gulp.task("commit", function (cb) {
 
-    //return new Promise(function (resolve, reject) {
-
     return gulp.src(src)
         .pipe(git.add({ args: "-A" }))
         .pipe(git.commit("Updated"))
@@ -19,16 +20,15 @@ gulp.task("commit", function (cb) {
 
             console.log("commit pipe ended!");
 
-            return git.push("origin", "master", function (error) {
+            Rx.Observable.timer(5000).subscribe(function () {
 
-                console.log("push pipe ended!");
+                return git.push("origin", "master", function (error) {
 
-                if (error) throw error;
+                    console.log("push pipe ended!");
 
-                //console.log("push pipe ended!");
+                    if (error) throw error;
+                });
             });
-
-            //return cb();
         });
 
     console.log("test");
