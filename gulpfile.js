@@ -15,6 +15,9 @@ gulp.task("commit", function (cb) {
 
     return gulp.src(src)
         .pipe(git.add({ args: "-A" }))
+                .on("end", function () {
+                    console.log("add pipe ended!");
+                })
         .pipe(git.commit("Updated"))
         .on("end", function () {
 
