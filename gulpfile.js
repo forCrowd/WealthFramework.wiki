@@ -1,6 +1,6 @@
 var gulp = require('gulp'),
     git = require('gulp-git'),
-    Rx = require('rxjs/Rx'),
+    Rx = require('rxjs/Rx'), // Try to use debounceTime or something and try to prevent saving immediately!
     src = ['!node_modules/', './*'];;
 
 gulp.task("default", ["watch-save"]);
