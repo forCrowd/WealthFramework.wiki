@@ -53,12 +53,9 @@ rollup.js - pull request?
 
 * check this - systemjs.config.js systemjs-plugin-traceur
 
----
 * cmrp not found case ?!?!
 
 * mention admin + sample users in getting started..
-
-* npm install - scripts - gulp default!
 
 ***
 
@@ -71,6 +68,8 @@ article for ng2 sourcemaps?
 profile pictures!
 
 ***
+
+* npm install - scripts - gulp default!
 
 * package.json  
 create a custom script for fonts and settings with "scripts"
