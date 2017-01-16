@@ -30,7 +30,6 @@ tsconfig-aot.json - /app/dev/app.module.ts note ?!
 
 browser sync? https://www.browsersync.io/docs/gulp
 
-
 crazy circular dependency - chart config + item!
 
 https://kangax.github.io/compat-table/es5/
