@@ -21,7 +21,6 @@ crazy circular dependency - chart config + item!
 https://kangax.github.io/compat-table/es5/
 
 rollup.js - pull request?
-
 [00:09:23] TypeError: Cannot read property 'specifier' of undefined
 	at D:\Development\Projects\GitHub\coni2k\WealthEconomy\ng2Client\node_modules\rollup\dist\rollup.js:9557:47
 
