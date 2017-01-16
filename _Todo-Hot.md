@@ -1,5 +1,7 @@
 [[_Internal]]
 
+download it from coni2k/master and test it!
+
 * why?
 ** ngc doesn't produce js - because it doesn't have to (refer to ts files directly), or aot doesn't support latest typescript? (2.0.x)?
 ** target: es2015 output vs es5
