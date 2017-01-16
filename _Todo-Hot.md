@@ -2,6 +2,10 @@
 
 https://johnpapa.net/es5-es2015-typescript/
 
+* why?
+** ngc doesn't produce js - because it doesn't have to (refer to ts files directly), or aot doesn't support latest typescript? (2.0.x)?
+** target: es2015 output vs es5
+
 * test this next time
 * Sync forked master with forCrowd/master
  * git fetch forCrowd
@@ -41,10 +45,6 @@ rollup.js - pull request?
 "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
 
 * check this - systemjs.config.js systemjs-plugin-traceur
-
-* why?
-** ngc doesn't produce js - because it doesn't have to (refer to ts files directly), or aot doesn't support latest typescript? (2.0.x)?
-** target: es2015 output vs es5
 
 * rollup article
 https://medium.com/@jonnysamps/angular-2-bundling-with-rollup-4738d0148a2c#.qh5q024mu
