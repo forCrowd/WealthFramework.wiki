@@ -28,8 +28,11 @@ rollup.js - pull request?
 
 * check this - systemjs.config.js systemjs-plugin-traceur
 
+* why?
+** ngc doesn't produce js - because it doesn't have to (refer to ts files directly), or aot doesn't support latest typescript? (2.0.x)?
+** target: es2015 output vs es5
+
 * rollup article
-http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
 https://medium.com/@jonnysamps/angular-2-bundling-with-rollup-4738d0148a2c#.qh5q024mu
 https://medium.com/@richavyas/aha-moments-from-ngconf-2016-part-1-angular-2-0-compile-cycle-6f462f68632e#.775d52cnm
 https://www.codementor.io/stevebelovarich/tutorials/use-rollup-to-build-angular-2-web-apps-du1089cq5
@@ -44,19 +47,6 @@ https://github.com/angular/angular-cli/issues/1941
 
 * npm install - scripts - gulp default!
 
-rollup environment settings..
-
-rollup tree-shaking test?! with json file? tree shaking only works with es
-
----
-				OKAY, MAYBE THE TEST.JS IS NOT GOOD - SO TRY A SIMPLE TYPESCRIPT + MODULE ES6 OUTPUT AND COMPARE WITH THE TEST.JS AND SEE ?!!?!?!?
-
-				SYSTEMJS BUILDER FILES WERE MODIFIED! undo those changes!
-				
-				
-				try to make systemjs builder + rollup to work - or directly rollup?
-				
-				
 ***
 
 twitter - looking for example
@@ -69,10 +59,6 @@ profile pictures!
 
 ***
 
-aot notes - commonjs to es2015?
-
-* test npm packages with latest node?!
-
 * test this next time
 * Sync forked master with forCrowd/master
  * git fetch forCrowd
@@ -81,21 +67,15 @@ aot notes - commonjs to es2015?
 
 * at the end of 66.3 - don't forget to merge with forcrowd/master!
 
-* .html - cache busting didn't work
-
 * ng2Client optimization
-aot?
-https://angular.io/docs/ts/latest/cookbook/aot-compiler.html
-tree shaking? - rollup?
-https://github.com/rollup/rollup
-
 http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
-http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
 https://github.com/AngularClass/angular2-bootloader
 
 ***
 
-* merge lib.js + app.js?
+* package.json  
+create a custom script for fonts and settings with "scripts"
+https://docs.npmjs.com/misc/scripts
 
 * Loading - https://www.bennadel.com/blog/3105-creating-a-pre-bootstrap-loading-screen-in-angular-2-rc-1.htm
 
@@ -169,12 +149,6 @@ at the moment, probably there is not going to be a problem, since in routing.ts,
 
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
-
-* package.json  
-create a custom script for fonts and settings with "scripts"
-https://docs.npmjs.com/misc/scripts
-
-* tsconfig.json - "./lib" ?
 
 * smartasp.net - .net core? - core works!  
 continue with ngclientcore + webapicore?
