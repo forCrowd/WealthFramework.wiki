@@ -27,6 +27,8 @@ https://github.com/AngularClass/angular2-bootloader
 
 ***
 
+ARTICLES & NOTES
+
 systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
 go back to commonjs and moduleId = module.id
 take a note and if you can find a better approach later on, apply..
@@ -37,26 +39,10 @@ tsconfig-aot.json - /app/dev/app.module.ts note ?!
 
 1. __moduleName explanation? window.aot explanation?
 
-***
-
-browser sync? https://www.browsersync.io/docs/gulp
-
-crazy circular dependency - chart config + item!
-
-https://kangax.github.io/compat-table/es5/
-
 rollup.js - pull request?
 [00:09:23] TypeError: Cannot read property 'specifier' of undefined
 	at D:\Development\Projects\GitHub\coni2k\WealthEconomy\ng2Client\node_modules\rollup\dist\rollup.js:9557:47
-
-* check this - systemjs.config.js systemjs-plugin-traceur
-
-* cmrp not found case ?!?!
-
-* mention admin + sample users in getting started..
-
-***
-
+	
 twitter - looking for example
 
 angular 2 upgrade article?
@@ -64,8 +50,18 @@ angular 2 upgrade article?
 article for ng2 sourcemaps?
 
 profile pictures!
-
+	
 ***
+
+* browser sync? https://www.browsersync.io/docs/gulp
+
+* crazy circular dependency - chart config + item!
+
+* check this - systemjs.config.js systemjs-plugin-traceur
+
+* cmrp not found case ?!?!
+
+* mention admin + sample users in getting started..
 
 * npm install - scripts - gulp default!
 * "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
