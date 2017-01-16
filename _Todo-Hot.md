@@ -1,6 +1,13 @@
 [[_Internal]]
 
-download it from coni2k/master and test it!
+it's ready
+. merge with forcrowd/master
+. pr
+. build prod
+. deploy
+. update master
+. tweet?
+. article?
 
 * why?
 ** ngc doesn't produce js - because it doesn't have to (refer to ts files directly), or aot doesn't support latest typescript? (2.0.x)?
