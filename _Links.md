@@ -5,6 +5,8 @@
 
 * https://www.npmjs.com/package/codelyzer
 
+* https://kangax.github.io/compat-table/es5/
+
 * https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
 * http://www.dotnetcurry.com/angularjs/1320/using-webpack-bundling-with-angular-2
 
