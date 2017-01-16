@@ -49,8 +49,6 @@ rollup.js - pull request?
 [00:09:23] TypeError: Cannot read property 'specifier' of undefined
 	at D:\Development\Projects\GitHub\coni2k\WealthEconomy\ng2Client\node_modules\rollup\dist\rollup.js:9557:47
 
-"start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
-
 * check this - systemjs.config.js systemjs-plugin-traceur
 
 * cmrp not found case ?!?!
@@ -70,7 +68,7 @@ profile pictures!
 ***
 
 * npm install - scripts - gulp default!
-
+* "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
 * package.json  
 create a custom script for fonts and settings with "scripts"
 https://docs.npmjs.com/misc/scripts
