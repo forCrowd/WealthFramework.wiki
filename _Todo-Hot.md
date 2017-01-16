@@ -1,5 +1,21 @@
 [[_Internal]]
 
+https://johnpapa.net/es5-es2015-typescript/
+
+* test this next time
+* Sync forked master with forCrowd/master
+ * git fetch forCrowd
+ * git merge forCrowd/master
+ * git push origin master
+
+* at the end of 66.3 - don't forget to merge with forcrowd/master!
+
+* ng2Client optimization
+http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
+https://github.com/AngularClass/angular2-bootloader
+
+***
+
 systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
 go back to commonjs and moduleId = module.id
 take a note and if you can find a better approach later on, apply..
@@ -14,7 +30,6 @@ tsconfig-aot.json - /app/dev/app.module.ts note ?!
 
 browser sync? https://www.browsersync.io/docs/gulp
 
-https://johnpapa.net/es5-es2015-typescript/
 
 crazy circular dependency - chart config + item!
 
@@ -56,20 +71,6 @@ angular 2 upgrade article?
 article for ng2 sourcemaps?
 
 profile pictures!
-
-***
-
-* test this next time
-* Sync forked master with forCrowd/master
- * git fetch forCrowd
- * git merge forCrowd/master
- * git push origin master
-
-* at the end of 66.3 - don't forget to merge with forcrowd/master!
-
-* ng2Client optimization
-http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
-https://github.com/AngularClass/angular2-bootloader
 
 ***
 
