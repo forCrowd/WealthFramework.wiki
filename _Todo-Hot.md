@@ -5,8 +5,6 @@
 // TODO runPublish!
 // TODO Compile TS!
 
-fonts -> copy-fonts
-
 systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
 go back to commonjs and moduleId = module.id
 take a note and if you can find a better approach later on, apply..
