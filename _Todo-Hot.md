@@ -1,9 +1,6 @@
 [[_Internal]]
 
-gulp - ' "
-
-* why?
-** commonjs include - add rxjs/ method and don't use it, see whether it excludes or includes?
+* gulp - ' "
 
 * ng2Client optimization
 http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
