@@ -1,7 +1,6 @@
 [[_Internal]]
 
-* ng2Client optimization
-https://github.com/AngularClass/angular2-bootloader
+* https://blog.nrwl.io/essential-angular-2-compilation-cfbebf9bb6e4#.5hkedhec1
 
 ***
 
