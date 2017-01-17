@@ -1,9 +1,8 @@
 [[_Internal]]
 
-* https://blog.nrwl.io/essential-angular-2-compilation-cfbebf9bb6e4#.5hkedhec1
-* https://blog.nrwl.io/enable-lazy-loading-in-angular-2-apps-8298916056#.bw9lxq4cd
+* Lazy Loading - https://blog.nrwl.io/enable-lazy-loading-in-angular-2-apps-8298916056#.bw9lxq4cd
 
-* ng2Client optimization https://github.com/AngularClass/angular2-bootloader
+* Angular 2 Bootloader - https://github.com/AngularClass/angular2-bootloader
 
 * https://www.npmjs.com/package/codelyzer
 
