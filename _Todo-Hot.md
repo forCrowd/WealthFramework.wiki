@@ -1,7 +1,5 @@
 [[_Internal]]
 
-* gulp - ' "
-
 * ng2Client optimization
 http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
 https://medium.com/@jonnysamps/angular-2-bundling-with-rollup-4738d0148a2c#.qh5q024mu
