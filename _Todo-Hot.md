@@ -12,7 +12,6 @@ https://medium.com/@richavyas/aha-moments-from-ngconf-2016-part-1-angular-2-0-co
 https://www.codementor.io/stevebelovarich/tutorials/use-rollup-to-build-angular-2-web-apps-du1089cq5
 https://github.com/AngularClass/angular2-bootloader
 
-
 ***
 
 ARTICLES & NOTES
