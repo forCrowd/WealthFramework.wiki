@@ -1,14 +1,5 @@
 [[_Internal]]
 
-        "@angular/compiler": "2.4.2",
-		<div class="col-md-12 g-mb-50">
-
-it's ready
-. merge with forcrowd/master
-. pr
-. build prod
-. deploy
-. update master
 . tweet?
 . article?
 
