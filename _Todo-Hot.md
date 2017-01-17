@@ -1,7 +1,6 @@
 [[_Internal]]
 
 * ng2Client optimization
-http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
 https://medium.com/@jonnysamps/angular-2-bundling-with-rollup-4738d0148a2c#.qh5q024mu
 https://medium.com/@richavyas/aha-moments-from-ngconf-2016-part-1-angular-2-0-compile-cycle-6f462f68632e#.775d52cnm
 https://www.codementor.io/stevebelovarich/tutorials/use-rollup-to-build-angular-2-web-apps-du1089cq5
