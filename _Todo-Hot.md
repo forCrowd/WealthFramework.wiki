@@ -3,7 +3,6 @@
 gulp - ' "
 
 * why?
-** target: es2015 output vs es5
 ** commonjs include - add rxjs/ method and don't use it, see whether it excludes or includes?
 
 * ng2Client optimization
