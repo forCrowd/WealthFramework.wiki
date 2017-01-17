@@ -1,22 +1,11 @@
 [[_Internal]]
 
-. tweet?
-. article?
-
 * why?
 ** ngc doesn't produce js - because it doesn't have to (refer to ts files directly), or aot doesn't support latest typescript? (2.0.x)?
 ** target: es2015 output vs es5
 ** commonjs include - add rxjs/ method and don't use it, see whether it excludes or includes?
 
 https://johnpapa.net/es5-es2015-typescript/
-
-* test this next time
-* Sync forked master with forCrowd/master
- * git fetch forCrowd
- * git merge forCrowd/master
- * git push origin master
-
-* at the end of 66.3 - don't forget to merge with forcrowd/master!
 
 * ng2Client optimization
 http://blog.angular-university.io/how-to-run-angular-2-in-production-today/
