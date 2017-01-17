@@ -24,6 +24,7 @@ go back to commonjs and moduleId = module.id
 take a note and if you can find a better approach later on, apply..
 
 AOT CORRECT VS + TS CONFIGURATION! medium ?!!?
+https://github.com/rollup/rollup/issues/1175
 
 tsconfig-aot.json - /app/dev/app.module.ts note ?!
 
