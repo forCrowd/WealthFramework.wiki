@@ -1,5 +1,7 @@
 [[_Internal]]
 
+        "@angular/compiler": "2.4.2",
+
 it's ready
 . merge with forcrowd/master
 . pr
