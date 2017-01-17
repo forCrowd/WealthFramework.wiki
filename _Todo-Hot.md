@@ -1,7 +1,6 @@
 [[_Internal]]
 
 * ng2Client optimization
-https://www.codementor.io/stevebelovarich/tutorials/use-rollup-to-build-angular-2-web-apps-du1089cq5
 https://github.com/AngularClass/angular2-bootloader
 
 ***
