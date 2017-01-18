@@ -1,5 +1,3 @@
-Internal pages for the project
-
 * [[_Todo Hot]]
 * [[_Todo General]]
 * [[_Git Commands]]
