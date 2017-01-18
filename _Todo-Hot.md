@@ -1,6 +1,8 @@
 [[_Internal]]
 
 "breeze-client": "npm:breeze-client", base.debug
+        "breeze-client-labs": "1.5.12",
+
 
 ARTICLES & NOTES
 
