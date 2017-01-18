@@ -1,9 +1,5 @@
 [[_Internal]]
 
-* https://blog.nrwl.io/essential-angular-2-compilation-cfbebf9bb6e4#.5hkedhec1
-
-***
-
 ARTICLES & NOTES
 
 systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
