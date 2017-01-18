@@ -1,5 +1,7 @@
 [[_Internal]]
 
+"breeze-client": "npm:breeze-client", base.debug
+
 ARTICLES & NOTES
 
 rollup.js - pull request?
