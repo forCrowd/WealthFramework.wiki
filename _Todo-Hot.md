@@ -7,8 +7,6 @@ https://github.com/rollup/rollup/issues/1175
 
 tsconfig-aot.json - /app/dev/app.module.ts note ?!
 
-1. __moduleName explanation? window.aot explanation?
-
 rollup.js - pull request?
 [00:09:23] TypeError: Cannot read property 'specifier' of undefined
 	at D:\Development\Projects\GitHub\coni2k\WealthEconomy\ng2Client\node_modules\rollup\dist\rollup.js:9557:47
