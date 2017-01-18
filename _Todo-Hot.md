@@ -2,10 +2,6 @@
 
 ARTICLES & NOTES
 
-systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
-go back to commonjs and moduleId = module.id
-take a note and if you can find a better approach later on, apply..
-
 AOT CORRECT VS + TS CONFIGURATION! medium ?!!?
 https://github.com/rollup/rollup/issues/1175
 
@@ -24,6 +20,12 @@ angular 2 upgrade article?
 article for ng2 sourcemaps?
 
 profile pictures!
+
+systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
+go back to commonjs and moduleId = module.id
+take a note and if you can find a better approach later on, apply..
+
+One of the perks that your mother works at a computer shop..
 	
 ***
 
