@@ -2,6 +2,8 @@
 
 ARTICLES & NOTES
 
+http://stackoverflow.com/questions/41740545/angular-aot-rollup-could-not-resolve-app-module-ngfactory
+
 "files": [
 	"app/app.module.ts"
 ],
@@ -11,9 +13,6 @@ ARTICLES & NOTES
 }
 
 window.aot ?!?!?!?
-
-AOT CORRECT VS + TS CONFIGURATION! medium ?!!?
-https://github.com/rollup/rollup/issues/1175
 
 twitter - looking for example
 
