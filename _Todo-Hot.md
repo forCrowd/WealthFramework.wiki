@@ -2,6 +2,16 @@
 
 ARTICLES & NOTES
 
+"files": [
+	"app/app.module.ts"
+],
+"angularCompilerOptions": {
+	"genDir": "aot",
+	"skipMetadataEmit": true
+}
+
+window.aot ?!?!?!?
+
 AOT CORRECT VS + TS CONFIGURATION! medium ?!!?
 https://github.com/rollup/rollup/issues/1175
 
