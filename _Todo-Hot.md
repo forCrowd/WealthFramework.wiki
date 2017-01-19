@@ -2,25 +2,11 @@
 
 ARTICLES & NOTES
 
-http://stackoverflow.com/questions/41740545/angular-aot-rollup-could-not-resolve-app-module-ngfactory
-
-"files": [
-	"app/app.module.ts"
-],
-"angularCompilerOptions": {
-	"genDir": "aot",
-	"skipMetadataEmit": true
-}
-
-tslint
-
-window.aot ?!?!?!?
-
-twitter - looking for example
-
 angular 2 upgrade article?
 
 article for ng2 sourcemaps?
+
+twitter - looking for example
 
 profile pictures!
 
