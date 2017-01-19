@@ -12,6 +12,8 @@ http://stackoverflow.com/questions/41740545/angular-aot-rollup-could-not-resolve
 	"skipMetadataEmit": true
 }
 
+tslint
+
 window.aot ?!?!?!?
 
 twitter - looking for example
