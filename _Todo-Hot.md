@@ -20,8 +20,6 @@ One of the perks that your mother works at a computer shop..
 
 * browser sync? https://www.browsersync.io/docs/gulp
 
-* crazy circular dependency - chart config + item!
-
 * check this - systemjs.config.js systemjs-plugin-traceur
 
 * mention admin + sample users in getting started..
