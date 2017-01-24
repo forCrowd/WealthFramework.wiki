@@ -1,5 +1,9 @@
 [[_Internal]]
 
+
+resource-pool-service
+
+
 ARTICLES & NOTES
 
 angular 2 upgrade article?
