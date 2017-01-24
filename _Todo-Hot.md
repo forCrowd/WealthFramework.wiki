@@ -1,11 +1,5 @@
 [[_Internal]]
 
-
-resource-pool-service
-
-// Add the record into fetched list
-this.fetchedList.push(resourcePool.Id);
-
 ARTICLES & NOTES
 
 angular 2 upgrade article?
