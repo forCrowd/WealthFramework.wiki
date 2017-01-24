@@ -3,6 +3,8 @@
 
 resource-pool-service
 
+// Add the record into fetched list
+this.fetchedList.push(resourcePool.Id);
 
 ARTICLES & NOTES
 
@@ -27,8 +29,6 @@ One of the perks that your mother works at a computer shop..
 * crazy circular dependency - chart config + item!
 
 * check this - systemjs.config.js systemjs-plugin-traceur
-
-* cmrp not found case ?!?!
 
 * mention admin + sample users in getting started..
 
