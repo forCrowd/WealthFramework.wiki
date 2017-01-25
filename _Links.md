@@ -1,11 +1,5 @@
 [[_Internal]]
 
-* Lazy Loading - https://blog.nrwl.io/enable-lazy-loading-in-angular-2-apps-8298916056#.bw9lxq4cd
-
-* Angular 2 Bootloader - https://github.com/AngularClass/angular2-bootloader
-
-* https://www.npmjs.com/package/codelyzer
-
 * https://kangax.github.io/compat-table/es5/
 
 * https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
