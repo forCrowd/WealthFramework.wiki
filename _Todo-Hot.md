@@ -20,7 +20,7 @@ One of the perks that your mother works at a computer shop..
 
 * browser sync? https://www.browsersync.io/docs/gulp
 
-* mention admin + sample users in getting started..
+* mention admin + sample users in getting started
 
 * npm install - scripts - gulp default!
 * "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
@@ -108,8 +108,6 @@ continue with ngclientcore + webapicore?
 
 * jasmine tests?  
 https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/  
-
-* package.json - dependencies vs devDependencies - if ngClient will become a package, which packages are necessary to use it, put them in 'dep', which ones are required to for dev, put them in 'dev'.
 
 * 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
