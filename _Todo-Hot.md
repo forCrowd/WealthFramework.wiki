@@ -30,9 +30,6 @@ https://docs.npmjs.com/misc/scripts
 
 * Loading - https://www.bennadel.com/blog/3105-creating-a-pre-bootstrap-loading-screen-in-angular-2-rc-1.htm
 
-* gulp publish tasks - try to keep modifiedon attribute the same with original file - without this, filezilla is always trying to overwrite publish with test & prod!
-https://www.npmjs.com/package/gulp-changed
-
 * breezejs DeletedKeys  
  * http://breeze.github.io/doc-js/server-dataserviceadapter.html#a-successful-saveresult
  * http://breeze.github.io/doc-js/saving-changes.html#the-save-response
