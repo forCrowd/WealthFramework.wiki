@@ -13,17 +13,8 @@
 
 * browser sync? https://www.browsersync.io/docs/gulp
 * tslint + codelyzer
+https://github.com/DanWahlin/AngularIn20TypeScript
 * https://github.com/grafana/grafana
-* https://kwilson.io/blog/writing-cleaner-angularjs-with-typescript-and-controlleras/
-* http://blog.scottlogic.com/2014/08/26/StrongTypingWithAngularJS.html
-* https://www.typescriptlang.org/docs/handbook/asp-net-4.html
-* https://code.visualstudio.com/Docs/languages/typescript
-* http://www.dotnetcurry.com/angularjs/1016/angularjs-typescript-single-page-apps-spa
-* http://www.developerhandbook.com/typescript/writing-angularjs-1-x-with-typescript/
-* https://github.com/tastejs/todomvc/tree/gh-pages/examples/typescript-angular
-* http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp
-* https://johnpapa.net/typescriptpost4/
-
 * https://github.com/domaindrivendev/Ahoy
 * Issue tracker - zenhub, waffle.io
 * google search console - sitemap
