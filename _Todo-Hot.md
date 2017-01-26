@@ -15,25 +15,13 @@ One of the perks that your mother works at a computer shop..
 	
 ***
 
-* mention admin + sample users in getting started
-
 * npm install - scripts - gulp default!
 * "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
 * package.json  
 create a custom script for fonts and settings with "scripts"
 https://docs.npmjs.com/misc/scripts
 
-* breezejs DeletedKeys  
- * http://breeze.github.io/doc-js/server-dataserviceadapter.html#a-successful-saveresult
- * http://breeze.github.io/doc-js/saving-changes.html#the-save-response
-
 * typescript Object Rest & Spread - can be used in manager page?
-
-* show info box display at the top, even it's scrolled down?
-
-* try to remove resource-pool-viewer
-
-* anonymous -> guest?
 
 * username - prevent fixed (_system + all physical files folders?)
 * changeUserName doesn't update datacontext's fetchedUsers array!
