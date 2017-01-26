@@ -12,6 +12,9 @@ https://github.com/DanWahlin/AngularIn20TypeScript
 * https://github.com/grafana/grafana
 * https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
 * https://github.com/domaindrivendev/Ahoy
+* breezejs DeletedKeys  
+ * http://breeze.github.io/doc-js/server-dataserviceadapter.html#a-successful-saveresult
+ * http://breeze.github.io/doc-js/saving-changes.html#the-save-response 
 * breeze save error extension http://breeze.github.io/doc-breeze-labs/save-error-extensions.html
 * breeze metadata helper http://breeze.github.io/doc-breeze-labs/metadata-helper.html
 * chutzpah - https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File
