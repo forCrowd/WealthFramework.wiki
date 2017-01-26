@@ -11,15 +11,9 @@ twitter - looking for example
 profile pictures!
 https://en.wikipedia.org/wiki/File:2000_Holden_Astra_(TS)_CD_Olympic_Edition_5-door_hatchback_(2015-07-10)_01.jpg
 
-systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
-go back to commonjs and moduleId = module.id
-take a note and if you can find a better approach later on, apply..
-
 One of the perks that your mother works at a computer shop..
 	
 ***
-
-* browser sync? https://www.browsersync.io/docs/gulp
 
 * mention admin + sample users in getting started
 
