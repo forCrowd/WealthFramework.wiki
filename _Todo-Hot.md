@@ -5,8 +5,9 @@
     }
 	??
 
-app.routing - add components as declarating
-logger - add toaster as provider
+import { BreezeBridgeAngular2Module } from "breeze-bridge-angular2";
+import { CustomEntityManager } from "./services/custom-entity-manager.service";
+
 and etc.! yeter bea!
 
 ARTICLES & NOTES
