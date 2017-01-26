@@ -23,7 +23,6 @@ https://docs.npmjs.com/misc/scripts
 
 * typescript Object Rest & Spread - can be used in manager page?
 
-* username - prevent fixed (_system + all physical files folders?)
 * changeUserName doesn't update datacontext's fetchedUsers array!
 
 * fielddatatype updated events?
