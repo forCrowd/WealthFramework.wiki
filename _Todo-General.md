@@ -192,6 +192,7 @@ multiplier - n/a
 result of datetime (ticks) index is bit useless? need reference a start or end date as a reference?
 
 * 3rd party - Check & Review Later
+ * tslint + codelyzer
  * https://github.com/domaindrivendev/Ahoy
  * Issue tracker - zenhub, waffle.io
  * google search console - sitemap
