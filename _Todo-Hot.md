@@ -1,5 +1,9 @@
 [[_Internal]]
 
+app.routing - add components as declarating
+logger - add toaster as provider
+and etc.! yeter bea!
+
 ARTICLES & NOTES
 
 angular 2 upgrade article?
