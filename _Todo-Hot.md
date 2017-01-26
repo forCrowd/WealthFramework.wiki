@@ -11,6 +11,7 @@ article for ng2 sourcemaps?
 twitter - looking for example
 
 profile pictures!
+https://en.wikipedia.org/wiki/File:2000_Holden_Astra_(TS)_CD_Olympic_Edition_5-door_hatchback_(2015-07-10)_01.jpg
 
 systemjs es2015 didnt work - module is undefined and __moduleName doesnt work
 go back to commonjs and moduleId = module.id
