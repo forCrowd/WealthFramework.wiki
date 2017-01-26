@@ -23,8 +23,6 @@ One of the perks that your mother works at a computer shop..
 create a custom script for fonts and settings with "scripts"
 https://docs.npmjs.com/misc/scripts
 
-* Loading - https://www.bennadel.com/blog/3105-creating-a-pre-bootstrap-loading-screen-in-angular-2-rc-1.htm
-
 * breezejs DeletedKeys  
  * http://breeze.github.io/doc-js/server-dataserviceadapter.html#a-successful-saveresult
  * http://breeze.github.io/doc-js/saving-changes.html#the-save-response
@@ -60,7 +58,7 @@ sample: 'Name' is required!
 ---
 Canload + async routes
 https://angular.io/docs/ts/latest/guide/router.html
-	
+
 routerstate
 
 // Navigate with relative link
