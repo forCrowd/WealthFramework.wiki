@@ -17,6 +17,8 @@
 Currently direct income & multiplier field types can only be added once per element (or resource pool)? If this is true, apply validations & tests
 
 * ng2Client - Misc
+ * Better way to pass parameters to components? - ng2 components should always get their params with Input, not through activatedRouteParams.
+ Create something smart that understands the component's inputs and checks activatedRouteParams?
  * Try to use es2015 with systemjs? Currently doesn't work, there is a problem with moduleId: module.id
 app.component.html 404 (Not Found)
 
