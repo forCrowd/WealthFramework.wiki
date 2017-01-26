@@ -17,7 +17,8 @@
 Currently direct income & multiplier field types can only be added once per element (or resource pool)? If this is true, apply validations & tests
 
 * ng2Client - Misc
- * Try to use es2015 with systemjs? Currently doesn't work, there is a problem with moduleId: module.id & external components (html, css?)
+ * Try to use es2015 with systemjs? Currently doesn't work, there is a problem with moduleId: module.id
+app.component.html 404 (Not Found)
 
 * ngClient - Entities & Factories
  * elementField.js - DataType prop uses 'broadcast' and dataContext handles this event to create the actual event
