@@ -2,6 +2,7 @@
 
 * Major Updates
  * New UI - admin - 2 weeks
+  * show info box display at the top, even it's scrolled down?
  * Asp.Net Core
  * OData v4
  * Continues Integration - Appveyor || Travis CI || JetBrains || https://dependencyci.com/?
