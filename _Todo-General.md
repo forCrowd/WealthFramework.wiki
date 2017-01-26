@@ -190,31 +190,3 @@ element - n/a
 resource - ~decimal
 multiplier - n/a
 result of datetime (ticks) index is bit useless? need reference a start or end date as a reference?
-
-* 3rd party - Check & Review Later
- * tslint + codelyzer
- * https://github.com/domaindrivendev/Ahoy
- * Issue tracker - zenhub, waffle.io
- * google search console - sitemap
- * breeze save error extension http://breeze.github.io/doc-breeze-labs/save-error-extensions.html
- * breeze metadata helper http://breeze.github.io/doc-breeze-labs/metadata-helper.html
- * angularjs conventions; https://github.com/mgechev/angularjs-style-guide
- * chutzpah - https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File
- * web api throttling!
- * automapper - useful library, do we need it?
- * html minifier: https://github.com/deanhume/html-minifier | https://www.npmjs.com/package/gulp-minify-html
- * creative commons?
- * Token binding protocol? HTTP/2 Support?
- * http://namevine.com/#/forcrowd
- * shields.io for badges
- * Nice tool: http://www.mail-tester.com/
- * request validation -> html agility pack?
- * coded ui test or canopy or ..? web iu testers?
- * http://www.postsharp.net/aspects#examples
- * elastic search?
- * https://github.com/hazzik/DelegateDecompiler
- * datasets endpoints? https://github.com/datasets/gdp/blob/master/data/gdp.csv
- * code contracts?
- * Install-Package DynamicQuery?
- * http://www.hanselman.com/blog/crossbrowserdebuggingintegratedintovisualstudiowithbrowserstack.aspx
- * https://www.runscope.com/signup
