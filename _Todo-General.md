@@ -16,6 +16,9 @@
  * field restrictions, one multiplier, one incomefield - server side validation?
 Currently direct income & multiplier field types can only be added once per element (or resource pool)? If this is true, apply validations & tests
 
+* ng2Client - Misc
+ * Try to use es2015 with systemjs? Currently doesn't work, there is a problem with moduleId: module.id & external components (html, css?)
+
 * ngClient - Entities & Factories
  * elementField.js - DataType prop uses 'broadcast' and dataContext handles this event to create the actual event
 seems nice, and it could be used in other cases.
@@ -103,12 +106,6 @@ With UserAware, should we also mention which actions are allowed?
  * Account lockout
  * rememberMe - register user auto login: false - external login vm.rememberMe?
 
-* Glimpse
- * find a way to log sql queries! glimpse?
- * glimpse webapi (trace for instance) doesn't work for the moment - check it again later
- * elmah for glimpse. necessary?
- * Remote server? http://blog.getglimpse.com/2013/12/09/protect-glimpse-axd-with-your-custom-runtime-policy/
-
 * ngClient - UI
  * Text editor for ResourcePool - Description + Cell - StringValue? http://textangular.com/
  * my ratings / show all users' ratings should be applied each section separately (cmrp rate, field rating, element cell value)
@@ -138,6 +135,12 @@ Or in some cases, it should do it automatically (like in resourcePoolEditor samp
  * enable auto test for appveyor - currently it fails probably because it can't create the db?
  * http://www.asp.net/web-api/overview/testing-and-debugging/mocking-entity-framework-when-unit-testing-aspnet-web-api-2
  * dependecy injection necessary? - Autofac, Ninject, Unity or ? Check their websites - Check Asp.Net Identity as a sample
+
+* Glimpse
+ * find a way to log sql queries! glimpse?
+ * glimpse webapi (trace for instance) doesn't work for the moment - check it again later
+ * elmah for glimpse. necessary?
+ * Remote server? http://blog.getglimpse.com/2013/12/09/protect-glimpse-axd-with-your-custom-runtime-policy/
 
 * Misc
  * google search console - sitemap
