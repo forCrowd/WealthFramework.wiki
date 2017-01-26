@@ -3,6 +3,8 @@
 * https://www.livecoding.tv/
 * http://www.primefaces.org/primeng/#/
 
+* https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/
+* 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 * browser sync? https://www.browsersync.io/docs/gulp
 * tslint + codelyzer
 https://github.com/DanWahlin/AngularIn20TypeScript
