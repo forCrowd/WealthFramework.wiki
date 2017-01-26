@@ -144,6 +144,7 @@ Or in some cases, it should do it automatically (like in resourcePoolEditor samp
  * Remote server? http://blog.getglimpse.com/2013/12/09/protect-glimpse-axd-with-your-custom-runtime-policy/
 
 * Misc
+ * mention admin + sample users in getting started
  * google search console - sitemap
  * application manager - allows admin to update appSettings & restarts the app?
  * isAnonymous -> add as a guest role
