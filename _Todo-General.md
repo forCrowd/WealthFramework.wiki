@@ -149,8 +149,8 @@ Or in some cases, it should do it automatically (like in resourcePoolEditor samp
 * Misc
  * mention admin + sample users in getting started
  * google search console - sitemap
- * application manager - allows admin to update appSettings & restarts the app?
  * isAnonymous -> add as a guest role
+ * application manager - allows admin to update appSettings & restarts the app?
  * permissions - instead of enableresourcepooladdition field to control whether user can enter userresourcepoolrate, handle it with permissions - if the user has a right to enter or not? same goes for FieldIndex ratings
  * Database performance: Suggests to create a separate username field with index http://blogs.msdn.com/b/webdev/archive/2015/02/11/improve-performance-by-optimizing-queries-for-asp-net-identity-and-other-membership-providers.aspx
  * __migrationhistory createdon field error - it seems there is not much to do, it also might be about glimpse?
