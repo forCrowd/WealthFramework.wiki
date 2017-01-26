@@ -1,23 +1,16 @@
 [[_Internal]]
 
-* Browser compatibilities - https://kangax.github.io/compat-table/es5/
-
-* https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
-* http://www.dotnetcurry.com/angularjs/1320/using-webpack-bundling-with-angular-2
-
-* D3.js
-* underscore
-* boba
-* phantom.js
 * https://www.livecoding.tv/
 
 * browser sync? https://www.browsersync.io/docs/gulp
 * tslint + codelyzer
 https://github.com/DanWahlin/AngularIn20TypeScript
+* underscore
+* phantom.js
+* D3.js
 * https://github.com/grafana/grafana
+* https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
 * https://github.com/domaindrivendev/Ahoy
-* Issue tracker - zenhub, waffle.io
-* google search console - sitemap
 * breeze save error extension http://breeze.github.io/doc-breeze-labs/save-error-extensions.html
 * breeze metadata helper http://breeze.github.io/doc-breeze-labs/metadata-helper.html
 * chutzpah - https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File
@@ -27,7 +20,6 @@ https://github.com/DanWahlin/AngularIn20TypeScript
 * Token binding protocol? HTTP/2 Support?
 * http://namevine.com/#/forcrowd
 * shields.io for badges
-* Nice tool: http://www.mail-tester.com/
 * request validation -> html agility pack?
 * coded ui test or canopy or ..? web iu testers?
 * http://www.postsharp.net/aspects#examples
@@ -38,6 +30,10 @@ https://github.com/DanWahlin/AngularIn20TypeScript
 * Install-Package DynamicQuery?
 * http://www.hanselman.com/blog/crossbrowserdebuggingintegratedintovisualstudiowithbrowserstack.aspx
 * https://www.runscope.com/signup
+
+Useful Tools
+* https://kangax.github.io/compat-table/es5/
+* http://www.mail-tester.com/
 
 Industries
 * https://biz.yahoo.com/p/sum_conameu.html
