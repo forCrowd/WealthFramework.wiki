@@ -1,6 +1,6 @@
 [[_Internal]]
 
-* https://kangax.github.io/compat-table/es5/
+* Browser compatibilities - https://kangax.github.io/compat-table/es5/
 
 * https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
 * http://www.dotnetcurry.com/angularjs/1320/using-webpack-bundling-with-angular-2
@@ -21,6 +21,31 @@
 * https://github.com/tastejs/todomvc/tree/gh-pages/examples/typescript-angular
 * http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp
 * https://johnpapa.net/typescriptpost4/
+
+* tslint + codelyzer
+* https://github.com/domaindrivendev/Ahoy
+* Issue tracker - zenhub, waffle.io
+* google search console - sitemap
+* breeze save error extension http://breeze.github.io/doc-breeze-labs/save-error-extensions.html
+* breeze metadata helper http://breeze.github.io/doc-breeze-labs/metadata-helper.html
+* chutzpah - https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File
+* web api throttling!
+* automapper - useful library, do we need it?
+* creative commons?
+* Token binding protocol? HTTP/2 Support?
+* http://namevine.com/#/forcrowd
+* shields.io for badges
+* Nice tool: http://www.mail-tester.com/
+* request validation -> html agility pack?
+* coded ui test or canopy or ..? web iu testers?
+* http://www.postsharp.net/aspects#examples
+* elastic search?
+* https://github.com/hazzik/DelegateDecompiler
+* datasets endpoints? https://github.com/datasets/gdp/blob/master/data/gdp.csv
+* code contracts?
+* Install-Package DynamicQuery?
+* http://www.hanselman.com/blog/crossbrowserdebuggingintegratedintovisualstudiowithbrowserstack.aspx
+* https://www.runscope.com/signup
 
 Industries
 * https://biz.yahoo.com/p/sum_conameu.html
