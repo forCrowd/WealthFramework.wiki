@@ -11,6 +11,8 @@
 * phantom.js
 * https://www.livecoding.tv/
 
+* browser sync? https://www.browsersync.io/docs/gulp
+* tslint + codelyzer
 * https://github.com/grafana/grafana
 * https://kwilson.io/blog/writing-cleaner-angularjs-with-typescript-and-controlleras/
 * http://blog.scottlogic.com/2014/08/26/StrongTypingWithAngularJS.html
@@ -22,7 +24,6 @@
 * http://weblogs.asp.net/dwahlin/creating-a-typescript-workflow-with-gulp
 * https://johnpapa.net/typescriptpost4/
 
-* tslint + codelyzer
 * https://github.com/domaindrivendev/Ahoy
 * Issue tracker - zenhub, waffle.io
 * google search console - sitemap
