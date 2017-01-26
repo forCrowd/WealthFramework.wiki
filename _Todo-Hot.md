@@ -32,8 +32,6 @@ https://docs.npmjs.com/misc/scripts
 
 * typescript Object Rest & Spread - can be used in manager page?
 
-* changeUserName doesn't update datacontext's fetchedUsers array!
-
 * fielddatatype updated events?
 element field - datatype & indexenabled events - move these logic to manage+save (update) elementfield
 it's difficult to handle like this and also it should make these changes, after "save" operation, not during the edit mode
@@ -76,12 +74,6 @@ ActivatedRoute - instead of window.location? nooo...
 always use click, not routerlink - always navigate through click?
 components should not use activedroute etc. they should always get params through router? or parent component?
 
-----
-dataContext.resolveCurrentUser() method should always be called before related functions in dataContext + resource-pool-service
-currently they store this in local variable, but actually it's not CERTAIN that this local variable will have its value before related functions (like getResourcePoolExpanded)
-in order to avoid this, either always pass user as parameter to these functions, or find a way to initialize services after resolveCurrentUser() function?
-at the moment, probably there is not going to be a problem, since in routing.ts, all views use CurrentUserResolve class to call resolveCurrentUser method, so these two services local variables will their value on time (but still not CERTAIN)
-
 ***
 
 * contributors page - mission2 - Reviewed on + sync.
@@ -91,11 +83,6 @@ let them create a new cmrp, through client, webapi, sql-server?
 continue with ngclientcore + webapicore?
 
 * open/public intel service
-
-* jasmine tests?  
-https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/  
-
-* 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 
 * expand('User' - brings all user info ?!?!? http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-queries
 
