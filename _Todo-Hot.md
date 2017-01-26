@@ -1,7 +1,5 @@
 [[_Internal]]
 
-* https://www.npmjs.com/package/codelyzer
-
 ARTICLES & NOTES
 
 angular 2 upgrade article?
