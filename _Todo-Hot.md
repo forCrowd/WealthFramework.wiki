@@ -1,5 +1,10 @@
 [[_Internal]]
 
+    getReturnUrl(): any {
+        return this.dataService.loginReturnUrl || "/app/account";
+    }
+	??
+
 app.routing - add components as declarating
 logger - add toaster as provider
 and etc.! yeter bea!
