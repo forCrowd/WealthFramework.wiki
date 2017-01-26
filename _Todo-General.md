@@ -140,6 +140,7 @@ Or in some cases, it should do it automatically (like in resourcePoolEditor samp
  * dependecy injection necessary? - Autofac, Ninject, Unity or ? Check their websites - Check Asp.Net Identity as a sample
 
 * Misc
+ * google search console - sitemap
  * application manager - allows admin to update appSettings & restarts the app?
  * isAnonymous -> add as a guest role
  * permissions - instead of enableresourcepooladdition field to control whether user can enter userresourcepoolrate, handle it with permissions - if the user has a right to enter or not? same goes for FieldIndex ratings
