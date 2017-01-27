@@ -6,11 +6,6 @@ angular 2 upgrade article?
 
 article for ng2 sourcemaps?
 
-twitter - looking for example
-
-profile pictures!
-https://en.wikipedia.org/wiki/File:2000_Holden_Astra_(TS)_CD_Olympic_Edition_5-door_hatchback_(2015-07-10)_01.jpg
-
 One of the perks that your mother works at a computer shop..
 	
 ***
