@@ -1,10 +1,5 @@
 [[_Internal]]
 
-getReturnUrl(): any {
-	return this.dataService.loginReturnUrl || "/app/account";
-}
-??
-
 ARTICLES & NOTES
 
 angular 2 upgrade article?
