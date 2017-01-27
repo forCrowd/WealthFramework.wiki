@@ -5,8 +5,6 @@ getReturnUrl(): any {
 }
 ??
 
-data.service double init?
-
 ARTICLES & NOTES
 
 angular 2 upgrade article?
