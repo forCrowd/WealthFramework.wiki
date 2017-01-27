@@ -8,6 +8,8 @@
 import { BreezeBridgeAngular2Module } from "breeze-bridge-angular2";
 import { CustomEntityManager } from "./services/custom-entity-manager.service";
 
+data.service double init?
+
 and etc.! yeter bea!
 
 ARTICLES & NOTES
