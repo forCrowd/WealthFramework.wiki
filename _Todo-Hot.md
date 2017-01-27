@@ -1,5 +1,7 @@
 [[_Internal]]
 
+continue with components folder!
+
 ARTICLES & NOTES
 
 angular 2 upgrade article?
