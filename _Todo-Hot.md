@@ -1,16 +1,11 @@
 [[_Internal]]
 
-    getReturnUrl(): any {
-        return this.dataService.loginReturnUrl || "/app/account";
-    }
-	??
-
-import { BreezeBridgeAngular2Module } from "breeze-bridge-angular2";
-import { CustomEntityManager } from "./services/custom-entity-manager.service";
+getReturnUrl(): any {
+	return this.dataService.loginReturnUrl || "/app/account";
+}
+??
 
 data.service double init?
-
-and etc.! yeter bea!
 
 ARTICLES & NOTES
 
