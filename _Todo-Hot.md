@@ -1,7 +1,5 @@
 [[_Internal]]
 
-CHECK ONE MORE TIME - EXPORTS ETC.
-
 username/new - authguard?
 username/resourcepoolkey/edit - authguard?
 
