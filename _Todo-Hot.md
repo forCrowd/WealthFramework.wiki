@@ -25,8 +25,6 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 
 * multiple ngForm in manage.html?
 
-* separate modules + routers
-
 * check temphire for entity navigation prop usage with typescript? + https://github.com/Breeze/breeze.tooling
 
 * window.location usage and similar exceptions?
