@@ -1,5 +1,8 @@
 [[_Internal]]
 
+SYSTEMJS VERSION IS OKAY BUT BUILD DOESNT WORK
+SOMETHING WRONG WITH CORE.ROUTER?
+
 ARTICLES & NOTES
 
 angular 2 upgrade article?
@@ -34,9 +37,6 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 sample: 'Name' is required!
 
 ---
-Canload + async routes
-https://angular.io/docs/ts/latest/guide/router.html
-
 routerstate
 
 // Navigate with relative link
