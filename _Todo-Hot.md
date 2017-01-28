@@ -1,10 +1,5 @@
 [[_Internal]]
 
-username/new - authguard?
-username/resourcepoolkey/edit - authguard?
-
-content/allInOne -> all-in-one etc.?
-
 ARTICLES & NOTES
 
 angular 2 upgrade article?
