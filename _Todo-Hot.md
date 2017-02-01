@@ -1,5 +1,11 @@
 [[_Internal]]
 
+test analytics on live! for all routes!
+
+username spaces?
+
+contributors page location change?
+
 SYSTEMJS VERSION IS OKAY BUT BUILD DOESNT WORK
 SOMETHING WRONG WITH CORE.ROUTER?
 
