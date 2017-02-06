@@ -1,5 +1,7 @@
 [[_Internal]]
 
+small window menu icon doesnt work!
+
 ARTICLES & NOTES
 
 angular 2 upgrade article?
