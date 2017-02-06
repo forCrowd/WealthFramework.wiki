@@ -1,13 +1,6 @@
 [[_Internal]]
 
-test analytics on live! for all routes!
-
 username spaces?
-
-contributors page location change?
-
-SYSTEMJS VERSION IS OKAY BUT BUILD DOESNT WORK
-SOMETHING WRONG WITH CORE.ROUTER?
 
 ARTICLES & NOTES
 
@@ -16,7 +9,7 @@ angular 2 upgrade article?
 article for ng2 sourcemaps?
 
 One of the perks that your mother works at a computer shop..
-	
+
 ***
 
 * npm install - scripts - gulp default!

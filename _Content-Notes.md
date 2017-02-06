@@ -24,6 +24,9 @@ To be able run Entity Framework related T4 files (.tt files that include "EF6.Ut
  * system tray
 
 **Articles**
+* Unbreakable glass
+* Super robot that does everything
+* Low vs high cost
 * Formula calculation
 * Capitalism is dead but why can't we get rid of it?
 * Antidote
@@ -63,6 +66,38 @@ Wealth Economy is a project that aims to calculate (measure) the organizations' 
 * https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S
 * https://almsaeedstudio.com/preview
 * http://fezvrasta.github.io/bootstrap-material-design/#about
+
+***
+Why system doesn't allow us to do things that we can be proud of?
+Bill gates 3 ted none about his own
+Emin pamucak
+
+***
+3 areas
+* Inequality - Profit
+* Knowledge
+* Number of sales
+
+I will approach from same angle and offer one solution for all
+ 
+* What is the antidote?
+An organization that does it differently
+
+(Profit- what is the sustainable approach?)
+Giving for free is not sustainable, 4prof is also not sustainable..
+
+Do we have this type of organization?
+(Even if we don't have it?)
+Numbers
+
+Why it fails?
+Consumers doesn't have info..
+Info overload
+
+Am I going to buy a product or ..?
+(Separate responsibility)
+
+An error correction system..
 
 ***
 differences between current & new  
