@@ -10,6 +10,8 @@ One of the perks that your mother works at a computer shop..
 
 ***
 
+* check temphire for entity navigation prop usage with typescript? + https://github.com/Breeze/breeze.tooling
+
 * typescript Object Rest & Spread - can be used in manager page?
 
 * fielddatatype updated events?
@@ -18,8 +20,6 @@ it's difficult to handle like this and also it should make these changes, after 
 however, now we don't know whether it's really changed? can we use entityAspect?
 
 * multiple ngForm in manage.html?
-
-* check temphire for entity navigation prop usage with typescript? + https://github.com/Breeze/breeze.tooling
 
 * window.location usage and similar exceptions?
 
