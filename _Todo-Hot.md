@@ -1,6 +1,7 @@
 [[_Internal]]
 
-username spaces?
+?
+applicationInfo: { Version: string } = { Version: Settings.version };
 
 ARTICLES & NOTES
 
