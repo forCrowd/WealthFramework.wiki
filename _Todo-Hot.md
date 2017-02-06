@@ -10,12 +10,6 @@ One of the perks that your mother works at a computer shop..
 
 ***
 
-* npm install - scripts - gulp default!
-* "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
-* package.json  
-create a custom script for fonts and settings with "scripts"
-https://docs.npmjs.com/misc/scripts
-
 * typescript Object Rest & Spread - can be used in manager page?
 
 * fielddatatype updated events?
