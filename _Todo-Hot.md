@@ -1,8 +1,5 @@
 [[_Internal]]
 
-?
-applicationInfo: { Version: string } = { Version: Settings.version };
-
 ARTICLES & NOTES
 
 angular 2 upgrade article?
