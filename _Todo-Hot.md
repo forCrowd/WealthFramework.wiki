@@ -10,6 +10,8 @@ One of the perks that your mother works at a computer shop..
 
 ***
 
+* wealth app.min.js timeout - increase?
+
 * check temphire for entity navigation prop usage with typescript? + https://github.com/Breeze/breeze.tooling
 
 * typescript Object Rest & Spread - can be used in manager page?
