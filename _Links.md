@@ -11,6 +11,7 @@ https://github.com/DanWahlin/AngularIn20TypeScript
 * underscore
 * phantom.js
 * D3.js
+* https://www.countingthings.com/
 * https://github.com/grafana/grafana
 * https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
 * https://github.com/domaindrivendev/Ahoy
