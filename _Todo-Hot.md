@@ -12,8 +12,6 @@ One of the perks that your mother works at a computer shop..
 
 ***
 
-* check temphire for entity navigation prop usage with typescript? + https://github.com/Breeze/breeze.tooling
-
 * typescript Object Rest & Spread - can be used in manager page?
 
 * fielddatatype updated events?
@@ -28,28 +26,6 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 * data-z-validate - is gone for now - replace with a manual..?
 [ngClass]="{ 'has-error': elementField.entityAspect.getValidationErrors('Name').length > 0 }"
 sample: 'Name' is required!
-
----
-routerstate
-
-// Navigate with relative link
-this.router.navigate([crisis.id], { relativeTo: this.route });
-  
-[routerLinkActiveOptions]="{ exact: true }" ?
-
-component-less route
-canActivateChild
-
-navigationExtras? + preserveQueryParams + preserveFragment?
-
-AsyncPipe? | The impure AsyncPipe
-
-animation - first-timers-only?
-
-ActivatedRoute - instead of window.location? nooo...
-
-always use click, not routerlink - always navigate through click?
-components should not use activedroute etc. they should always get params through router? or parent component?
 
 ***
 
@@ -74,3 +50,26 @@ Org2 price 150 sales 100
 Org3 price 200 sales 100  
 Org4 price 300 sales 5  
 still Org1 gets the most?  
+
+***
+
+routerstate
+
+// Navigate with relative link
+this.router.navigate([crisis.id], { relativeTo: this.route });
+  
+[routerLinkActiveOptions]="{ exact: true }" ?
+
+component-less route
+canActivateChild
+
+navigationExtras? + preserveQueryParams + preserveFragment?
+
+AsyncPipe? | The impure AsyncPipe
+
+animation - first-timers-only?
+
+ActivatedRoute - instead of window.location? nooo...
+
+always use click, not routerlink - always navigate through click?
+components should not use activedroute etc. they should always get params through router? or parent component?
