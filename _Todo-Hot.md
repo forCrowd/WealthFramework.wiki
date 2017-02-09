@@ -19,8 +19,6 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 
 * multiple ngForm in manage.html?
 
-* window.location usage and similar exceptions?
-
 * data-z-validate - is gone for now - replace with a manual..?
 [ngClass]="{ 'has-error': elementField.entityAspect.getValidationErrors('Name').length > 0 }"
 sample: 'Name' is required!
