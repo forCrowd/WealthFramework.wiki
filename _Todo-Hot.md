@@ -2,15 +2,13 @@
 
 ARTICLES & NOTES
 
-angular 2 upgrade article?
+check the article one more time - then Ozgur
 
 article for ng2 sourcemaps?
 
 One of the perks that your mother works at a computer shop..
 
 ***
-
-* wealth app.min.js timeout - increase?
 
 * check temphire for entity navigation prop usage with typescript? + https://github.com/Breeze/breeze.tooling
 
