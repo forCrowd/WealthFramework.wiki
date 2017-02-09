@@ -1,7 +1,5 @@
 [[_Internal]]
 
-import "breeze.ajax.angular"; ?
-
 ARTICLES & NOTES
 
 check the article one more time - then Ozgur
