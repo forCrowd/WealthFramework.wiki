@@ -113,9 +113,6 @@ With UserAware, should we also mention which actions are allowed?
 * ngClient - UI
  * Text editor for ResourcePool - Description + Cell - StringValue? http://textangular.com/
  * my ratings / show all users' ratings should be applied each section separately (cmrp rate, field rating, element cell value)
- * angular material - https://material.angularjs.org/latest/
- * blur admin https://github.com/akveo/blur-admin?utm_content=buffera7574&utm_medium=twitter&utm_source=changelog&utm_campaign=buffer
- * Better ratings UI https://angular-ui.github.io/bootstrap/#/getting_started
  * improve password validation https://docs.angularjs.org/guide/forms
  * copy from an existing cmrp / template? how to handle user level data - only copy computed ones?
  * html form novalidate attribute?
