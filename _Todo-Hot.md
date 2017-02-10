@@ -19,8 +19,6 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 
 * multiple ngForm in manage.html?
 
-* smart component loader? components should not use activedroute etc. they should always get params through router? or parent component?
-
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
 
