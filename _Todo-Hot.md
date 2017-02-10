@@ -2,6 +2,8 @@
 
 ARTICLES & NOTES
 
+where to publish the article
+
 article for ng2 sourcemaps?
 
 One of the perks that your mother works at a computer shop..
