@@ -19,6 +19,8 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 
 * multiple ngForm in manage.html?
 
+* components should not use activedroute etc. they should always get params through router? or parent component?
+
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
 
@@ -37,26 +39,3 @@ Org2 price 150 sales 100
 Org3 price 200 sales 100  
 Org4 price 300 sales 5  
 still Org1 gets the most?  
-
-***
-
-routerstate
-
-// Navigate with relative link
-this.router.navigate([crisis.id], { relativeTo: this.route });
-  
-[routerLinkActiveOptions]="{ exact: true }" ?
-
-component-less route
-canActivateChild
-
-navigationExtras? + preserveQueryParams + preserveFragment?
-
-AsyncPipe? | The impure AsyncPipe
-
-animation - first-timers-only?
-
-ActivatedRoute - instead of window.location? nooo...
-
-always use click, not routerlink - always navigate through click?
-components should not use activedroute etc. they should always get params through router? or parent component?
