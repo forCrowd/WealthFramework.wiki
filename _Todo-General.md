@@ -116,7 +116,6 @@ With UserAware, should we also mention which actions are allowed?
  * improve password validation https://docs.angularjs.org/guide/forms
  * copy from an existing cmrp / template? how to handle user level data - only copy computed ones?
  * html form novalidate attribute?
- * toastr has a jquery dependency - without it, jquery can be removed?
  * Rating UI: Current ratings are from 0 to 100, could to 5, 10 or 1000 as well?
  * HighCharts - using texbox to update chart data didn't work, it breaks the chart?
  * moving menu (fixed to top of the screen)
