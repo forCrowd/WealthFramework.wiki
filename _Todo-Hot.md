@@ -2,15 +2,13 @@
 
 ARTICLES & NOTES
 
-check the article one more time - then Ozgur
-
 article for ng2 sourcemaps?
 
 One of the perks that your mother works at a computer shop..
 
 ***
 
-* typescript Object Rest & Spread - can be used in manager page?
+* expand('User' - brings all user info ?!?!? http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-queries
 
 * fielddatatype updated events?
 element field - datatype & indexenabled events - move these logic to manage+save (update) elementfield
@@ -19,12 +17,6 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 
 * multiple ngForm in manage.html?
 
-* data-z-validate - is gone for now - replace with a manual..?
-[ngClass]="{ 'has-error': elementField.entityAspect.getValidationErrors('Name').length > 0 }"
-sample: 'Name' is required!
-
-***
-
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
 
@@ -32,8 +24,6 @@ let them create a new cmrp, through client, webapi, sql-server?
 continue with ngclientcore + webapicore?
 
 * open/public intel service
-
-* expand('User' - brings all user info ?!?!? http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-queries
 
 * UseFixedValue doesn't work at all! fix it! also check resourcePool.UseFixedResourcePoolRate case!
 
