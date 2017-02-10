@@ -22,8 +22,7 @@ however, now we don't know whether it's really changed? can we use entityAspect?
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
 
-* smartasp.net - .net core? - core works!  
-continue with ngclientcore + webapicore?
+* smartasp.net - .net core works!
 
 * open/public intel service
 
