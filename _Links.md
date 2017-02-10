@@ -1,17 +1,22 @@
 [[_Internal]]
 
 * https://www.livecoding.tv/
-* http://www.primefaces.org/primeng/#/
 
+UI
+* http://www.primefaces.org/primeng/#/
+* angular material - https://material.angularjs.org/latest/
+* blur admin https://github.com/akveo/blur-admin?utm_content=buffera7574&utm_medium=twitter&utm_source=changelog&utm_campaign=buffer
+* D3.js
+* https://github.com/grafana/grafana
+
+Misc
 * https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/
 * 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 * browser sync? https://www.browsersync.io/docs/gulp
 * tslint + codelyzer
 * underscore
 * phantom.js
-* D3.js
 * https://www.countingthings.com/
-* https://github.com/grafana/grafana
 * https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples
 * https://github.com/domaindrivendev/Ahoy
 * breezejs DeletedKeys  
