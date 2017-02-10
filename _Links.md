@@ -8,6 +8,7 @@ UI
 * blur admin https://github.com/akveo/blur-admin?utm_content=buffera7574&utm_medium=twitter&utm_source=changelog&utm_campaign=buffer
 * D3.js
 * https://github.com/grafana/grafana
+* Text editor for ResourcePool - Description + Cell - StringValue? http://textangular.com/
 
 Misc
 * https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/
