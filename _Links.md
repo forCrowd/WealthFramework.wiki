@@ -1,16 +1,17 @@
 [[_Internal]]
 
-* https://www.livecoding.tv/
-
 UI
+* https://material.angular.io/
+* https://ng-bootstrap.github.io/#/home
+* http://semantic-ui.com/
 * http://www.primefaces.org/primeng/#/
-* angular material - https://material.angularjs.org/latest/
-* blur admin https://github.com/akveo/blur-admin?utm_content=buffera7574&utm_medium=twitter&utm_source=changelog&utm_campaign=buffer
+* blur admin https://github.com/akveo/blur-admin
 * D3.js
 * https://github.com/grafana/grafana
 * Text editor for ResourcePool - Description + Cell - StringValue? http://textangular.com/
 
 Misc
+* https://www.livecoding.tv/
 * https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/
 * 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
 * browser sync? https://www.browsersync.io/docs/gulp

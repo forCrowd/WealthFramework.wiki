@@ -1,30 +1,29 @@
 [[_Internal]]
 
-ARTICLES & NOTES
-
-where to publish the article
-
-article for ng2 sourcemaps?
-
-One of the perks that your mother works at a computer shop..
-
-***
-
-* expand('User' - brings all user info ?!?!? http://stackoverflow.com/questions/10781309/asp-net-mvc-4-webapi-manually-handle-odata-queries http://stackoverflow.com/questions/33126251/webapi-odata-pre-filtering-expand-queries
-
 * fielddatatype updated events?
-element field - datatype & indexenabled events - move these logic to manage+save (update) elementfield
+elementField_DataTypeChanged
+elementField_IndexEnabledChanged
+
+move these logic to manage+save (update) elementfield
 it's difficult to handle like this and also it should make these changes, after "save" operation, not during the edit mode
 however, now we don't know whether it's really changed? can we use entityAspect?
 
-* multiple ngForm in manage.html?
+* [disabled]="addPasswordForm.form.invalid - resourcepoolmanager + create doesnt have this?
+
+---
+
+* article for ng2 sourcemaps?
+
+* One of the perks that your mother works at a computer shop..
 
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
 
-* smartasp.net - .net core works!
+---
 
-* open/public intel service
+* smartasp.net - .net core works! + asp.net core - how to publish?
+
+---
 
 * UseFixedValue doesn't work at all! fix it! also check resourcePool.UseFixedResourcePoolRate case!
 
