@@ -25,15 +25,9 @@ Currently direct income & multiplier field types can only be added once per elem
 app.component.html 404 (Not Found)
 
 * ngClient - Entities & Factories
- * elementField.js - DataType prop uses 'broadcast' and dataContext handles this event to create the actual event
-seems nice, and it could be used in other cases.
-however it doesn't return the newly created entity to the caller, which probably is not suitable for most cases?
-how about using $injector.get('dataContext') in these cases, instead of broadcast?
- * use createEntity in addX cases!
  * // TODO Most of these functions are related with userService.js - updateX functions
 // Try to merge these two - Actually try to handle these actions within the related entity / SH - 27 Nov. '15
 function updateCache() {
- * move saveElementField fixes under elementfield.js datatype prop!
  * try to use enums + js entities in add functions + tests
  * angularjs 404 case? https://prerender.io/documentation/best-practices
  * IMPORTANT BUT LATER!
@@ -160,16 +154,6 @@ All .tt files - Facade.Tests - Dataobjects.Tests - Dataobjects - Local_db comman
  * naming updates
 referenceRatingMultiplied -> aggressiveRatingBase ?
 Repository -> Store - UnitOfWork -> Manager - Db table names -> [Table]Set? - So using "User" table wouldn't be a problem?
-
- * check the routes again!
-/_system/account
-/_system/about | /_system/content/about ?
-/_system/articles/?
-/_system/register
-/_system/login
-/_system/search
-_sys|_|~|.|-|.sys|.s|.i|_int|
-ALPHA / DIGIT / "-" / "." / "_" / "~"
 
  * MAP - Update this list!
 most of 'updateRelated' blocks & IndexEnabled check on ElementCell.js became obsolete!
