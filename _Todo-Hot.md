@@ -1,6 +1,18 @@
 [[_Internal]]
 
-* article for ng2 sourcemaps?
+* Connect2Effect demo diff
+ * better ratings
+ * text-center for multiplier column
+ * increase multiplier for individual items
+ * save changes
+ * registerwithoutpassword?
+
+* still we can - crowdfunding platform
+
+* number | colors | directions | interactive tv with a client?
+http://trycolors.com/game/
+
+* first android app | & with c# | visual studio | angular
 
 * One of the perks that your mother works at a computer shop..
 
@@ -17,7 +29,7 @@ let them create a new cmrp, through client, webapi, sql-server?
 
 * UseFixedValue doesn't work at all! fix it! also check resourcePool.UseFixedResourcePoolRate case!
 
-* number of sales fix - item.numberOfSales / element.numberOfSales - Total Cost Index
+* Number of sales fix - item.numberOfSales / element.numberOfSales - Total Cost Index
 
 * Low sales vs high sale case - is this correct?
 
