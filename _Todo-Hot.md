@@ -1,15 +1,6 @@
 [[_Internal]]
 
-* Connect2Effect demo diff
- * better ratings
- * text-center for multiplier column
- * increase multiplier for individual items
- * save changes
- * registerwithoutpassword?
-
-* still we can - crowdfunding platform
-
-* number | colors | directions | interactive tv with a client?
+* number (avg | max | min) | colors (max | min) | directions | letters + logo | interactive tv with a client?
 http://trycolors.com/game/
 
 * first android app | & with c# | visual studio | angular
@@ -21,9 +12,9 @@ let them create a new cmrp, through client, webapi, sql-server?
 
 ---
 
-* smartasp.net - .net core works! + asp.net core - how to publish?
+* http button ?
 
----
+* filters for manager screen!
 
 * [disabled]="addPasswordForm.form.invalid - resourcepoolmanager + create doesnt have this?
 

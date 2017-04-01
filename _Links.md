@@ -11,6 +11,11 @@ UI
 * Text editor for ResourcePool - Description + Cell - StringValue? http://textangular.com/
 
 Misc
+* https://github.com/aspnet/JavaScriptServices
+* https://docs.microsoft.com/en-us/aspnet/core/fundamentals/static-files
+* https://github.com/kriasoft/aspnet-starter-kit
+* http://www.simonanholt.com/
+* https://zeit.co/ - Cloud service that is free for OSS
 * https://www.livecoding.tv/
 * https://blogs.msdn.microsoft.com/premier_developer/2016/12/28/unit-testing-using-typescript-mocha-chai-sinon-and-karma/
 * 360 reasons to destroy passwords - https://t.co/BHdHwjfSfR
@@ -53,6 +58,7 @@ Industries
 * https://biz.yahoo.com/p/s_conameu.html
 
 Articles & News etc.
+* Women equality - https://www.ssga.com/global/en/our-insights/viewpoints/enhancing-gender-diversity-on-boards-emea.html
 * http://ahtribune.com/in-depth/1518-robert-david-steele.html
 * http://www.huffingtonpost.com/entry/stephen-hawking-capitalism-robots_us_5616c20ce4b0dbb8000d9f15?ir=Technology
 * http://www.pewresearch.org/fact-tank/2015/09/22/the-many-ways-to-measure-economic-inequality/
