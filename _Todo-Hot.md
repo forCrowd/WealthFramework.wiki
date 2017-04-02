@@ -1,5 +1,23 @@
 [[_Internal]]
 
+. asp-prerender-module - asp.net serverside rendering
+. webpack
+ . middleware integration
+ . hmr - hot module replacement
+ . better builds?
+
+---
+
+vs2017 blank + wealth
+ . systemjs version OK
+ . min with aot + rollup OK
+ . build + publish to live - OK
+ 
+. merge core-publish + publish processes + folders!
+. web.config - angular routes doesn't work?
+
+---
+
 * number (avg | max | min) | colors (max | min) | directions | letters + logo | interactive tv with a client?
 http://trycolors.com/game/
 
@@ -11,8 +29,6 @@ http://trycolors.com/game/
 let them create a new cmrp, through client, webapi, sql-server?
 
 ---
-
-* http button ?
 
 * filters for manager screen!
 
