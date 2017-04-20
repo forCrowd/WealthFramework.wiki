@@ -1,6 +1,6 @@
 In order to run this project on a **Windows** operating system, follow these steps (click on the images to enlarge them):
 
-* 1/12) Install [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+* 1/12) Install [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/)
 
 * 2/12) Install [node.js (Windows Installer)](https://nodejs.org/en/download/)
 

@@ -1,34 +1,31 @@
 [[_Internal]]
 
-. asp-prerender-module - asp.net serverside rendering
-. webpack
- . middleware integration
- . hmr - hot module replacement
- . better builds?
+* unit tests
 
----
+* asp-prerender-module - asp.net serverside rendering
+* webpack
+ * middleware integration
+ * hmr - hot module replacement
+ * better builds?
+http://angularfirst.com/
 
-vs2017 blank + wealth
- . systemjs version OK
- . min with aot + rollup OK
- . build + publish to live - OK
+* vs2017 blank + wealth
+ * systemjs version OK
+ * min with aot + rollup OK
+ * build + publish to live - OK
  
-. merge core-publish + publish processes + folders!
-. web.config - angular routes doesn't work?
+* merge core-publish + publish processes + folders!
+
+* web.config - angular routes doesn't work?
 
 ---
 
-* number (avg | max | min) | colors (max | min) | directions | letters + logo | interactive tv with a client?
-http://trycolors.com/game/
-
-* first android app | & with c# | visual studio | angular
-
-* One of the perks that your mother works at a computer shop..
+* webapi
+powershell.exe -ExecutionPolicy Unrestricted -file "$(SolutionDir)SolutionItems\Scripts\Build\WebApiWarmUp.ps1"
+<SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
 
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
-
----
 
 * filters for manager screen!
 
