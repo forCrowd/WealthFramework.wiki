@@ -1,13 +1,17 @@
 [[_Internal]]
 
-* unit tests
+* ng serve --hmr - additional code?
 
+---
 * asp-prerender-module - asp.net serverside rendering
 * webpack
  * middleware integration
  * hmr - hot module replacement
  * better builds?
 http://angularfirst.com/
+https://code.msdn.microsoft.com/ASPNET-Core-Template-Pack-71bcde34
+https://social.technet.microsoft.com/wiki/contents/articles/36944.asp-net-core-angular2-shopping-cart-using-web-api-and-ef-1-0-1.aspx
+http://blog.stevensanderson.com/2016/10/04/angular2-template-for-visual-studio/
 
 * vs2017 blank + wealth
  * systemjs version OK
@@ -20,9 +24,13 @@ http://angularfirst.com/
 
 ---
 
+* unit tests
+
 * webapi
 powershell.exe -ExecutionPolicy Unrestricted -file "$(SolutionDir)SolutionItems\Scripts\Build\WebApiWarmUp.ps1"
 <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+
+* solutionitem.cs
 
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?

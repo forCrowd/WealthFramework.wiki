@@ -52,25 +52,10 @@ To be able run Entity Framework related T4 files (.tt files that include "EF6.Ut
 
 Wealth Economy is a project that aims to calculate (measure) the organizations' total (social) benefit (utility?) to the society, and create a model that the organizations with more benefits can get more income, based on the results.
 
-**Footer**  
-* gratipay - is it possible to use? apply for a new team?
-* flattr icon is missing?
-* http://www.paywithatweet.com/campaigns/new
-
-**Design Notes**
-* ng2 admin http://akveo.com/ng2-admin/
-* http://foundry.mediumra.re/variant/builder.html
-* Gitter - ExhibitArts 19:47 If anyone needs a good logo for their non-profit project let me know.
-* https://learning.mozilla.org/web-literacy/
-* http://keenthemes.com/preview/metronic/
-* https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S
-* https://almsaeedstudio.com/preview
-* http://fezvrasta.github.io/bootstrap-material-design/#about
-
 ***
 Why system doesn't allow us to do things that we can be proud of?
 Bill gates 3 ted none about his own
-Emin pamucak
+BTF
 
 ***
 3 areas
@@ -134,14 +119,6 @@ Answer to this question: It's not just zero but any income lower than the cost w
 * http://download.microsoft.com/Documents/UseTerms/Windows_8.1_English_468d3103-64a4-44fa-8f73-23490ee17ea5.pdf
 
 ***
-**Wording**
-* facebook	log in		sign up
-* twitter		log in		sign up for Twitter
-* google		sign in		create a new account (sign up)
-* linkedin	sign in		join now
-* microsoft	sign in		sign up
-
-***
 **Additional Indexes**
 * Employee Satisfaction
 This index aims to put more responsibility to the organizations towards to their employees and increase employee satisfaction. The organizations could be rated about various items; complying with safety standards of that sector, having proper insurance coverage.
@@ -186,7 +163,7 @@ Check Overview page + Wealth Economy docs in google docs
 young lady, forgot your purse!  
 She was excited because...  
 A sensitive comp science teach  
-Inexp but ent about app - got into prog  
+Inexperienced but enthusiastic about app - got into prog  
 Younglady@...  
 Medium.com  
 Something like "for the ppl"  

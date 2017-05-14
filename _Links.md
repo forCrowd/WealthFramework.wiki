@@ -10,7 +10,18 @@ UI
 * https://github.com/grafana/grafana
 * Text editor for ResourcePool - Description + Cell - StringValue? http://textangular.com/
 
+Design Notes
+* ng2 admin http://akveo.com/ng2-admin/
+* http://foundry.mediumra.re/variant/builder.html
+* https://learning.mozilla.org/web-literacy/
+* http://keenthemes.com/preview/metronic/
+* https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S
+* https://almsaeedstudio.com/preview
+* http://fezvrasta.github.io/bootstrap-material-design/#about
+
 Misc
+* gratipay
+* http://www.paywithatweet.com/campaigns/new
 * https://github.com/aspnet/JavaScriptServices
 * https://docs.microsoft.com/en-us/aspnet/core/fundamentals/static-files
 * https://github.com/kriasoft/aspnet-starter-kit
