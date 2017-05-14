@@ -11,7 +11,7 @@ Before starting to this one, you need to complete **Getting Started** tutorial a
 
 Please note that tutorials only cover **Windows**, **Visual Studio** and **Github Desktop** scenario at the moment.
 
-If you wonder why we created a page like this, please read our article on Medium.  
+If you wonder the reasoning behind this approach, please read our article on Medium.  
 [First Mission: Contributors Page](https://medium.com/@forCrowd/first-mission-contributors-page-df24e6e70705#.60d0cwlo4)
 
 ***
@@ -19,32 +19,32 @@ If you wonder why we created a page like this, please read our article on Medium
 Here are the steps for your first pull request (click on the images to enlarge them):
 
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
-[http://localhost:15003/app/contributors](http://localhost:15003/app/contributors)
+[http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
 
-[![Step 1](Images/First-Mission/Step1.png?v=4)](Images/First-Mission/Step1.png?v=4)  
+[![Step 1](Images/First-Mission/Step1.png?v=6)](Images/First-Mission/Step1.png?v=6)  
 
 * 2/6) In **Visual Studio** open and update **contributors.component.html** file.
- * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
- * Type **contributors.component.html** into the box and open the file.
- * Copy sample **tr** block.
- * Paste it after **tbody** element in the table.
- * Edit this new row with your own details (\*):  
-  . **Your name & nickname**  
-  . **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?  
-  . **Skills (Optional)**: What would be your top skills (max 5)?  
-  . **Experience (Optional)**: How many years of experience do you have in your area? Enter the year that you started working.  
-  . **Contacts (Optional)**: Add your contact details, each item as a separate `li` element (max 5). Use [Font Awesome](http://fontawesome.io/icons/) for different icons.  
-  . **Joined on**: The date that you're making this contribution in **day**, **month**, **year** format with numeric values.
+  * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
+  * Type **contributors.component.html** into the box and open the file.
+  * Copy sample **tr** block.
+  * Paste it after **tbody** element in the table.
+  * Edit this new row with your own details (\*):  
+    * **Your name & nickname**  
+    * **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?  
+    * **Skills (Optional)**: What would be your top skills (max 5)?  
+    * **Experience (Optional)**: How many years of experience do you have in your area? Enter the year that you started working.  
+    * **Contacts (Optional)**: Add your contact details, each item as a separate `li` element (max 5). Use [Font Awesome](http://fontawesome.io/icons/) for different icons.  
+    * **Joined on**: The date that you're making this contribution in **day**, **month**, **year** format with numeric values.
  * Click **Save** icon on the menu to save your changes.
  
 \* About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.  
  
-[![Step 2](Images/First-Mission/Step2.png?v=5)](Images/First-Mission/Step2.png?v=5)
+[![Step 2](Images/First-Mission/Step2.png?v=6)](Images/First-Mission/Step2.png?v=6)
 
-* 3/6) Refresh your browser to see your changes.  
-[http://localhost:15003/app/contributors](http://localhost:15002/app/contributors)
+* 3/6) Your browser is going to be refreshed automatically, check the page again to see your changes.  
+[http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
 
-[![Step 3](Images/First-Mission/Step3.png?v=4)](Images/First-Mission/Step3.png?v=4)
+[![Step 3](Images/First-Mission/Step3.png?v=6)](Images/First-Mission/Step3.png?v=6)
 
 * 4/6) Open and update **CHANGELOG.md** file.
  * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
@@ -59,11 +59,11 @@ For example: **0.65.1** becomes **0.65.2**.
 
 **[New version number]**
 
-* ng2Client - Contributors page - [Your github username]
+* AngularClient - Contributors page - [Your github username]
 
 ```
 
-[![Step 4](Images/First-Mission/Step4.png?v=4)](Images/First-Mission/Step4.png?v=4)
+[![Step 4](Images/First-Mission/Step4.png?v=6)](Images/First-Mission/Step4.png?v=6)
 
 * 5/6) In **Github Desktop**, **Commit** your changes and **Sync**.
  * Go to **Changes** tab.
@@ -71,7 +71,7 @@ For example: **0.65.1** becomes **0.65.2**.
  * Click **Commit to Master**.
  * Click **Sync**.
 
-[![Step 5](Images/First-Mission/Step5.png?v=4)](Images/First-Mission/Step5.png?v=4)
+[![Step 5](Images/First-Mission/Step5.png?v=6)](Images/First-Mission/Step5.png?v=6)
 
 * 6/6) Change your **target branch** and send your changes as a **Pull Request**.
  * Click **Pull Request**.
@@ -79,7 +79,7 @@ For example: **0.65.1** becomes **0.65.2**.
  * Enter **new version number** into **Title** textbox.
  * Click **Send Pull Request**.
 
-[![Step 6](Images/First-Mission/Step6.png?v=4)](Images/First-Mission/Step6.png?v=4)
+[![Step 6](Images/First-Mission/Step6.png?v=6)](Images/First-Mission/Step6.png?v=6)
 
 Hooray, you sent your first pull request!
 
