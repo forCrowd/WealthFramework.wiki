@@ -14,16 +14,3 @@ Files
 EntityFramework.dll  
 EntityFramework.SqlServer.dll  
 EntityFramework.SqlServerCompact.6.0 -> This file is not used by this application, can be better to take a backup and just change its name.
-
-***
-**ERROR**
-
-During Build operation, in Output - Build window;  
-File (SolutionDir)\SolutionItems\Scripts\Build\WarmUp.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at http://go.microsoft.com/fwlink/?LinkID=135170.  
-      + CategoryInfo          : SecurityError: (:) [], ParentContainsErrorRecord  
-     Exception  
-      + FullyQualifiedErrorId : UnauthorizedAccess
-
-**SOLUTION**  
-Run "Windows Powershell" and set the execution policy by typing this into the window:  
-Set-ExecutionPolicy RemoteSigned -Scope CurrentUser

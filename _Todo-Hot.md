@@ -30,6 +30,19 @@ http://blog.stevensanderson.com/2016/10/04/angular2-template-for-visual-studio/
 powershell.exe -ExecutionPolicy Unrestricted -file "$(SolutionDir)SolutionItems\Scripts\Build\WebApiWarmUp.ps1"
 <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
 
+***
+**ERROR**
+
+During Build operation, in Output - Build window;  
+File (SolutionDir)\SolutionItems\Scripts\Build\WarmUp.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at http://go.microsoft.com/fwlink/?LinkID=135170.  
+      + CategoryInfo          : SecurityError: (:) [], ParentContainsErrorRecord  
+     Exception  
+      + FullyQualifiedErrorId : UnauthorizedAccess
+
+**SOLUTION**  
+Run "Windows Powershell" and set the execution policy by typing this into the window:  
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+
 * solutionitem.cs
 
 * contributors page - mission2 - Reviewed on + sync.
