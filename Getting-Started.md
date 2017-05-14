@@ -23,7 +23,7 @@ In order to run this project on a **Windows** operating system, follow these ste
 * 7/8) Start **WebApi** server application in Visual Studio.
   * Click **Play** button in Visual Studio.
   * During **build** operation, Visual Studio will start downloading **Nuget** packages. Wait for this operation to be completed.
-  * When it is finished, the server application will start running and it will open the default page in your browser in the following url:
+  * When it is finished, the server application will start running and it will open the default page in your browser in the following url:  
 [http://localhost:15001/](http://localhost:15001/)
  
 * 8/8) Start the **AngularClient** application by using `npm start` command in your command console.
