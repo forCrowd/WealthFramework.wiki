@@ -1,49 +1,63 @@
 [[_Internal]]
 
-* ng serve --hmr - additional code?
+							* menu small size doesn't work again!
+
+						* test external login?
+
+* try to merge all updatedUser -> currentUser parts in account.service?
+
+* CONTINUE WITH SIMPLYFING THE THINGY!
+REMOVE DB MIGRATION INITIAL THINGIES! NO CALCULATED FIELD, KEEP THEM AS A NORMAL FIELD
+FIRST, UPDATE THEM MANUALLY
+LATER, UPDATE THEM THROUGH WINDOWS TASK SORT OF SERVICE?
+LATER, SIGNALR TO UPDATE THE CLIENTS?
+
+REMOVE DIRECTINCOME? ONLY RATINGS + TOTAL AMOUNT?
+
+TRY TO CREATE OPEN COLLECTIVE EXAMPLE
+
+TRY TO CREATE PUBLIB LIST EXAMPLES?
 
 ---
-* asp-prerender-module - asp.net serverside rendering
-* webpack
- * middleware integration
- * hmr - hot module replacement
- * better builds?
-http://angularfirst.com/
-https://code.msdn.microsoft.com/ASPNET-Core-Template-Pack-71bcde34
-https://social.technet.microsoft.com/wiki/contents/articles/36944.asp-net-core-angular2-shopping-cart-using-web-api-and-ef-1-0-1.aspx
-http://blog.stevensanderson.com/2016/10/04/angular2-template-for-visual-studio/
+DB CHANGES + 0.78.0 MIGRATION?
 
-* vs2017 blank + wealth
- * systemjs version OK
- * min with aot + rollup OK
- * build + publish to live - OK
- 
-* merge core-publish + publish processes + folders!
+select UserId, Count(RoleId)
+	from UserRole
+	Group by UserId
+	Having Count(RoleId) > 1
+--select * from Role
+select * from [user] where UserName like '%admin%'
 
-* web.config - angular routes doesn't work?
+delete from UserRole where UserId = 1 and RoleId = 2
+
+select * from UserRole where UserId = 1
+
+insert into UserRole (UserId, RoleId, CreatedOn, ModifiedOn)
+	Select Id, 2, GETDATE(), GETDATE() From [User] Where EmailConfirmed = 0
+
+insert into UserRole (UserId, RoleId, CreatedOn, ModifiedOn)
+	Select Id, 3, GETDATE(), GETDATE() From [User] Where EmailConfirmed = 1
+
+---
+guest 1
+regular 2
+admin 3?
 
 ---
 
-* unit tests
+* guest account info box!
 
-* webapi
-powershell.exe -ExecutionPolicy Unrestricted -file "$(SolutionDir)SolutionItems\Scripts\Build\WebApiWarmUp.ps1"
-<SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+* resend confirmation email case - even if its the first time, it says it's already been send?
 
-***
-**ERROR**
+* // TODO: setComputedFields is never true?
 
-During Build operation, in Output - Build window;  
-File (SolutionDir)\SolutionItems\Scripts\Build\WarmUp.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at http://go.microsoft.com/fwlink/?LinkID=135170.  
-      + CategoryInfo          : SecurityError: (:) [], ParentContainsErrorRecord  
-     Exception  
-      + FullyQualifiedErrorId : UnauthorizedAccess
+* ng build outDir structure - with npm build -> gulp "build" -> ng build + move + edit
 
-**SOLUTION**  
-Run "Windows Powershell" and set the execution policy by typing this into the window:  
-Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+* update "restrictUserNames" if there is any
 
-* solutionitem.cs
+* register vs registerguest -> same, as long as email is not confirmed?
+
+---
 
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
