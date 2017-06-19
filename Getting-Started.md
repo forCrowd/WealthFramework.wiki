@@ -10,10 +10,9 @@ In order to run this project on a **Windows** operating system, follow these ste
 
 * 5/8) Clone the project to your computer.
   * Open **Github Desktop**.
-  * Click **+** icon at left-top corner of the application.
-  * Select **Clone** option.
-  * Select **WealthEconomy** in repository list.
-  * Click **Clone repository**.
+  * Select **Clone a Repository** option.
+  * Type **[your-github-username]/WealthEconomy** in the "URL or username/repository" field.
+  * Click **Clone**.
 
 * 6/8) Open the solution with **Visual Studio**.
   * Open the folder that you cloned the project.
