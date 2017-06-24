@@ -1,10 +1,10 @@
 [[_Internal]]
 
 * Major Updates
- * New UI - admin - 2 weeks
- * Improve unit tests
- * .Net Core
- * OData v4
+ * New UI
+ * Admin panel
+ * Unit tests
+ * .Net Core for WebApi
  * Continues Integration - Appveyor || Travis CI || JetBrains || https://dependencyci.com/?
 
 * Busines Rules

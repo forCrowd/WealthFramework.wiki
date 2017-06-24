@@ -1,10 +1,79 @@
 [[_Internal]]
 
-							* menu small size doesn't work again!
+conflicts
+* if local resource pool is in "modified" state, then it fails due to "RowVersion" conflict
+ * don't let the resource pool to be updated in manager page (and in signalr case, just ignore server version?)
+ * and in editor, there seem to be no problem, because it updates "userelementcell", but computed field is on "element cell"
 
-						* test external login?
+* instead of refresh, timer subscribe?
+* refresh - isbusy?
 
-* try to merge all updatedUser -> currentUser parts in account.service?
+initial values for computed fields
+* both server + client
+* clean database needs updatecomputedfields or manually set all these fields?
+
+security
+* don't allow "computed fields" to be updated by the user when saving resourcepool for instance?
+
+advanced
+* web worker with admin token + signalr
+* don't allow users to update theirs
+
+---
+
+UI - if the action is about navigating to a new page, then it should be a "link", otherwise "button"
+right now everything is a button????? hangi dallama yapti lan bunu bole?!?!?!?
+
+account controller - instead of returning updatedUser - let the client request new user?
+
+is a resourcepool can be deleted by another user?
+
+IS THIS NECESSARY?
+var userId = this.GetCurrentUserId();
+if (!userId.HasValue)
+	throw new HttpResponseException(HttpStatusCode.Unauthorized);
+
+updatecomputedfields - all resource pool update - scan method: Order by modified on + iterate until date is smaller than last scan date
+
+All + alllive + allliveincluding -> getAll(boolean: filterDeleted, includeproperties)
+
+https://github.com/ - wiki edits?
+
+ratingcount - if the user has an initial rating (userresourcepool + field + cell), start with 1, otherwise 0
+same goes for other computed fields
+
+two resourcepoolcontroller?
+
+replace statuscode(nocontent) with Ok();
+
+swagger
+
+resourcepoolapicontroller - resourcepoolmanager dispose?
+
+ResourcePoolManager.AllLive.SingleOrDefaultAsync(item => item.Id == key); vb. - findliveasync?!
+
+delete this? CreateConnect2EffectDemo
+
+resourcepoolrepository - create sample resouce pools ?!?!?!?
+
+ng build -prod -sm -> web.config? -> http to https ??!?!?!
+
+datatype -> byte????
+
+sample admin - haspassword 0 ?
+
+|| cell.ElementField.DataType == (byte)ElementFieldDataType.DirectIncome) // TODO?
+
+live records? userlementfieldset + userelementcellset
+        public IEnumerable<Element> ElementSetLive
+        {
+            get
+            {
+                return ElementSet.Where(item => !item.DeletedOn.HasValue);
+            }
+        }
+
+--------------------------------------------
 
 * CONTINUE WITH SIMPLYFING THE THINGY!
 REMOVE DB MIGRATION INITIAL THINGIES! NO CALCULATED FIELD, KEEP THEM AS A NORMAL FIELD
@@ -18,36 +87,19 @@ TRY TO CREATE OPEN COLLECTIVE EXAMPLE
 
 TRY TO CREATE PUBLIB LIST EXAMPLES?
 
----
-DB CHANGES + 0.78.0 MIGRATION?
-
-select UserId, Count(RoleId)
-	from UserRole
-	Group by UserId
-	Having Count(RoleId) > 1
---select * from Role
-select * from [user] where UserName like '%admin%'
-
-delete from UserRole where UserId = 1 and RoleId = 2
-
-select * from UserRole where UserId = 1
-
-insert into UserRole (UserId, RoleId, CreatedOn, ModifiedOn)
-	Select Id, 2, GETDATE(), GETDATE() From [User] Where EmailConfirmed = 0
-
-insert into UserRole (UserId, RoleId, CreatedOn, ModifiedOn)
-	Select Id, 3, GETDATE(), GETDATE() From [User] Where EmailConfirmed = 1
+TRY TO CREATE ONLINE BINGO!
 
 ---
-guest 1
-regular 2
-admin 3?
+COMMUNITY
+
+* https://github.com/forCrowd/WealthEconomy/community
+* https://opensource.guide/starting-a-project/#launching-your-own-open-source-project
 
 ---
+
+* secured user (dto?) - instead of resetvalues() method!
 
 * guest account info box!
-
-* resend confirmation email case - even if its the first time, it says it's already been send?
 
 * // TODO: setComputedFields is never true?
 
@@ -55,7 +107,11 @@ admin 3?
 
 * update "restrictUserNames" if there is any
 
-* register vs registerguest -> same, as long as email is not confirmed?
+* Microsoft login is gone for know, follow this issue:
+https://github.com/aspnet/AspNetKatana/issues/48
+
+And this can be updated:
+https://stackoverflow.com/questions/22229593/get-e-mail-of-user-authenticated-with-microsoft-account-in-asp-net-identity
 
 ---
 
