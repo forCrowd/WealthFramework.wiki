@@ -1,68 +1,56 @@
 [[_Internal]]
 
-conflicts
-* if local resource pool is in "modified" state, then it fails due to "RowVersion" conflict
- * don't let the resource pool to be updated in manager page (and in signalr case, just ignore server version?)
- * and in editor, there seem to be no problem, because it updates "userelementcell", but computed field is on "element cell"
-
-* instead of refresh, timer subscribe?
-* refresh - isbusy?
-
-initial values for computed fields
-* both server + client
-* clean database needs updatecomputedfields or manually set all these fields?
-
-security
-* don't allow "computed fields" to be updated by the user when saving resourcepool for instance?
-
-advanced
+UPDATE COMPUTED FIELDS!
+* DB SYNC ?!
+* biggest problem is conflict case!
 * web worker with admin token + signalr
-* don't allow users to update theirs
+* scan method: Order by modified on + iterate until date is smaller than last scan date
 
----
+* admin+sample - live db haspassword update!
+
++++
+
+			is a resourcepool can be deleted by another user?
+
+			usage of singleusetoken? isn't being removed?
+			
+			http://localhost:4200/guest-170617-20285876/New-CMRP-4/edit - change key + save + refresh = bug!
+			
+account controller - instead of returning updatedUser - let the client request new user? - is this possible?
+
+query cache!
+
+breezejs - 404 return status 0? - also error object?`
+
+remove datetime + integer + boolean data types!
+
+remove resource pool rate!
+ratingcount - dont forget to update this one!
+
+user resource pool rate -> resource pool total -> resource pool others'? and others
+
+try to move resourcepoolrepository - create sample cmrp to front-end?
+
+breezejs is using overwrites changes - try to introduce something like "merge unchanged properties"!
+
+exceptions - parse sourcemap doesn't work again?
 
 UI - if the action is about navigating to a new page, then it should be a "link", otherwise "button"
 right now everything is a button????? hangi dallama yapti lan bunu bole?!?!?!?
-
-account controller - instead of returning updatedUser - let the client request new user?
-
-is a resourcepool can be deleted by another user?
-
-IS THIS NECESSARY?
-var userId = this.GetCurrentUserId();
-if (!userId.HasValue)
-	throw new HttpResponseException(HttpStatusCode.Unauthorized);
-
-updatecomputedfields - all resource pool update - scan method: Order by modified on + iterate until date is smaller than last scan date
 
 All + alllive + allliveincluding -> getAll(boolean: filterDeleted, includeproperties)
 
 https://github.com/ - wiki edits?
 
-ratingcount - if the user has an initial rating (userresourcepool + field + cell), start with 1, otherwise 0
-same goes for other computed fields
-
 two resourcepoolcontroller?
-
-replace statuscode(nocontent) with Ok();
 
 swagger
 
 resourcepoolapicontroller - resourcepoolmanager dispose?
 
-ResourcePoolManager.AllLive.SingleOrDefaultAsync(item => item.Id == key); vb. - findliveasync?!
-
-delete this? CreateConnect2EffectDemo
-
-resourcepoolrepository - create sample resouce pools ?!?!?!?
+ResourcePoolManager.AllLive.SingleOrDefaultAsync(item => item.Id == key); vb. - findliveasync?!5
 
 ng build -prod -sm -> web.config? -> http to https ??!?!?!
-
-datatype -> byte????
-
-sample admin - haspassword 0 ?
-
-|| cell.ElementField.DataType == (byte)ElementFieldDataType.DirectIncome) // TODO?
 
 live records? userlementfieldset + userelementcellset
         public IEnumerable<Element> ElementSetLive
@@ -74,12 +62,6 @@ live records? userlementfieldset + userelementcellset
         }
 
 --------------------------------------------
-
-* CONTINUE WITH SIMPLYFING THE THINGY!
-REMOVE DB MIGRATION INITIAL THINGIES! NO CALCULATED FIELD, KEEP THEM AS A NORMAL FIELD
-FIRST, UPDATE THEM MANUALLY
-LATER, UPDATE THEM THROUGH WINDOWS TASK SORT OF SERVICE?
-LATER, SIGNALR TO UPDATE THE CLIENTS?
 
 REMOVE DIRECTINCOME? ONLY RATINGS + TOTAL AMOUNT?
 
@@ -100,8 +82,6 @@ COMMUNITY
 * secured user (dto?) - instead of resetvalues() method!
 
 * guest account info box!
-
-* // TODO: setComputedFields is never true?
 
 * ng build outDir structure - with npm build -> gulp "build" -> ng build + move + edit
 
