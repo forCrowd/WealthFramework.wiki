@@ -10,13 +10,15 @@ UPDATE COMPUTED FIELDS!
 
 +++
 
-			is a resourcepool can be deleted by another user?
+			is a resourcepool can be deleted by another user? - YES!
 
-			usage of singleusetoken? isn't being removed?
-			
-			http://localhost:4200/guest-170617-20285876/New-CMRP-4/edit - change key + save + refresh = bug!
-			
 account controller - instead of returning updatedUser - let the client request new user? - is this possible?
+
+improve singleusetoken - try to login immediately but then what and how to return (external login)
+https://stackoverflow.com/questions/31081190/granting-access-token-manually-mvc-web-api
+
+also probably these singleusetoken fields needs to be cleaned? - LIVE
+select SingleUseToken, * from [user] order by CreatedOn desc
 
 query cache!
 
