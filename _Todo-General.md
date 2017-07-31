@@ -44,6 +44,8 @@ after save it only calls update cache.. shouldn't be enough?
 In most cases, it should only call cell.numericValue() etc. (most basic one) and then the rest should be done like a domino
 
 * WebApi
+  * OData Controllers - POST - ForbiddenFields or DTO?
+  * OData Controllers - DELETE - ConcurrencyValidator 
  * review odatacontroller;
 userId check, rowVersion check, try catch blocks, unique key checks - before or after, validation or exception, 400 or 409?
 resourcepoolcontroller patch (and others?) is missing userId check?

@@ -1,16 +1,52 @@
 [[_Internal]]
 
-UPDATE COMPUTED FIELDS!
-* DB SYNC ?!
-* biggest problem is conflict case!
+COMPUTED FIELDS
+* conflict case: server is keep updating entities with computed fields, but if the client has also some changes - either create a separate entity for computed fields, or introduce signalr to update client immediately to minimize the risk
 * web worker with admin token + signalr
 * scan method: Order by modified on + iterate until date is smaller than last scan date
 
-* admin+sample - live db haspassword update!
+* admin+sample - live db haspassword update - why?
 
 +++
 
-			is a resourcepool can be deleted by another user? - YES!
+localStorage - ("guestUserName") - doesnt get deleted at the right time?
+
+account controller rowversion checks?!
+
+nameof() + string interpolation?
+
+---
+
+BUSINESS + DATA LAYERS!
+
+alllive + allliveincluding
+
+resourcepoolrepository can be removed, if you push lil' bit more?
+and then unitofworks classes?
+
+new wealtheconomycontext is probably wrong! and now resourcepoolmanager is the same!
+all should be done through owin.get<set> set?
+
+resourcepoolmanager vs iresourcepoolmanager - check everywhere!
+
+repositories to dbsets?
+
+// TODO Later!
+//// Managers
+//app.Use(
+//    (context, next) =>
+//    {
+//        context.Set(nameof(ResourcePoolManager), ResourcePoolManager.Create());
+//        return next.Invoke();
+//    });
+
++++
+
+https://marketplace.visualstudio.com/items?itemName=adentum.QuickApp-ASPNETCoreAngularXProjectTemplate
+
+https://github.com/ossfriendly/open-source-sponsors
+
+https://github.com/ - wiki edits?
 
 account controller - instead of returning updatedUser - let the client request new user? - is this possible?
 
@@ -42,11 +78,9 @@ right now everything is a button????? hangi dallama yapti lan bunu bole?!?!?!?
 
 All + alllive + allliveincluding -> getAll(boolean: filterDeleted, includeproperties)
 
-https://github.com/ - wiki edits?
-
 two resourcepoolcontroller?
 
-swagger
+swagger - THIS IS GOOD AND EASY TO INSTALL BUT DOESNT COVER WITH ODATA V3?
 
 resourcepoolapicontroller - resourcepoolmanager dispose?
 
@@ -78,6 +112,8 @@ COMMUNITY
 
 * https://github.com/forCrowd/WealthEconomy/community
 * https://opensource.guide/starting-a-project/#launching-your-own-open-source-project
+
+* http://keepachangelog.com/en/1.0.0/
 
 ---
 
