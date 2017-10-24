@@ -53,6 +53,69 @@ To be able run Entity Framework related T4 files (.tt files that include "EF6.Ut
 Wealth Economy is a project that aims to calculate (measure) the organizations' total (social) benefit (utility?) to the society, and create a model that the organizations with more benefits can get more income, based on the results.
 
 ***
+our economy needs new metrics, while distributing our resources to organizations.
+
+***
+As long as we dont give more money to the organizations that are working for the best interest of the society, compare to the organizations that are working for their best interest, we can't make things better.
+
+***
+As a soft dev
+I am solving a problem
+Company gets the knowledge
+I get paid
+
+Everyone gets the knowledge
+I get paid
+
+---
+Case a: working for company
+Case b: Working for crowd
+
+Statement version 1: if id work for crowd i should be able to get at least get the same amount
+
+Case c: introduces open source
+
+Statement 2 v1: still get the same..
+
+But i cannot - gratipays results..
+
+Let's debug case c..
+
+---
+Which scenario is more sustainable open source:
+
+Case a: solely based on community
+Case b: like any other project one leader, core team and plus volunteer community
+
+---
+Statement: it's not open source, it's intellectual property.
+
+***
+I would like to live in a world that girltrek is one.of the richest organizations in the world.
+
+Junk food vs girltrek
+
+We live in a world that funk food organizations want / shape.
+
+I wanna..
+
+---
+What you have to know about me
+I am a software developer (system engineer)
+I have seen enough volunteers / heroes of this world
+Amd I'm obsessed with sustainability / productivity of the society
+
+---
+For me this is a resource management problem. Not human nature etc.
+
+Todays richest organizations are just thw best olaters in the game.
+
+What are the rules of this game?
+Income = price * sales number.
+
+Sounds too big, we can start with 1 euro.
+
+***
 Why system doesn't allow us to do things that we can be proud of?
 Bill gates 3 ted none about his own
 BTF

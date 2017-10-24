@@ -6,6 +6,7 @@
  * [Resolve conflicts]
  * git checkout publish
  * git merge --no-ff coni2k-master
+ * [Publish to production]
  * git push origin publish
 
 * After publish operation, merge "publish" into "master"

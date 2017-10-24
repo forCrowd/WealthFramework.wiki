@@ -1,5 +1,62 @@
 [[_Internal]]
 
+    displayResourcePoolDetails() {
+        return this.selectedElement().elementFieldIndexSet().length > 0;
+    }
+
+    // TODO Obsolete for the moment!
+    fullSize() {
+        return (this.ElementFieldSet.length > 4) || this.elementFieldIndexSet().length > 2;
+    }
+
+* use emit + subcribe combo for internal changes, instead of updateRelated blocks?
+* to be able to subscribe at the right moment, tried to use "initializer" of breeze entities
+ * createEntity case works
+ * attachEntity doesn't work - since first it gets "elementcell", when initializer being called, "elementfield" is null
+  * to avoid this, tried to use "resource pool's initializer" for all entities, but still, some entities are being attached, after its "resource pool", so still it won't work..
+  * it seems, in breezejs, after attachEntity + linkRelatedEntities, it should raise an event, so we can handle it at the right moment?
+
++++
+
+* UPDATE CONTENT
+* AGGRESSIVE VS PASSIVE
+* LOWESTTOHIGHEST VS HIGHEST..
+TRY TO MAKE IT SIMPLE!
+
++++
+
+resourcepool.selectedElement -> move to editor?
+
++++
+
+LIVE DB UDPATES:
+* set initialvalue of all cmrp - both example + live!
+
+update resourcepool set initialvalue = 100 where initialvalue = 0 or initialvalue is null
+
+delete UserElementCell
+	from UserElementCell uec
+	join ElementCell ec on uec.ElementCellId = ec.Id
+	join ElementField ef on ec.ElementFieldId = ef.Id
+	where DataType = 11 or DataType = 12
+	
+delete ElementCell
+	from ElementCell ec
+	join ElementField ef on ec.ElementFieldId = ef.Id
+	where DataType = 11 or DataType = 12
+	
+delete ElementField where DataType = 11 or DataType = 12
+
++++
+	
+* https://github.com/ - wiki edits?
+
+* ng build -prod -sm -> web.config? -> http to https ??!?!?!
+
+* confirm email.component.ts - if (typeof token === "undefined") { section async check!
+
++++
+
 COMPUTED FIELDS
 * conflict case: server is keep updating entities with computed fields, but if the client has also some changes - either create a separate entity for computed fields, or introduce signalr to update client immediately to minimize the risk
 * web worker with admin token + signalr
@@ -17,19 +74,19 @@ nameof() + string interpolation?
 
 ---
 
-BUSINESS + DATA LAYERS!
+live records? userlementfieldset + userelementcellset
+public IEnumerable<Element> ElementSetLive
+{
+	get
+	{
+		return ElementSet.Where(item => !item.DeletedOn.HasValue);
+	}
+}
 
-alllive + allliveincluding
-
-resourcepoolrepository can be removed, if you push lil' bit more?
-and then unitofworks classes?
++++
 
 new wealtheconomycontext is probably wrong! and now resourcepoolmanager is the same!
 all should be done through owin.get<set> set?
-
-resourcepoolmanager vs iresourcepoolmanager - check everywhere!
-
-repositories to dbsets?
 
 // TODO Later!
 //// Managers
@@ -46,8 +103,6 @@ https://marketplace.visualstudio.com/items?itemName=adentum.QuickApp-ASPNETCoreA
 
 https://github.com/ossfriendly/open-source-sponsors
 
-https://github.com/ - wiki edits?
-
 account controller - instead of returning updatedUser - let the client request new user? - is this possible?
 
 improve singleusetoken - try to login immediately but then what and how to return (external login)
@@ -60,14 +115,9 @@ query cache!
 
 breezejs - 404 return status 0? - also error object?`
 
-remove datetime + integer + boolean data types!
-
-remove resource pool rate!
-ratingcount - dont forget to update this one!
-
 user resource pool rate -> resource pool total -> resource pool others'? and others
 
-try to move resourcepoolrepository - create sample cmrp to front-end?
+create sample cmrps through front-end?
 
 breezejs is using overwrites changes - try to introduce something like "merge unchanged properties"!
 
@@ -76,37 +126,13 @@ exceptions - parse sourcemap doesn't work again?
 UI - if the action is about navigating to a new page, then it should be a "link", otherwise "button"
 right now everything is a button????? hangi dallama yapti lan bunu bole?!?!?!?
 
-All + alllive + allliveincluding -> getAll(boolean: filterDeleted, includeproperties)
-
 two resourcepoolcontroller?
 
 swagger - THIS IS GOOD AND EASY TO INSTALL BUT DOESNT COVER WITH ODATA V3?
 
 resourcepoolapicontroller - resourcepoolmanager dispose?
 
-ResourcePoolManager.AllLive.SingleOrDefaultAsync(item => item.Id == key); vb. - findliveasync?!5
-
-ng build -prod -sm -> web.config? -> http to https ??!?!?!
-
-live records? userlementfieldset + userelementcellset
-        public IEnumerable<Element> ElementSetLive
-        {
-            get
-            {
-                return ElementSet.Where(item => !item.DeletedOn.HasValue);
-            }
-        }
-
 --------------------------------------------
-
-REMOVE DIRECTINCOME? ONLY RATINGS + TOTAL AMOUNT?
-
-TRY TO CREATE OPEN COLLECTIVE EXAMPLE
-
-TRY TO CREATE PUBLIB LIST EXAMPLES?
-
-TRY TO CREATE ONLINE BINGO!
-
 ---
 COMMUNITY
 
