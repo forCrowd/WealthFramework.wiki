@@ -1,13 +1,35 @@
 [[_Internal]]
 
-    displayResourcePoolDetails() {
-        return this.selectedElement().elementFieldIndexSet().length > 0;
-    }
 
-    // TODO Obsolete for the moment!
-    fullSize() {
-        return (this.ElementFieldSet.length > 4) || this.elementFieldIndexSet().length > 2;
-    }
+will be tested
+init() - setOthers -> field.setOtherUsersIndexRatingTotal();
+
+check detached state - delete first and then add it again, see whether it has correct values?
+
+check these:		
+dataTypeChanged$
+indexEnabledChanged$
+
++++
+
+        // Act
+        var userCell = TestHelpers.getUserElementCell(cell);
+        userCell.DecimalValue = 10;
+
+        // This has to be called manually in order to update the cached value
+        // In the application, this is done by updateElementCellDecimalValue method under userService.js
+        // TODO Fix this!
+        cell.setCurrentUserNumericValue();
+		
++++
+
+cell tests are more or less okay, continue with item, field, element, resourcepool
+
+seek & destroy
+        // TODO Manually update?!
+
+
++++
 
 * use emit + subcribe combo for internal changes, instead of updateRelated blocks?
 * to be able to subscribe at the right moment, tried to use "initializer" of breeze entities
