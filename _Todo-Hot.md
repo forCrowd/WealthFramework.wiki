@@ -1,5 +1,11 @@
 [[_Internal]]
 
+elementcell - value()
+rating + numericvalue same?
+other similar ones?
+delete obsolete resourcepools
+
++++
 
 will be tested
 init() - setOthers -> field.setOtherUsersIndexRatingTotal();
