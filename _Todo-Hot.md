@@ -1,8 +1,19 @@
 [[_Internal]]
 
-elementcell - value()
+WONT WORK?
+
+        var entity = super.createEntity(typeName, config, entityState, mergeStrategy) as EntityBase;
+        entity.initialize();
+        return entity;
+
+                response.results.forEach((result: EntityBase) => {
+                    result.initialize();
+                });
+
 rating + numericvalue same?
+
 other similar ones?
+
 delete obsolete resourcepools
 
 +++
