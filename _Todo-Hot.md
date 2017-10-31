@@ -6,9 +6,9 @@ WONT WORK?
         entity.initialize();
         return entity;
 
-                response.results.forEach((result: EntityBase) => {
-                    result.initialize();
-                });
+        response.results.forEach((result: EntityBase) => {
+        result.initialize();
+        });
 
 rating + numericvalue same?
 
@@ -43,11 +43,10 @@ indexEnabledChanged$
 cell tests are more or less okay, continue with item, field, element, resourcepool
 
 seek & destroy
-        // TODO Manually update?!
 
-        decimalCell1.initialized = false;
-        decimalCell1.initialize(); // TODO ?!
+// TODO Manually update?!
 
+// This is out of pattern!
 
 +++
 
