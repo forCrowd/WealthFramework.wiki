@@ -1,5 +1,21 @@
 [[_Internal]]
 
+test delete entities ?!
+
++++
+
+declare var require: any;
+export function highchartsFactory() {
+    return require("highcharts");
+}
+
++++
+
+models -> entities + namespace fix
+elementfield enum!
+
++++
+
 WONT WORK?
 
         var entity = super.createEntity(typeName, config, entityState, mergeStrategy) as EntityBase;
