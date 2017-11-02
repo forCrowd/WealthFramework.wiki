@@ -1,9 +1,5 @@
 [[_Internal]]
 
-test delete entities ?!
-
-+++
-
 	declare var require: any;
 	export function highchartsFactory() {
 		return require("highcharts");
@@ -11,8 +7,8 @@ test delete entities ?!
 
 +++
 
-models -> entities + namespace fix (wealthcontext had to be in entites namespace?)
 elementfield enum!
+
 ' -> "
 
 +++
@@ -26,10 +22,6 @@ WONT WORK?
         response.results.forEach((result: EntityBase) => {
         result.initialize();
         });
-
-rating + numericvalue same?
-
-other similar ones?
 
 delete obsolete resourcepools
 
