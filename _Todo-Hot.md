@@ -4,14 +4,14 @@ test delete entities ?!
 
 +++
 
-declare var require: any;
-export function highchartsFactory() {
-    return require("highcharts");
-}
+	declare var require: any;
+	export function highchartsFactory() {
+		return require("highcharts");
+	}
 
 +++
 
-models -> entities + namespace fix
+models -> entities + namespace fix (wealthcontext had to be in entites namespace?)
 elementfield enum!
 ' -> "
 
