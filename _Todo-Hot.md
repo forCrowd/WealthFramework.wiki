@@ -27,9 +27,6 @@ delete obsolete resourcepools
 
 +++
 
-will be tested
-init() - setOthers -> field.setOtherUsersIndexRatingTotal();
-
 check detached state - delete first and then add it again, see whether it has correct values?
 
 check these:		
