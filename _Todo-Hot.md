@@ -7,14 +7,6 @@
 
 +++
 
-ArgumentNullOrDefault
-
-+++
-
-' -> "
-
-+++
-
 WONT WORK?
 
         var entity = super.createEntity(typeName, config, entityState, mergeStrategy) as EntityBase;
