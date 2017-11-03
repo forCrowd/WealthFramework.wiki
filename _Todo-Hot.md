@@ -1,12 +1,5 @@
 [[_Internal]]
 
-	declare var require: any;
-	export function highchartsFactory() {
-		return require("highcharts");
-	}
-
-+++
-
 WONT WORK?
 
         var entity = super.createEntity(typeName, config, entityState, mergeStrategy) as EntityBase;
