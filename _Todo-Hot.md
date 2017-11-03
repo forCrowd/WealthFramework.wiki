@@ -94,8 +94,6 @@ localStorage - ("guestUserName") - doesnt get deleted at the right time?
 
 account controller rowversion checks?!
 
-nameof() + string interpolation?
-
 ---
 
 live records? userlementfieldset + userelementcellset
