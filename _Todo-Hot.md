@@ -1,51 +1,27 @@
 [[_Internal]]
 
-delete obsolete resourcepools
+replace eventemitter with subject!
+http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
 
 +++
 
-check detached state - delete first and then add it again, see whether it has correct values?
-
-check these:		
-dataTypeChanged$
-indexEnabledChanged$
-
-+++
-
-        // Act
-        var userCell = TestHelpers.getUserElementCell(cell);
-        userCell.DecimalValue = 10;
-
-        // This has to be called manually in order to update the cached value
-        // In the application, this is done by updateElementCellDecimalValue method under userService.js
-        // TODO Fix this!
-        cell.setCurrentUserNumericValue();
+check these: dataTypeChanged$ indexEnabledChanged$
 		
 +++
 
-cell tests are more or less okay, continue with item, field, element, resourcepool
-
 seek & destroy
+
+cell.setCurrentUserNumericValue();
 
 // TODO Manually update?!
 
 // This is out of pattern!
 
-+++
-
-* use emit + subcribe combo for internal changes, instead of updateRelated blocks?
-* to be able to subscribe at the right moment, tried to use "initializer" of breeze entities
- * createEntity case works
- * attachEntity doesn't work - since first it gets "elementcell", when initializer being called, "elementfield" is null
-  * to avoid this, tried to use "resource pool's initializer" for all entities, but still, some entities are being attached, after its "resource pool", so still it won't work..
-  * it seems, in breezejs, after attachEntity + linkRelatedEntities, it should raise an event, so we can handle it at the right moment?
+// updateRelated
 
 +++
 
-* UPDATE CONTENT
-* AGGRESSIVE VS PASSIVE
-* LOWESTTOHIGHEST VS HIGHEST..
-TRY TO MAKE IT SIMPLE!
+* UPDATE CONTENT & delete obsolete resourcepools
 
 +++
 
@@ -72,6 +48,8 @@ delete ElementCell
 delete ElementField where DataType = 11 or DataType = 12
 
 +++
+
+* check detached state - delete first and then add it again, see whether it has correct values?
 	
 * https://github.com/ - wiki edits?
 
