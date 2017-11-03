@@ -1,15 +1,5 @@
 [[_Internal]]
 
-WONT WORK?
-
-        var entity = super.createEntity(typeName, config, entityState, mergeStrategy) as EntityBase;
-        entity.initialize();
-        return entity;
-
-        response.results.forEach((result: EntityBase) => {
-        result.initialize();
-        });
-
 delete obsolete resourcepools
 
 +++
