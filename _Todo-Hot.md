@@ -1,19 +1,59 @@
 [[_Internal]]
 
+breeze - paths?
+toaster?
+web.config - https?
+content
+test google analy?
+
+live updates!
+
+wiki edits
+
++++
+
 replace eventemitter with subject!
 http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
 
 +++
 
+dont allow - indexenabled change + data type change!  
 check these: dataTypeChanged$ indexEnabledChanged$
 
 +++
 
-* UPDATE CONTENT & delete obsolete resourcepools
+elementCellIndexSet - take care of this!
+
+// TODO Is this correct? It looks like it didn't affect anything?
+this.ParentCellSet.forEach(parentCell => {
+	parentCell.setIndexIncome();
+});
+
+if (this.ElementField.DataType === ElementFieldDataType.Element && this.SelectedElementItem !== null) {
+	// item's index income / how many times this item has been selected (used) by higher items
+	// TODO Check whether ParentCellSet gets updated when selecting / deselecting an item
+	value = this.SelectedElementItem.totalIncome() / this.SelectedElementItem.ParentCellSet.length;
+} else {
+	if (this.ElementField.IndexEnabled) {
+		value = this.ElementField.indexIncome() * this.numericValuePercentage();
+	}
+}
+
+
++++
+
+indexenabled tests!
+one field with true, one with false!
+index enabled = false -> no income!
 
 +++
 
 LIVE DB UDPATES:
+
+	select distinct DataType, UseFixedValue from ElementField
+
+	update elementfield set UseFixedValue = 1 where UseFixedValue is null
+
 * set initialvalue of all cmrp - both example + live!
 
 update resourcepool set initialvalue = 100 where initialvalue = 0 or initialvalue is null
@@ -35,10 +75,6 @@ delete ElementField where DataType = 11 or DataType = 12
 
 * check detached state - delete first and then add it again, see whether it has correct values?
 	
-* https://github.com/ - wiki edits?
-
-* ng build -prod -sm -> web.config? -> http to https ??!?!?!
-
 * confirm email.component.ts - if (typeof token === "undefined") { section async check!
 
 +++
