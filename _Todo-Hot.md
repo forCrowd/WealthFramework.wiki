@@ -6,18 +6,6 @@ http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-componen
 +++
 
 check these: dataTypeChanged$ indexEnabledChanged$
-		
-+++
-
-seek & destroy
-
-cell.setCurrentUserNumericValue();
-
-// TODO Manually update?!
-
-// This is out of pattern!
-
-// updateRelated
 
 +++
 
