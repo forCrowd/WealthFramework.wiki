@@ -13,10 +13,6 @@ check these: dataTypeChanged$ indexEnabledChanged$
 
 +++
 
-resourcepool.selectedElement -> move to editor?
-
-+++
-
 LIVE DB UDPATES:
 * set initialvalue of all cmrp - both example + live!
 
