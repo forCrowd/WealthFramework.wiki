@@ -1,14 +1,19 @@
 [[_Internal]]
 
-breeze - paths?
-toaster?
 web.config - https?
-content
+
+smarterasp.net - take a backup of db - offline - update carefully! - publish both service + client
+
 test google analy?
 
 live updates!
 
-wiki edits
++++
+
+* pr - send a message!
+* wiki edits
+* kill publish branch+update step by step+git commands
+* _Social & Community Notes?
 
 +++
 
