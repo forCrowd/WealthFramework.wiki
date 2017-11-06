@@ -8,12 +8,15 @@ test google analy?
 
 live updates!
 
+git push origin master
+
 +++
 
 * pr - send a message!
 * wiki edits
 * kill publish branch+update step by step+git commands
 * _Social & Community Notes?
+* how economy w..
 
 +++
 
