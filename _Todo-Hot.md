@@ -1,10 +1,9 @@
 [[_Internal]]
 
-* pr - send a message!
 * wiki edits
 * kill publish branch+update step by step+git commands
 * _Social & Community Notes?
-* how economy w..
+* how economy w.. - forcrowd.org
 
 +++
 
