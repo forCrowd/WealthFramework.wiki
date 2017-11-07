@@ -1,7 +1,7 @@
 [[_Internal]]
 
 * wiki edits
-* kill publish branch+update step by step+git commands
+* kill publish branch+update step by step+git commands - git pull upstream master?
 * how economy w.. - forcrowd.org
 
 +++
