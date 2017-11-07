@@ -1,58 +1,53 @@
 [[_Internal]]
 
-    displayResourcePoolDetails() {
-        return this.selectedElement().elementFieldIndexSet().length > 0;
-    }
-
-    // TODO Obsolete for the moment!
-    fullSize() {
-        return (this.ElementFieldSet.length > 4) || this.elementFieldIndexSet().length > 2;
-    }
-
-* use emit + subcribe combo for internal changes, instead of updateRelated blocks?
-* to be able to subscribe at the right moment, tried to use "initializer" of breeze entities
- * createEntity case works
- * attachEntity doesn't work - since first it gets "elementcell", when initializer being called, "elementfield" is null
-  * to avoid this, tried to use "resource pool's initializer" for all entities, but still, some entities are being attached, after its "resource pool", so still it won't work..
-  * it seems, in breezejs, after attachEntity + linkRelatedEntities, it should raise an event, so we can handle it at the right moment?
+* wiki edits
+* kill publish branch+update step by step+git commands
+* _Social & Community Notes?
+* how economy w.. - forcrowd.org
 
 +++
 
-* UPDATE CONTENT
-* AGGRESSIVE VS PASSIVE
-* LOWESTTOHIGHEST VS HIGHEST..
-TRY TO MAKE IT SIMPLE!
+v0820updates didn't work? wad da..?
 
 +++
 
-resourcepool.selectedElement -> move to editor?
+replace eventemitter with subject!
+http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
 
 +++
 
-LIVE DB UDPATES:
-* set initialvalue of all cmrp - both example + live!
+dont allow - indexenabled change + data type change!  
+check these: dataTypeChanged$ indexEnabledChanged$
 
-update resourcepool set initialvalue = 100 where initialvalue = 0 or initialvalue is null
++++
 
-delete UserElementCell
-	from UserElementCell uec
-	join ElementCell ec on uec.ElementCellId = ec.Id
-	join ElementField ef on ec.ElementFieldId = ef.Id
-	where DataType = 11 or DataType = 12
+elementCellIndexSet - take care of this!
+
+// TODO Is this correct? It looks like it didn't affect anything?
+this.ParentCellSet.forEach(parentCell => {
+	parentCell.setIndexIncome();
+});
+
+if (this.ElementField.DataType === ElementFieldDataType.Element && this.SelectedElementItem !== null) {
+	// item's index income / how many times this item has been selected (used) by higher items
+	// TODO Check whether ParentCellSet gets updated when selecting / deselecting an item
+	value = this.SelectedElementItem.totalIncome() / this.SelectedElementItem.ParentCellSet.length;
+} else {
+	if (this.ElementField.IndexEnabled) {
+		value = this.ElementField.indexIncome() * this.numericValuePercentage();
+	}
+}
+
++++
+
+indexenabled tests!
+one field with true, one with false!
+index enabled = false -> no income!
+
++++
+
+* check detached state - delete first and then add it again, see whether it has correct values?
 	
-delete ElementCell
-	from ElementCell ec
-	join ElementField ef on ec.ElementFieldId = ef.Id
-	where DataType = 11 or DataType = 12
-	
-delete ElementField where DataType = 11 or DataType = 12
-
-+++
-	
-* https://github.com/ - wiki edits?
-
-* ng build -prod -sm -> web.config? -> http to https ??!?!?!
-
 * confirm email.component.ts - if (typeof token === "undefined") { section async check!
 
 +++
@@ -69,8 +64,6 @@ COMPUTED FIELDS
 localStorage - ("guestUserName") - doesnt get deleted at the right time?
 
 account controller rowversion checks?!
-
-nameof() + string interpolation?
 
 ---
 
