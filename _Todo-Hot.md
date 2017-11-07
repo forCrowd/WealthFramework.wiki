@@ -1,7 +1,5 @@
 [[_Internal]]
 
-web.config - https?
-
 smarterasp.net - take a backup of db - offline - update carefully! - publish both service + client
 
 test google analy?
