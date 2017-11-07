@@ -1,20 +1,14 @@
 [[_Internal]]
 
-smarterasp.net - take a backup of db - offline - update carefully! - publish both service + client
-
-test google analy?
-
-live updates!
-
-git push origin master
-
-+++
-
 * pr - send a message!
 * wiki edits
 * kill publish branch+update step by step+git commands
 * _Social & Community Notes?
 * how economy w..
+
++++
+
+v0820updates didn't work? wad da..?
 
 +++
 
@@ -45,37 +39,11 @@ if (this.ElementField.DataType === ElementFieldDataType.Element && this.Selected
 	}
 }
 
-
 +++
 
 indexenabled tests!
 one field with true, one with false!
 index enabled = false -> no income!
-
-+++
-
-LIVE DB UDPATES:
-
-	select distinct DataType, UseFixedValue from ElementField
-
-	update elementfield set UseFixedValue = 1 where UseFixedValue is null
-
-* set initialvalue of all cmrp - both example + live!
-
-update resourcepool set initialvalue = 100 where initialvalue = 0 or initialvalue is null
-
-delete UserElementCell
-	from UserElementCell uec
-	join ElementCell ec on uec.ElementCellId = ec.Id
-	join ElementField ef on ec.ElementFieldId = ef.Id
-	where DataType = 11 or DataType = 12
-	
-delete ElementCell
-	from ElementCell ec
-	join ElementField ef on ec.ElementFieldId = ef.Id
-	where DataType = 11 or DataType = 12
-	
-delete ElementField where DataType = 11 or DataType = 12
 
 +++
 
