@@ -18,7 +18,7 @@ In order to run this project on a **Windows** operating system, follow these ste
   * Open the folder that you cloned the project.
   * Double click on **WealthEconomy.sln** file.
   * Follow the prompt to install **node** packages.
-  * Wait for the packages to install. (You may need to close **Visual Studio** for the packages to install.) When it is finished, you will see **Installing packages complete** message in status bar.
+  * Wait for the packages to install (You may need to close **Visual Studio** for the packages to install). When it is finished, you will see **Installing packages complete** message in status bar.
 
 * 7/8) Start **WebApi** server application in Visual Studio.
   * Click **Play** button in Visual Studio.
