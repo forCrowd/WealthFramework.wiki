@@ -71,7 +71,7 @@ For example: **0.65.1** becomes **0.65.2**.
  * Click **Commit to Master**.
  * Click **Sync**.
 
-[![Step 5](Images/First-Mission/Step5.png?v=7b)](Images/First-Mission/Step5.png?v=7b)
+[![Step 5](Images/First-Mission/Step5.png?v=7c)](Images/First-Mission/Step5.png?v=7c)
 
 * 6/6) Send your **Pull Request**
  * From top menu, click **Branch** - **Create pull request**, this will open **Open a pull request** page in your browser.
