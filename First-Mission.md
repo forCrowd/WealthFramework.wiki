@@ -21,7 +21,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
 [http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
 
-[![Step 1](Images/First-Mission/Step1.png?v=6)](Images/First-Mission/Step1.png?v=6)  
+[![Step 1](Images/First-Mission/Step1.png?v=6b)](Images/First-Mission/Step1.png?v=6b)  
 
 * 2/6) In **Visual Studio** open and update **contributors.component.html** file.
   * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
@@ -44,7 +44,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
 * 3/6) Your browser is going to be refreshed automatically, check the page again to see your changes.  
 [http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
 
-[![Step 3](Images/First-Mission/Step3.png?v=6)](Images/First-Mission/Step3.png?v=6)
+[![Step 3](Images/First-Mission/Step3.png?v=6b)](Images/First-Mission/Step3.png?v=6b)
 
 * 4/6) Open and update **CHANGELOG.md** file.
  * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
