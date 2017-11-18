@@ -1,17 +1,17 @@
 [[_Internal]]
 
-* Pull Request - Review
- * git checkout -b coni2k-master master
- * git pull https://github.com/coni2k/WealthEconomy.git master
- * [Resolve conflicts]
- * git checkout master
- * git merge --no-ff coni2k-master
- * [Publish to production]
- * git push origin master
+* Pull Request - Review  
+  * git checkout -b coni2k-master master  
+  * git pull https://github.com/coni2k/WealthEconomy.git master  
+  * [Resolve conflicts]
+  * git checkout master
+  * git merge --no-ff coni2k-master
+  * [Publish to production]
+  * git push origin master
  
 * Sync forked master with forCrowd/master
- * git checkout forCrowd/master
- * git pull
- * git checkout master
- * git merge forCrowd/master
- * git push origin master
+  * git checkout forCrowd/master
+  * git pull
+  * git checkout master
+  * git merge forCrowd/master
+  * git push origin master
