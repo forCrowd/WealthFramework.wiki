@@ -28,7 +28,7 @@ In order to run this project on a **Windows** operating system, follow these ste
  
 * 8/8) Start the **AngularClient** application by using `npm start` command in your command console.
   * Open **AngularClient** folder in your command console.
-  * Execute **npm start** command, which will start running the client application. (If you receive errors, you may need to first run **npm install** and then retry **npm start**.)
+  * Execute **npm start** command, which will start running the client application (If you receive errors, you may need to first run **npm install** and then retry **npm start**).
   * Open the client application in your browser by navigating to the following url:  
 [http://localhost:4200/](http://localhost:4200/)
 
