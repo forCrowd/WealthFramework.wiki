@@ -71,15 +71,13 @@ For example: **0.65.1** becomes **0.65.2**.
  * Click **Commit to Master**.
  * Click **Sync**.
 
-[![Step 5](Images/First-Mission/Step5.png?v=6)](Images/First-Mission/Step5.png?v=6)
+[![Step 5](Images/First-Mission/Step5.png?v=7)](Images/First-Mission/Step5.png?v=7)
 
-* 6/6) Change your **target branch** and send your changes as a **Pull Request**.
- * Click **Pull Request**.
- * Change your target branch to **forCrowd/publish** from dropdown.
- * Enter **new version number** into **Title** textbox.
- * Click **Send Pull Request**.
+* 6/6) Send your **Pull Request**
+ * From top menu, click **Branch** - **Create pull request**, this will open **Open a pull request** page in your browser.
+ * Click **Create pull request**, keep the commit message and click to **Create pull request** again.
 
-[![Step 6](Images/First-Mission/Step6.png?v=6)](Images/First-Mission/Step6.png?v=6)
+[![Step 6](Images/First-Mission/Step6.png?v=7)](Images/First-Mission/Step6.png?v=7)
 
 Hooray, you sent your first pull request!
 
