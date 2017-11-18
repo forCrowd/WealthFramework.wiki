@@ -1,6 +1,5 @@
 [[_Internal]]
 
-* kill publish branch + update step by step + git commands - git pull upstream master?
 * how economy w.. - forcrowd.org
 
 +++
