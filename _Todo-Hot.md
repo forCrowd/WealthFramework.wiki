@@ -4,11 +4,6 @@ v0820updates didn't work? wad da..?
 
 +++
 
-Stat.json
-.gz files
-
-+++
-
 replace eventemitter with subject!
 http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
 
