@@ -1,9 +1,5 @@
 [[_Internal]]
 
-* how economy w.. - forcrowd.org
-
-+++
-
 v0820updates didn't work? wad da..?
 
 +++
