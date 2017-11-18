@@ -10,8 +10,5 @@
   * git push origin master
  
 * Sync forked master with forCrowd/master
-  * git checkout forCrowd/master
-  * git pull
-  * git checkout master
-  * git merge forCrowd/master
+  * git pull upstream master
   * git push origin master
