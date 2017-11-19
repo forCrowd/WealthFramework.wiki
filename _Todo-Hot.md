@@ -1,5 +1,27 @@
 [[_Internal]]
 
+
+backbone
+project (database)
+	element
+		elementfield
+		elementitem
+			elementcell
+			
+diff
+resourcepool - initialvalue
+field - indexenabled
+
++++
+
+51-122-183-1
+
+true | false
+
+showcase - choose a color - choose a number - create a logo (picture?) - approved?
+
++++
+
 first element is always the main element!
 
 How to easily add the user to admin role and remove - insert into userrole doesn't work - usermanager.addtorole doesn't work?
