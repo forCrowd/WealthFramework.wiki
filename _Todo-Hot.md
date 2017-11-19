@@ -1,5 +1,7 @@
 [[_Internal]]
 
+first element is always the main element!
+
 replace eventemitter with subject!
 http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
 
