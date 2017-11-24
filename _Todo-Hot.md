@@ -1,6 +1,5 @@
 [[_Internal]]
 
-
 backbone
 project (database)
 	element
@@ -21,6 +20,8 @@ true | false
 showcase - choose a color - choose a number - create a logo (picture?) - approved?
 
 +++
+
+forbenefit, forprofit organizations in all-in-one
 
 first element is always the main element!
 
