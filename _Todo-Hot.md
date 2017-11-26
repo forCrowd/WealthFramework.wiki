@@ -1,5 +1,19 @@
 [[_Internal]]
 
+
+main page? edit / update / viewer?
+
+@forcrowd + emails + gitter + etc.
+exception.backbone@forcrowd.org
+contact.backbone@forcrowd.org
+
+showcase
+
+social logins
+
+
++++
+
 backbone
 project (database)
 	element
