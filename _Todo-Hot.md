@@ -91,8 +91,6 @@ COMPUTED FIELDS
 
 +++
 
-localStorage - ("guestUserName") - doesnt get deleted at the right time?
-
 account controller rowversion checks?!
 
 ---
