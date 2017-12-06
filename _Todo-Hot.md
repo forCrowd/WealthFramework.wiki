@@ -3,7 +3,7 @@
 continue with rating count (update computed fields didnt work) & percentage of yes/no
 
 backbone todo
-attribute routing fails with "v1" - check
+attribute routing fails with "v1" - check (results controller + webapiinfo)
 
 main page? edit / update / viewer?
 
