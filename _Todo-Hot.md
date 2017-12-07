@@ -2,7 +2,9 @@
 
 like/dislike okayish
 
-angular 5.0? material? cli?
+angular 5.0? material? cli?  
+https://material.angular.io/guide/getting-started  
+https://cli.angular.io/
 
 other examples?
 
