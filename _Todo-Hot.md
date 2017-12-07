@@ -1,6 +1,10 @@
 [[_Internal]]
 
-continue with rating count (update computed fields didnt work) & percentage of yes/no
+like/dislike okayish
+
+angular 5.0? material? cli?
+
+other examples?
 
 backbone todo
 attribute routing fails with "v1" - check (results controller + webapiinfo)
