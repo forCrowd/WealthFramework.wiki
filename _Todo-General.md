@@ -1,7 +1,7 @@
 [[_Internal]]
 
 * Major Updates
- * New UI
+  * New UI
   * Admin panel
   * Unit tests
   * .Net Core for WebApi
