@@ -2,35 +2,35 @@
 
 * Major Updates
  * New UI
- * Admin panel
- * Unit tests
- * .Net Core for WebApi
- * Continues Integration - Appveyor || Travis CI || JetBrains || https://dependencyci.com/?
+  * Admin panel
+  * Unit tests
+  * .Net Core for WebApi
+  * Continues Integration - Appveyor || Travis CI || JetBrains || https://dependencyci.com/?
 
 * Busines Rules
- * possible error; if one child element will have 2 indexes, UI is not going to work correctly?
- * directincome type must use fixed value
- * multiplier cannot use fixed value
- * one element can't be selected by multiple fields?
- * elementfield - selectedelement validations + test?
- * ElementField SortOrder field validations - Check various scenarios, it shouldn't contain duplicate values for instance, what should happen then? Create test cases
- * field restrictions, one multiplier, one incomefield - server side validation?
+  * possible error; if one child element will have 2 indexes, UI is not going to work correctly?
+  * directincome type must use fixed value
+  * multiplier cannot use fixed value
+  * one element can't be selected by multiple fields?
+  * elementfield - selectedelement validations + test?
+  * ElementField SortOrder field validations - Check various scenarios, it shouldn't contain duplicate values for instance, what should happen then? Create test cases
+  * field restrictions, one multiplier, one incomefield - server side validation?
 Currently direct income & multiplier field types can only be added once per element (or resource pool)? If this is true, apply validations & tests
 
 * ng2Client - Misc
- * Multiple ngForm in manage.html?
- * Better way to pass parameters to components? - ng2 components should always get their params with Input, not through activatedRouteParams.
+  * Multiple ngForm in manage.html?
+  * Better way to pass parameters to components? - ng2 components should always get their params with Input, not through activatedRouteParams.
  Create something smart that understands the component's inputs and checks activatedRouteParams?
- * Try to use es2015 with systemjs? Currently doesn't work, there is a problem with moduleId: module.id
+  * Try to use es2015 with systemjs? Currently doesn't work, there is a problem with moduleId: module.id
 app.component.html 404 (Not Found)
 
 * ngClient - Entities & Factories
- * // TODO Most of these functions are related with userService.js - updateX functions
+  * // TODO Most of these functions are related with userService.js - updateX functions
 // Try to merge these two - Actually try to handle these actions within the related entity / SH - 27 Nov. '15
 function updateCache() {
- * try to use enums + js entities in add functions + tests
- * angularjs 404 case? https://prerender.io/documentation/best-practices
- * IMPORTANT BUT LATER!
+  * try to use enums + js entities in add functions + tests
+  * angularjs 404 case? https://prerender.io/documentation/best-practices
+  * IMPORTANT BUT LATER!
 do we correctly update RatingCount (probably yes..)?
 but do we update other computed values (resourcepooltotal, count, numericvaluetotal, count, fieldratingtotal, count) correctly?
 in case the owner edits them?
