@@ -1,7 +1,5 @@
 [[_Internal]]
 
-like/dislike okayish
-
 angular 5.0? material? cli?  
 https://material.angular.io/guide/getting-started  
 https://cli.angular.io/  
@@ -15,10 +13,7 @@ main page? edit / update / viewer?
 exception.backbone@forcrowd.org
 contact.backbone@forcrowd.org
 
-showcase
-
 social logins
-
 
 +++
 
@@ -31,7 +26,6 @@ project (database)
 			
 diff
 resourcepool - initialvalue
-field - indexenabled
 
 +++
 
