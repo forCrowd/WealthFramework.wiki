@@ -9,8 +9,6 @@
 
 * Busines Rules
   * possible error; if one child element will have 2 indexes, UI is not going to work correctly?
-  * directincome type must use fixed value
-  * multiplier cannot use fixed value
   * one element can't be selected by multiple fields?
   * elementfield - selectedelement validations + test?
   * ElementField SortOrder field validations - Check various scenarios, it shouldn't contain duplicate values for instance, what should happen then? Create test cases
