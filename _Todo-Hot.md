@@ -9,9 +9,6 @@ https://angular-update-guide.firebaseapp.com/
 
 other examples?
 
-backbone todo
-attribute routing fails with "v1" - check (results controller + webapiinfo)
-
 main page? edit / update / viewer?
 
 @forcrowd + emails + gitter + etc.
