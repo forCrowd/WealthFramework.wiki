@@ -1,7 +1,5 @@
 [[_Internal]]
 
-2
-
 **Readme.md**
 
 ### Jasmine tests
