@@ -2,27 +2,6 @@
 
 **Readme.md**
 
-### Jasmine tests
-
-To be able add "Jasmine" tests under "ngClient.Tests" folder into "Test Explorer" window, install the following extension:
-* [Chutzpah Test Adapter for the Test Explorer](https://visualstudiogallery.msdn.microsoft.com/f8741f04-bae4-4900-81c7-7c9bfb9ed1fe)
-
-### T4 files
-
-To be able run Entity Framework related T4 files (.tt files that include "EF6.Utility.ttinclude" file):
-* After restoring nuget packages, find and copy "EntityFramework.dll" and "EntityFramework.SqlServer.dll" files under "[Solution Folder]\packages" folder
-* Go to "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE" folder
-* Optional: Take a backup of the existing files
-* Paste these two files into this folder
-
-**Wiki**
-* Setup - Optional settings
-* Troubleshooting: what to check
- * settings files
- * database
- * packages
- * system tray
-
 **Articles**
 * Unbreakable glass
 * Super robot that does everything
