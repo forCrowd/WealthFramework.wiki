@@ -1,35 +1,31 @@
-In order to run this project on a **Windows** operating system, follow these steps:
+Wealth Economy is using our another project [Backbone](/https://github.com/forCrowd/Backbone) as a back-end service.
 
-* 1/8) Install [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/)
+To run this project on your computer, first you need to install Backbone project (**Windows** operating system only at the moment):  
+https://github.com/forCrowd/Backbone/wiki/Getting-Started
 
-* 2/8) Install [node.js (Windows Installer)](https://nodejs.org/en/download/)
+After installing Backbone project, please follow these steps:
 
-* 3/8) Install [Github Desktop](https://desktop.github.com/)
+1. Stop **AngularClient** application of **Backbone** project, to be able to use port **4200** for this application
 
-* 4/8) Fork our project on [Github](https://github.com/forCrowd/WealthEconomy)
+2. Fork our project on [Github](https://github.com/forCrowd/WealthEconomy)
 
-* 5/8) Clone the project to your computer.
-  * Open **Github Desktop**.
-  * Select **Clone a Repository** option.
-  * Type **[your-github-username]/WealthEconomy** in the "URL or username/repository" field.
-  * Click **Clone**.
+3. Clone the project to your computer
+   1. Open **Github Desktop**.
+   2. Select **Clone a Repository** option.
+   3. Type **[your-github-username]/WealthEconomy** in the "URL or username/repository" field.
+   4. Click **Clone**.
 
-* 6/8) Open the solution with **Visual Studio**.
-  * Open the folder that you cloned the project.
-  * Double click on **WealthEconomy.sln** file.
-  * Follow the prompt to install **node** packages.
-  * Wait for the packages to install (You may need to close **Visual Studio** for the packages to install). When it is finished, you will see **Installing packages complete** message in status bar.
+4. Open the solution with **Visual Studio**
+   1. Open the folder that you cloned the project.
+   2. Double click on **WealthEconomy.sln** file.
 
-* 7/8) Start **WebApi** server application in Visual Studio.
-  * Click **Play** button in Visual Studio.
-  * During **build** operation, Visual Studio will start downloading **Nuget** packages. Wait for this operation to be completed.
-  * When it is finished, the server application will start running and it will open the default page in your browser in the following url:  
-[http://localhost:15001/](http://localhost:15001/)
- 
-* 8/8) Start the **AngularClient** application by using `npm start` command in your command console.
-  * Open **AngularClient** folder in your command console.
-  * Execute **npm start** command, which will start running the client application (If you receive errors, you may need to first run **npm install** and then retry **npm start**).
-  * Open the client application in your browser by navigating to the following url:  
+5. Install **npm** packages by using `npm install`
+   1. Open **AngularClient** folder in your command console.
+   2. Execute **npm install** command, which will downloading and installing npm packages.
+
+6. Start **AngularClient** application by using `npm start`
+   1. Execute **npm start** command in your command console, which will start running the client application.
+   2. Open the client application in your browser by navigating to the following url:  
 [http://localhost:4200/](http://localhost:4200/)
 
 Voila! Now our application is ready on your computer and you can start playing with it.
