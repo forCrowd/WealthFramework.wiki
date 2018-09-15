@@ -1,1 +1,3 @@
 Welcome to the Wealth Economy wiki!
+
+- [[Getting Started]]
