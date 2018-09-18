@@ -7,34 +7,50 @@ https://sustainoss.forcrowd.org?
 
 +++
 
-#0 - Intro: Motivation
+#0 - Intro: Trigger - Motivation
 Software developer since Y2K
 Couple of years ago, I wanted to explore the possibility of working on a open source project and wanted to get paid for it.
+(change sides from commercial to open source world)
 That's how this journey started
 
-#1 - Scope: Not software but all IP
+#1 - Benefits - Power of OS - Importance:
+. Solves overlapping investments (Saves time and energy) - prevents reinventing the wheel - DRY
+. Global knowledge db
 
-#2 - Problem:
-				Income		Accessibility
-Proprietary		x			Limited
-Open source		Limited		x
-Hybrid?			x			x
+#2 - Scope
+“Open source”: A legal contract about rights around the knowledge
+Sustainability of open source issue is not only about software, it’s about type of every Intellectual Property:
+Designs
+Formulas
+Patents
+Books
+
+#Bonus: Help Wanted
+What would happen if we could increase the share of open source in software industry 1%?
+What is the size of the overlaps? The amount of investments?
+
+Software?
+Automotive? 50?
+Pharmaceutical?
+Architecture?
+
+(Estimations? Make a quick calculation - 100 CRM apps with level 1, would be 10 with level 5)
+Automotive: http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
+
+#3 - Problem:
+
+											Proprietary		Open Source		Hybrid?
+Solves a problem / delivers a value			Yes				Yes
+Has a cost									Yes				Yes
+Accessibility / freedom						No/limited		Maximum			Maximum
+Income										Yes				Limited			Yes
 
 In commercial proprietary case, if your product takes off, the money follows you. If you don't have to spend extra effort for it. In open source, it should have been the same.
 
-#3 - Benefits:
-. Solves overlapping investments (Saves time and energy)
-. Global knowledge db
+#4 - Objectives / targets:
 
-#Bonus: Help Wanted
-What would happen if we can move %1 of money from proprietary to open source?
+Is to create a "Hybrid" system
 
-#4 - Misconception / clarification:
-Both OS and proprietary solve issues
-Both has a cost, both delivers a value
-Sharing the knowledge won't make any difference
-
-#5 - Objectives:
 Current ones:
 . Find a way to support existing projects/maintainers
 
@@ -44,26 +60,35 @@ We should be able to create a system that allows:
 . To make all intellectual property be accessible
 
 #6 - Question: Open source vs proprietary
+If you would have 100 money, how would you distribute?
+Same product, two different licenses
+https://sustainoss.forcrowd.org
 
 #7 - Reality:
 . Is there any money in software?
 . Open source's share: Chads article - Microsoft vs Redhat
+https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
 
-#8 - Debug: 											CONTINUE FROM HERE! and compare it with presentation!
+CONTINUE FROM HERE!
+https://medium.com/p/dccd858a05a/edit
+
+#8 - Debug:
 . Dead-end: Increasing awareness
 If you spend on proprietary software 100 money, you should be spending / donating to OS software 100+ money
 We have 20 people in this room, 7billion - 20 = 6.999... left
 (Can't be solved by expecting consumers to handle)
+Complexity of the market
 100 consumers vs producers
-We're losing the good bits in too much information
+We're losing the good bits in too much information and marketing fills the gap
 
-. New way:
-Alternative:
+. New - alternative way:
 . Same product, prop & open source license options
 . Consumer makes a purchase
 . Can we intercept this purchase?
 Say 50 percent will go directly
 The other 50 percent will be distributed after our filter..
+
+a new social contract?
 
 Paint .net as an example
 Version one black box and paid
@@ -101,7 +126,15 @@ The other one is only benefits (from other sources)
 
 +++
 
-Game red vs blue
+Game version
+. Please scan the barcode (Display how many users are connected)
+. (Show blue and red dots on the screen)
+Please choose the blue color
+Now please choose red color
+. (Shows 10 organizations, 5 red, 5 blue, that get random income on each turn - no differentiator)
+Now please choose one of the colors you like (still, red or blue)
+(If blue gets more votes, blue organizations will start getting more income and if the difference between the organizations will become too much, red organizations will become blue, or vice versa)
+. 
 
 +++
 
