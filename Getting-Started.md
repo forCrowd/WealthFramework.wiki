@@ -5,9 +5,7 @@ https://github.com/forCrowd/Backbone/wiki/Getting-Started
 
 After installing Backbone project, please follow these steps:
 
-1. Stop **AngularClient** application of **Backbone** project, to be able to use port **4200** for this application
-
-2. Fork our project on [Github](https://github.com/forCrowd/WealthEconomy)
+1. Fork our project on [Github](https://github.com/forCrowd/WealthEconomy)
 
 3. Clone the project to your computer
    1. Open **Github Desktop**.
@@ -26,7 +24,7 @@ After installing Backbone project, please follow these steps:
 6. Start **AngularClient** application by using `npm start`
    1. Execute **npm start** command in your command console, which will start running the client application.
    2. Open the client application in your browser by navigating to the following url:  
-[http://localhost:4200/](http://localhost:4200/)
+[http://localhost:4201/](http://localhost:4201/)
 
 Voila! Now our application is ready on your computer and you can start playing with it.
 
