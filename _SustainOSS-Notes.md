@@ -3,7 +3,7 @@ TL;DR
 . Introduce IP tax for all IP related transactions
 . Create a system that you can rate licenses/contracts. e.g.:
 https://sustainoss.forcrowd.org?
-. Redistribute the collected taxes to all organizations based on their license/contract preference
+. Redistribute the collected taxes back to all organizations based on their license/contract preference
 
 +++
 
@@ -27,7 +27,8 @@ Books
 
 #Bonus: Help Wanted
 What would happen if we could increase the share of open source in software industry 1%?
-What is the size of the overlaps? The amount of investments?
+What are the estimated sizes of the overlapping investments?
+How much money and time could we save in we could solve sustainability of open source issue?
 
 Software?
 Automotive? 50?
@@ -51,34 +52,49 @@ In commercial proprietary case, if your product takes off, the money follows you
 
 Is to create a "Hybrid" system
 
-Current ones:
-. Find a way to support existing projects/maintainers
+Current ones (Our target should not be)
+. To find a way to support existing projects/maintainers
+
+but,
 
 We should be able to create a system that allows:
 . Every dev to contribute to open source
 . Every organization to share their knowledge
 . To make all intellectual property be accessible
 
-#6 - Question: Open source vs proprietary
+#5 - Question: Open source vs proprietary
 If you would have 100 money, how would you distribute?
 Same product, two different licenses
 https://sustainoss.forcrowd.org
 
-#7 - Reality:
+#6 - Reality:
 . Is there any money in software?
 . Open source's share: Chads article - Microsoft vs Redhat
 https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
 
-CONTINUE FROM HERE!
-https://medium.com/p/dccd858a05a/edit
+#7 - Cause: Burden is on the consumers - CONTINUE FROM HERE!
 
-#8 - Debug:
+a. Burden of the consumers
+b. Complexity of the market
+
+Results = ...
+
+Current system expects from every consumer to gather, process and calculate massive amount of information
+
+# 8 - Solution
+a. New social contract
+b. Wealth Framework
+
++++
+
+Every consumer (individual / organization) in the market should
+. Understand the value of open source
+. Aware how much money they spend on proprietary / open source software
+. Compensate the difference by giving extra money to open source (more than 50%, or to come to our results, 9x more to OS)
+
 . Dead-end: Increasing awareness
-If you spend on proprietary software 100 money, you should be spending / donating to OS software 100+ money
 We have 20 people in this room, 7billion - 20 = 6.999... left
-(Can't be solved by expecting consumers to handle)
-Complexity of the market
-100 consumers vs producers
+Complexity of the market - 100 consumers vs producers
 We're losing the good bits in too much information and marketing fills the gap
 
 . New - alternative way:
@@ -88,7 +104,7 @@ We're losing the good bits in too much information and marketing fills the gap
 Say 50 percent will go directly
 The other 50 percent will be distributed after our filter..
 
-a new social contract?
+a new social contract? tragedy of the commons
 
 Paint .net as an example
 Version one black box and paid
@@ -98,10 +114,10 @@ Version three open source and free
 . Show new picture .. os license gets majority
 . Not feasible? Get a fraction.. 10 percent from every transaction
 
-#9 - Application:
+#8 - Application:
 Distribute x amount of money every months to all organizations
 
-#10 - Recognitions:
+#9 - Recognitions:
 Chad Whitacre + Nadia Eghbal + Pia Mancini
 
 +++
