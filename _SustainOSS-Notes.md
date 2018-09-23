@@ -1,17 +1,11 @@
 TL;DR
 
-. Introduce IP tax for all IP related transactions
-. Create a system that you can rate licenses/contracts. e.g.:
+. Introduce a License/Intellectual Property tax for all Software/IP related transactions
+. Create a system that you can rate different licenses/patent types/contracts. e.g.:
 https://sustainoss.forcrowd.org?
-. Redistribute the collected taxes back to all organizations based on their license/contract preference
+. Redistribute the collected taxes back to all organizations, based on the license that they use
 
 +++
-
-#0 - Intro: Trigger - Motivation
-Software developer since Y2K
-Couple of years ago, I wanted to explore the possibility of working on a open source project and wanted to get paid for it.
-(change sides from commercial to open source world)
-That's how this journey started
 
 #1 - Benefits - Power of OS - Importance:
 . Solves overlapping investments (Saves time and energy) - prevents reinventing the wheel - DRY
@@ -119,6 +113,12 @@ Distribute x amount of money every months to all organizations
 
 #9 - Recognitions:
 Chad Whitacre + Nadia Eghbal + Pia Mancini
+
+#10 - Trigger - Motivation
+Software developer since Y2K
+Couple of years ago, I wanted to explore the possibility of working on a open source project and wanted to get paid for it.
+(change sides from commercial to open source world)
+That's how this journey started
 
 +++
 
