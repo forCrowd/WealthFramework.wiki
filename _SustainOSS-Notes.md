@@ -5,10 +5,10 @@
 e.g.: https://sustainoss.forcrowd.org?
 3. Redistribute the collected taxes back to all organizations as a tax return/income, based on the license that they use
 
-+++
+---
 
 # Trigger - Motivation
-After I realized the importance of Open Source licenses, I wanted to switch to working full-time for open source projects and tried to get an income out of it. It didn't work. This is my attempt to explain the issue and propose a long-term solution for it.
+After I realized the importance of Open Source licenses, I wanted to switch to work for open source projects full-time and tried to get an income out of it. It didn't work. This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
 
 # Definition ( of the problem)
 
@@ -17,14 +17,14 @@ Open Source licenses are legal contracts for organizations / initiatives to shar
 Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and these products deliver a certain amount of value. To understand the problem, open source and proprietary licenses should be compared to each other, since they won't affect the cost or the value parameters (In both cases, organization has a cost and offers a solution, sharing the knowledge won't affect these two parameters).
 
 Most basic definition of the problem can be defined as follows;
-. Commercial / proprietary license approach, limits the accessibility to knowledge (and freedom), to ensure the income
-. Open source license approach, maximizes the accessibility to knowledge and in result, gets a limited income
+* Commercial / proprietary license approach, limits the accessibility to knowledge (and freedom), to ensure the income
+* Open source license approach, maximizes the accessibility to knowledge and in result, gets a limited income
 
-											Proprietary		Open Source		Hybrid?
-Solves a problem / delivers a value			Yes				Yes
-Has a cost									Yes				Yes
-Accessibility / freedom						No/limited		Maximum			Maximum
-Income										Yes				Limited			Yes
+                         Proprietary    Open Source    Hybrid?
+      Has a cost         Yes            Yes
+      Creates a value    Yes            Yes
+      Accessibility      No/limited     Maximum			
+      Income             Yes            Limited			
 
 In other words, in proprietary case, if your product becomes successful, the money starts following you, without requiring an extra effort, while for open source approach...
 
@@ -35,92 +35,96 @@ Q: Is it possible to create a hybrid system, so when we maximize the accessibili
 
 ## "Overlapping investments" issue
 
-. Since there is no clear gain, in the current market, most of the organizations today don't share the knowledge that they create
-. In the long term, this 'overprotection' becomes highly counter-productive; it reduces the collaboration chance between the organizations and every other organization needs to spend a similar time and energy to reach to a same level of their competitor.
-. Sharing the knowledge by using open source licenses could solve the overlapping investments issue and it could boost our progress.
-. E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.
+* Since there is no clear gain, in the current market, most of the organizations today don't share the knowledge that they create
+* In the long term, this 'overprotection' becomes highly counter-productive; it reduces the collaboration chance between the organizations and every other organization needs to spend a similar time and energy to reach to a same level of their competitor.
+* Sharing the knowledge by using open source licenses could solve the overlapping investments issue and it could boost our progress.
+* E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.
 
 (In other words, we keep reinventing the same knowledge over and over again)
 
 Most important benefit of open source
-. Solves overlapping investments (Saves time and energy) - prevents reinventing the wheel - DRY
-. Global knowledge db
+* Solves overlapping investments (Saves time and energy) - prevents reinventing the wheel - DRY
+* Global knowledge db
 
 ## Scope
 Sustainability of open source issue is not only about software, it’s about every type of Intellectual Property:
-Designs
-Formulas
-Patents
-Books
+* Designs
+* Formulas
+* Patents
+* Books
 
 ### Bonus: Help Wanted
-What would happen if we could increase the share of open source in software industry 1%?
-What are the estimated sizes of the overlapping investments?
-How much money and time could we save if we could solve sustainability of open source issue?
+What would happen if we could increase the share of open source in software industry 1%?  
+What are the estimated sizes of the overlapping investments?  
+How much money and time could we save if we could solve sustainability of open source issue?  
 
-Software?
-Automotive? 50?
-Pharmaceutical?
-Architecture?
-
-(Estimations? Make a quick calculation - 100 CRM apps with level 1, would be 10 with level 5)
-Automotive: http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
+* Software?
+* Pharmaceutical?
+* Architecture?
+* Automotive? 50 companies?  
+http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
 
 # Question: Open source vs proprietary
-If you would have 100 money, how would you distribute?
-Same product, two different licenses
+
+If you would have 100 money, how would you distribute?  
+Same product, two different licenses  
 https://sustainoss.forcrowd.org
 
 # Objectives:
 
-Conclusion: Open source license has more benefit to society compare to proprietary license
-
-Current ones (Our target should not be)
-. To find a way to support existing projects/maintainers
-
-but,
-
-We should be able to create a system that allows:
-. Every dev to contribute to open source
-. Every organization to share their knowledge
-. To make all intellectual properties to be accessible
+(We should be creating a system that it aims:)
+* ~~To support existing projects / maintainers~~
+* To allow/encourage every organization, commercial or not, to share their knowledge
+* Therefore, to let all creators (developers) to contribute to open source
+* And to make all types of intellectual properties to be accessible by all
 
 # Reality - Current State - Where are we?:
-. Is there any money in software?
-. Open source's share: Chads article - Microsoft vs Redhat
-https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
+
+Is there any money in software?
+* Comparison of Microsoft vs Redhat
+* Chads article: https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
 
 # Cause: Tragedy of the commons
 
-https://wealth.forcrowd.org/
+https://wealth.forcrowd.org/  
 https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
 
-a. Burden of the consumers: In the current system, majority of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
+## a. Burden of the consumers
+In the current system, most of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
 
 The current state (reality) is created by us, the consumers. Each purchase that we make, PC, smartphone makes a contribution to this picture. Each consumer is responsible on how to distribute the resources.
 
-However, even if some of the consumers have enough knowledge, it won't guarante
-
 Individual / not collective, there is no agreement between us - (free rider's problem).
 
-b. Complexity of the market: Number of organizations, their products and the amount of information that is required to make a good decision is simply massive.
+## b. Complexity of the market
+Number of organizations, their products and the amount of information that is required to make a good decision is simply massive.
 
 In short, current system expects from consumers to gather, process this massive data set to make the right decision.
 
 Example:
 Every software consumer (individual / organization) in the market should
-. Know that there are different types of licenses
-. Understand the value of open source license compare to proprietary
-. Aware how much money they spend on proprietary / open source software
-. Compensate the difference by giving extra money to open source (more than 50%, or to come to our results, 9x more to OS)
+* Know that there are different types of licenses
+* Understand the value of open source license compare to proprietary
+* Aware how much money they spend on proprietary / open source software
+* Compensate the difference by giving extra money to open source (more than 50%, or to come to our results, 9x more to OS)
+* And this has to be repeated by every single consumers, without any exception
+
+This problem is also called The Tragedy of the Commons
+
+https://en.wikipedia.org/wiki/Free-rider_problem  
+https://en.wikipedia.org/wiki/Tragedy_of_the_commons
 
 # Solution
-a. New social contract: Delegate the responsibility to a system that can handle this job.
-b. Wealth Framework: We can solve the complexity of the market by developing new tools.
-Use license itself as a differentiator
+
+## a. New social contract
+Delegate the responsibility to a system that can handle this job.
+
+## b. Wealth Framework
+We can solve the complexity of the market by developing new tools.  
+Use license itself as a differentiator  
 sustainoss.forcrowd.org
 
-+++
+---
 
 . Dead-end: Increasing awareness
 We have 20 people in this room, 7billion - 20 = 6.999... left
@@ -138,43 +142,37 @@ The other 50 percent will be distributed after our filter..
 Paint .net as an example
 Not feasible? Get a fraction.. 10 percent from every transaction
 
+---
+
 # Roadmap / Application:
 Distribute x amount of money every months to all organizations
 
 # Recognitions:
 Chad Whitacre + Nadia Eghbal + Pia Mancini
 
-+++
+---
 
 # Bonus II:
 
 If you were to get the same salary in each case, what would you prefer?
-. To work on a proprietary project
-. To work on a open source project
-. It won't make any difference to me
+* To work on a proprietary project
+* To work on a open source project
+* It won't make any difference to me
 
-+++
+---
 
-Open source: turning the tide! / other side of the coin
+# Notes
+
+Open source: turning the tide! / other side of the coin  
 How to debug sustainability of open source?
-Wealth Framework
-
-+++
 
 Evan Vue js 16K month
 
-+++
-
 Game version
-. Please scan the barcode (Display how many users are connected)
-. (Show blue and red dots on the screen)
+* Please scan the barcode (Display how many users are connected)
+* (Show blue and red dots on the screen)
 Please choose the blue color
 Now please choose red color
-. (Shows 10 organizations, 5 red, 5 blue, that get random income on each turn - no differentiator)
+* (Shows 10 organizations, 5 red, 5 blue, that get random income on each turn - no differentiator)
 Now please choose one of the colors you like (still, red or blue)
 (If blue gets more votes, blue organizations will start getting more income and if the difference between the organizations will become too much, red organizations will become blue, or vice versa)
-
-+++
-
-Permanent temp solution paradox
-Productivity - long time in social media paradox
