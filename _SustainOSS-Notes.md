@@ -1,4 +1,4 @@
-TL;DR
+# TL;DR
 
 1. Introduce a License/Intellectual Property tax for all Software/IP related transactions
 2. Create a system that you can rate different licenses/patent types/contracts
