@@ -1,9 +1,9 @@
 TL;DR
 
-. Introduce IP tax for all IP related transactions
-. Create a system that you can rate licenses/contracts. e.g.:
+1. Introduce IP tax for all IP related transactions
+2. Create a system that you can rate licenses/contracts. e.g.:
 https://sustainoss.forcrowd.org?
-. Redistribute the collected taxes back to all organizations based on their license/contract preference
+3. Redistribute the collected taxes back to all organizations based on their license/contract preference
 
 +++
 
@@ -73,29 +73,32 @@ https://sustainoss.forcrowd.org
 https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
 
 #7 - Cause: Burden is on the consumers - CONTINUE FROM HERE!
+also check this one: https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
 
-a. Burden of the consumers
-b. Complexity of the market
+a. Burden of the consumers: In the current system, majority of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
 
-Results = ...
+b. Complexity of the market: Number of organizations, their products and the amount of information that is required to make a good decision is simply massive.
 
-Current system expects from every consumer to gather, process and calculate massive amount of information
+In short, current system expects from consumers to gather, process this massive data set to make the right decision.
 
-# 8 - Solution
-a. New social contract
-b. Wealth Framework
-
-+++
-
+Example:
 Every consumer (individual / organization) in the market should
 . Understand the value of open source
 . Aware how much money they spend on proprietary / open source software
 . Compensate the difference by giving extra money to open source (more than 50%, or to come to our results, 9x more to OS)
 
+# 8 - Solution
+a. New social contract: Delegate the responsibility to a system that can handle this job.
+b. Wealth Framework: We can solve the complexity of the market by developing new tools.
+sustainoss.forcrowd.org
+
++++
+
 . Dead-end: Increasing awareness
 We have 20 people in this room, 7billion - 20 = 6.999... left
 Complexity of the market - 100 consumers vs producers
-We're losing the good bits in too much information and marketing fills the gap
+We're losing the good bits in too much information
+marketing fills the gap
 
 . New - alternative way:
 . Same product, prop & open source license options
