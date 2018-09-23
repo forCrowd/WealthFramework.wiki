@@ -3,6 +3,8 @@
 **Readme.md**
 
 **Articles**
+* Permanent temp solution paradox  
+* Productivity - long time in social media paradox
 * Unbreakable glass
 * Super robot that does everything
 * Low vs high cost
