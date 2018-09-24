@@ -2,19 +2,21 @@
 
 1. Introduce a License/Intellectual Property tax for all Software/IP related transactions
 2. Create a system that you can rate different licenses/patent types/contracts
-e.g.: https://sustainoss.forcrowd.org?
+e.g.: https://sustainoss.forcrowd.org/?
 3. Redistribute the collected taxes back to all organizations as a tax return/income, based on the license that they use
 
 ---
 
 # Trigger - Motivation
-After I realized the importance of Open Source licenses, I wanted to switch to work for open source projects full-time and tried to get an income out of it. It didn't work. This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
+As a software developer, after I realized the importance of Open Source licenses, I wanted to switch to work for open source projects full-time and tried to get an income out of it. It didn't work. This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
 
-# Definition ( of the problem)
+# Definition
 
-Open Source licenses are legal contracts for organizations / initiatives to share their knowledge.
+Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license/approach. In order to understand the problem, these two approaches should be compared to each other.
 
-Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and these products deliver a certain amount of value. To understand the problem, open source and proprietary licenses should be compared to each other, since they won't affect the cost or the value parameters (In both cases, organization has a cost and offers a solution, sharing the knowledge won't affect these two parameters).
+**Open source is different than Proprietary** argument: Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
+
+Choosing to share the knowledge or not is a separate decision, which its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, or how the organization should be managed etc.
 
 Most basic definition of the problem can be defined as follows;
 * Commercial / proprietary license approach, limits the accessibility to knowledge (and freedom), to ensure the income
@@ -26,59 +28,58 @@ Most basic definition of the problem can be defined as follows;
       Accessibility      No/limited     Maximum			
       Income             Yes            Limited			
 
-In other words, in proprietary case, if your product becomes successful, the money starts following you, without requiring an extra effort, while for open source approach...
+In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money/resources, while open source fails to get the same effect.
 
-Our target should be to create a hybrid system, that allows us to maximize the accessibility to knowledge while still securing an income that can be comparable to proprietary equivalent.
-Q: Is it possible to create a hybrid system, so when we maximize the accessibility, we still can secure an income.
+Our target should be to create a hybrid system, that allows us to maximize the accessibility to knowledge, while still securing an income that should be equivalent to proprietary case.
 
-# Importance (Benefits - Power of OS)
+# Importance
 
-## "Overlapping investments" issue
+## "Overlapping investments" (Reinventing the wheel) issue
 
-* Since there is no clear gain, in the current market, most of the organizations today don't share the knowledge that they create
-* In the long term, this 'overprotection' becomes highly counter-productive; it reduces the collaboration chance between the organizations and every other organization needs to spend a similar time and energy to reach to a same level of their competitor.
-* Sharing the knowledge by using open source licenses could solve the overlapping investments issue and it could boost our progress.
-* E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.
+In the current market, since there is no clear gain, most of the organizations don't share their knowledge that they create. In the long term, this 'over-protection' becomes highly counter-productive and inefficient; it reduces the collaboration chance between the organizations and it requires from every organization to spend a similar time and energy to reach a certain level.
 
-(In other words, we keep reinventing the same knowledge over and over again)
+## Scope of the impact
 
-Most important benefit of open source
-* Solves overlapping investments (Saves time and energy) - prevents reinventing the wheel - DRY
-* Global knowledge db
+This issue is not only about software and software industry, but it’s about every type of Intellectual Property:
 
-## Scope
-Sustainability of open source issue is not only about software, it’s about every type of Intellectual Property:
 * Designs
 * Formulas
 * Patents
 * Books
 
-### Bonus: Help Wanted
-What would happen if we could increase the share of open source in software industry 1%?  
-What are the estimated sizes of the overlapping investments?  
-How much money and time could we save if we could solve sustainability of open source issue?  
+Most important impact of solving the sustainability of open source (sharing the knowledge) on nations / global level:
+* **Overlapping investments** would be limited in all related industries
+* Which would result in increasing the productivity / efficiency, therefore boosting our progress
 
-* Software?
-* Pharmaceutical?
-* Architecture?
-* Automotive? 50 companies?  
-http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
+(Image - E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.  
+(Image - Global knowledge db)
+
+### Bonus: Help Wanted
+
+To be able to sell our idea, we need good estimations:
+* What are the estimated sizes of the overlapping investments?
+  * Software industry?
+  * Pharmaceutical industry?
+  * Architecture industry?
+  * Automotive industry? 50 companies? http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
+* What would happen if we could increase the share of open source just by 1%?  
+* How much money and time could we save if we could solve sustainability of open source issue?  
 
 # Question: Open source vs proprietary
 
 If you would have 100 money, how would you distribute?  
 Same product, two different licenses  
-https://sustainoss.forcrowd.org
+https://sustainoss.forcrowd.org/?
 
-# Objectives:
+# Objectives
 
 (We should be creating a system that it aims:)
 * ~~To support existing projects / maintainers~~
-* To allow/encourage every organization, commercial or not, to share their knowledge
-* Therefore, to let all creators (developers) to contribute to open source
+* To allow / encourage every organization, commercial or not, to share their knowledge
+* Therefore, to let all creators (developers) to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
 
-# Reality - Current State - Where are we?:
+# Reality - Current State - Where are we?
 
 Is there any money in software?
 * Comparison of Microsoft vs Redhat
