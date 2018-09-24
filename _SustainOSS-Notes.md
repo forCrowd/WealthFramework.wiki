@@ -116,6 +116,8 @@ On the other side, number of organizations, their products and the amount of dis
 
 In short, current system expects from every individual consumers to gather, process this massive amount of information to make the right decision / purchase.
 
+(Current systems expects from consumers to make a decision that they are not even aware of)
+
 Example:
 Every software consumer (individual / organization) in the market should
 * Know that there are different types of licenses
