@@ -116,7 +116,7 @@ On the other side, number of organizations, their products and the amount of dis
 
 In short, current system expects from every individual consumers to gather, process this massive amount of information to make the right decision / purchase.
 
-(Current systems expects from consumers to make a decision that they are not even aware of)
+(Current systems expects from consumers to make a decision that they are not even aware of - and marketing fills the gap)
 
 Example:
 Every software consumer (individual / organization) in the market should
@@ -145,7 +145,6 @@ sustainoss.forcrowd.org
 We have 20 people in this room, 7billion - 20 = 6.999... left
 Complexity of the market - 100 consumers vs producers
 We're losing the good bits in too much information
-marketing fills the gap
 
 . New - alternative way:
 . Same product, prop & open source license options
