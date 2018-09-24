@@ -8,17 +8,18 @@ e.g.: https://sustainoss.forcrowd.org/?
 ---
 
 # Trigger - Motivation
-As a software developer, after I realized the importance of Open Source licenses, I wanted to switch to work for open source projects full-time and tried to get an income out of it. It didn't work. This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
+
+As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. It didn't work. This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
 
 # Definition
 
 Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
 
-**Open source is different than Proprietary** argument: Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
+**"Open source approach / culture is different than Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
 
-Choosing to share the knowledge or not is a separate decision, which its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, or how the organization should be managed etc.
+Choosing to share the knowledge or not is a separate decision, which its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, or any other detail like how the organization should be managed etc.
 
-Most basic definition of the problem can be defined as follows;
+A basic definition of the problem can be defined as follows;
 * Commercial / proprietary license approach, limits the accessibility to knowledge (and freedom), to ensure the income
 * Open source license approach, maximizes the accessibility to knowledge and in result, gets a limited income
 
@@ -34,29 +35,33 @@ Our target should be to create a hybrid system, that allows us to maximize the a
 
 # Importance
 
+We can continue to compare these two approaches, by looking at from society / overall perspective.  
+(Why maximizing the accessibility to knowledge is important?)
+
 ## "Overlapping investments" (Reinventing the wheel) issue
 
 In the current market, since there is no clear gain, most of the organizations don't share their knowledge that they create. In the long term, this 'over-protection' becomes highly counter-productive and inefficient; it reduces the collaboration chance between the organizations and it requires from every organization to spend a similar time and energy to reach a certain level.
 
 ## Scope of the impact
 
-This issue is not only about software and software industry, but it’s about every type of Intellectual Property:
+Additionally, this issue is not only happening in software / software industry, but it’s about every type of Intellectual Property:
 
 * Designs
 * Formulas
 * Patents
-* Books
+* Movies, music, books etc.
 
-Aside from many other benefits (?), most important impact of solving the sustainability of open source (sharing the knowledge) on nations / global level:
-* **Overlapping investments** would be limited in all related industries
-* Which would result in increasing the productivity / efficiency, therefore boosting our progress
+Aside from many other benefits (?), most important impact of solving the sustainability of open source on nations / global level:
+* Overlapping investments would be limited in all related industries
+* Which would result in increasing the productivity / efficiency in development process in all areas
 
 (Image - E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.  
 (Image - Global knowledge db)
 
-### Bonus: Help Wanted
+### Bonus: Help Wanted!
 
-To be able to sell our idea, we need good estimations:
+Here is the part that I need some help. To be able to convince our audience, we need some estimations:
+
 * What are the estimated sizes of the overlapping investments?
   * Software industry?
   * Pharmaceutical industry?
@@ -65,9 +70,12 @@ To be able to sell our idea, we need good estimations:
 * What would happen if we could increase the share of open source just by 1%?  
 * How much money and time could we save if we could solve sustainability of open source issue?  
 
-# Question: Open source vs proprietary
+# Conclusion: Open source vs. proprietary
 
-If you would have 100 money, how would you distribute?  
+Even only by looking to this impact of "sharing the knowledge", we could conclude that "on a society level, open source is better than proprietary license". Therefore, we would expect that society would invest in open source approach much more than proprietary.
+
+Question I: Do you agree with this conclusion?
+Question II: If you would have 100 money, how would you distribute?  
 Same product, two different licenses  
 https://sustainoss.forcrowd.org/?
 
@@ -85,22 +93,28 @@ Is there any money in software?
 * Comparison of Microsoft vs Redhat
 * Chads article: https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
 
-# Cause: Tragedy of the commons
+Why society and market fails to invest in open source?
+
+# Cause
+
+This is very similar to "Tragedy of the commons". However, the big difference here is that we already have abundance of resources, we're failing to invest in the better option.
 
 https://wealth.forcrowd.org/  
 https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
 
+To break it down:
+
 ## a. Burden of the consumers
+
 In the current system, most of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
 
-The current state (reality) is created by us, the consumers. Each purchase that we make, PC, smartphone makes a contribution to this picture. Each consumer is responsible on how to distribute the resources.
-
-Individual / not collective, there is no agreement between us - (free rider's problem).
+In other words, this reality is created by us, the consumers. Each purchase that we make, PC, smartphone contributes to this picture. Each consumer, individually, and not collectively, is responsible on figuring out on how to distribute the resources in a most efficient way.
 
 ## b. Complexity of the market
-Number of organizations, their products and the amount of information that is required to make a good decision is simply massive.
 
-In short, current system expects from consumers to gather, process this massive data set to make the right decision.
+On the other side, number of organizations, their products and the amount of distinctive information that is required to make a good decision is simply massive.
+
+In short, current system expects from every individual consumers to gather, process this massive amount of information to make the right decision / purchase.
 
 Example:
 Every software consumer (individual / organization) in the market should
@@ -108,9 +122,7 @@ Every software consumer (individual / organization) in the market should
 * Understand the value of open source license compare to proprietary
 * Aware how much money they spend on proprietary / open source software
 * Compensate the difference by giving extra money to open source (more than 50%, or to come to our results, 9x more to OS)
-* And this has to be repeated by every single consumers, without any exception
-
-This problem is also called The Tragedy of the Commons
+* And this has to be repeated by every single consumer, without any exception
 
 https://en.wikipedia.org/wiki/Free-rider_problem  
 https://en.wikipedia.org/wiki/Tragedy_of_the_commons
