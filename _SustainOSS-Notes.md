@@ -12,7 +12,7 @@ As a software developer, after I realized the importance of Open Source licenses
 
 # Definition
 
-Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license/approach. In order to understand the problem, these two approaches should be compared to each other.
+Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
 
 **Open source is different than Proprietary** argument: Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
 
@@ -28,7 +28,7 @@ Most basic definition of the problem can be defined as follows;
       Accessibility      No/limited     Maximum			
       Income             Yes            Limited			
 
-In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money/resources, while open source fails to get the same effect.
+In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money / resources, while open source fails to get the same effect.
 
 Our target should be to create a hybrid system, that allows us to maximize the accessibility to knowledge, while still securing an income that should be equivalent to proprietary case.
 
@@ -47,7 +47,7 @@ This issue is not only about software and software industry, but it’s about ev
 * Patents
 * Books
 
-Most important impact of solving the sustainability of open source (sharing the knowledge) on nations / global level:
+Aside from many other benefits (?), most important impact of solving the sustainability of open source (sharing the knowledge) on nations / global level:
 * **Overlapping investments** would be limited in all related industries
 * Which would result in increasing the productivity / efficiency, therefore boosting our progress
 
