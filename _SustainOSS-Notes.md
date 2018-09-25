@@ -9,13 +9,15 @@ e.g.: https://sustainoss.forcrowd.org/?
 
 # Trigger - Motivation
 
-As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. It didn't work. This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
+As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. It didn't work, and triggered this study instead.
+
+This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
 
 # Definition
 
 Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
 
-**"Open source approach / culture is different than Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
+**"Motivations are different behind Open Source and Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
 
 Choosing to share the knowledge or not is a separate decision, which its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, or any other detail like how the organization should be managed etc.
 
@@ -51,7 +53,7 @@ Additionally, this issue is not only happening in software / software industry, 
 * Patents
 * Movies, music, books etc.
 
-Aside from many other benefits (?), most important impact of solving the sustainability of open source on nations / global level:
+Aside from many [other advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages), most important impact of solving the sustainability of open source on nations / global level:
 * Overlapping investments would be limited in all related industries
 * Which would result in increasing the productivity / efficiency in development process in all areas
 
@@ -60,15 +62,17 @@ Aside from many other benefits (?), most important impact of solving the sustain
 
 ### Bonus: Help Wanted!
 
-Here is the part that I need some help. To be able to convince our audience, we need some estimations:
+This is a part that I could use some help.
+
+To be able to convince our audience, we need some estimations:
 
 * What are the estimated sizes of the overlapping investments?
   * Software industry?
   * Pharmaceutical industry?
   * Architecture industry?
   * Automotive industry? 50 companies? http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
-* What would happen if we could increase the share of open source just by 1%?  
-* How much money and time could we save if we could solve sustainability of open source issue?  
+* What would happen if we could increase the share of open source just by 1%?
+* How much money and time could we save if we could solve sustainability of open source issue?
 
 # Conclusion: Open source vs. proprietary
 
