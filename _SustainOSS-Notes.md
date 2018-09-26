@@ -9,7 +9,7 @@ e.g.: https://sustainoss.forcrowd.org/?
 
 # Trigger - Motivation
 
-As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. It didn't work, and triggered this study instead.
+As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. That didn't work, instead it triggered this study.
 
 This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
 
