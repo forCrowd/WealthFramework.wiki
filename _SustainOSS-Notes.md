@@ -19,7 +19,9 @@ Open Source licenses are legal contracts for organizations / initiatives to shar
 
 **"Motivations are different behind Open Source and Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
 
-Choosing to share the knowledge or not is a separate decision, which its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, or any other detail like how the organization should be managed etc.
+Choosing to share the knowledge or not is a separate decision. Its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, motivations or also other details like how the organization should be managed, diversity policies etc.
+
+This study is only going focus licenses from "sharing the knowledge" perspective and assume all other parameters are the same.
 
 A basic definition of the problem can be defined as follows;
 * Commercial / proprietary license approach, limits the accessibility to knowledge (and freedom), to ensure the income
@@ -44,6 +46,8 @@ We can continue to compare these two approaches, by looking at from society / ov
 
 In the current market, since there is no clear gain, most of the organizations don't share their knowledge that they create. In the long term, this 'over-protection' becomes highly counter-productive and inefficient; it reduces the collaboration chance between the organizations and it requires from every organization to spend a similar time and energy to reach a certain level.
 
+If there are 100 software organizations in the market that develops CRM application, there might be 100 different versions of CRM application that has been developed from scratch.
+
 ## Scope of the impact
 
 Additionally, this issue is not only happening in software / software industry, but it’s about every type of Intellectual Property:
@@ -62,9 +66,7 @@ Aside from many [other advantages](https://opensource.com/article/17/8/enterpris
 
 ### Bonus: Help Wanted!
 
-This is a part that I could use some help.
-
-To be able to convince our audience, we need some estimations:
+This is a part that I could use some help. To be able to convince our audience, we need some estimations:
 
 * What are the estimated sizes of the overlapping investments?
   * Software industry?
