@@ -54,8 +54,9 @@ Additionally, this issue is not only happening in software / software industry, 
 
 * Designs
 * Formulas
-* Patents
-* Movies, music, books etc.
+* Any type of content, movies, music, books etc.
+
+E.g. https://www.opensourceecology.org/gvcs/
 
 Aside from many [other advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages), most important impact of solving the sustainability of open source on nations / global level:
 * Overlapping investments would be limited in all related industries
@@ -71,10 +72,9 @@ This is a part that I could use some help. To be able to convince our audience, 
 * What are the estimated sizes of the overlapping investments?
   * Software industry?
   * Pharmaceutical industry?
-  * Architecture industry?
   * Automotive industry? 50 companies? http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
-* What would happen if we could increase the share of open source just by 1%?
-* How much money and time could we save if we could solve sustainability of open source issue?
+  * Architectural designs?
+* What would happen if we could increase the share of open source just by 1%, how much money and time could we save?
 
 # Conclusion: Open source vs. proprietary
 
