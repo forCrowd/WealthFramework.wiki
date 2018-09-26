@@ -44,23 +44,24 @@ We can continue to compare these two approaches, by looking at from society / ov
 
 ## "Overlapping investments" (Reinventing the wheel) issue
 
-In the current market, since there is no clear gain, most of the organizations don't share their knowledge that they create. In the long term, this 'over-protection' becomes highly counter-productive and inefficient; it reduces the collaboration chance between the organizations and it requires from every organization to spend a similar time and energy to reach a certain level.
+In the current market, most of the organizations prefers to keep their "knowledge" to themselves, due to the fact that there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counter-productive on an overall level; this approach reduces the collaboration chance between the organizations and it requires from every organization to spend a similar time and energy to reach a certain level.
 
-If there are 100 software organizations in the market that develops CRM application, there might be 100 different versions of CRM application that has been developed from scratch.
+If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.
 
 ## Scope of the impact
 
-Additionally, this issue is not only happening in software / software industry, but it’s about every type of Intellectual Property:
+Secondly, this issue is not only happening in software / software industry, but it’s about every type of Intellectual Property:
 
+* Inventions, discoveries
 * Designs
 * Formulas
-* Any type of content, movies, music, books etc.
+* Any type of content, movies, music, books etc. - Pricing issue, not overlapping investments
 
 E.g. https://www.opensourceecology.org/gvcs/
 
 Aside from many [other advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages), most important impact of solving the sustainability of open source on nations / global level:
 * Overlapping investments would be limited in all related industries
-* Which would result in increasing the productivity / efficiency in development process in all areas
+* Which would result in increasing the productivity in development process in all areas
 
 (Image - E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.  
 (Image - Global knowledge db)
@@ -110,19 +111,19 @@ https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/
 
 To break it down:
 
-## a. Burden of the consumers
-
-In the current system, most of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
-
-In other words, this reality is created by us, the consumers. Each purchase that we make, PC, smartphone contributes to this picture. Each consumer, individually, and not collectively, is responsible on figuring out on how to distribute the resources in a most efficient way.
-
-## b. Complexity of the market
+## a. Complexity of the market: Information overload
 
 On the other side, number of organizations, their products and the amount of distinctive information that is required to make a good decision is simply massive.
 
 In short, current system expects from every individual consumers to gather, process this massive amount of information to make the right decision / purchase.
 
 (Current systems expects from consumers to make a decision that they are not even aware of - and marketing fills the gap)
+
+## b. Burden of the consumers
+
+In the current system, most of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
+
+In other words, this reality is created by us, the consumers. Each purchase that we make, PC, smartphone contributes to this picture. Each consumer, individually, and not collectively, is responsible on figuring out on how to distribute the resources in a most efficient way.
 
 Example:
 Every software consumer (individual / organization) in the market should
@@ -137,13 +138,13 @@ https://en.wikipedia.org/wiki/Tragedy_of_the_commons
 
 # Solution
 
-## a. New social contract
-Delegate the responsibility to a system that can handle this job.
-
-## b. Wealth Framework
+## a. Wealth Framework
 We can solve the complexity of the market by developing new tools.  
 Use license itself as a differentiator  
 sustainoss.forcrowd.org
+
+## b. New social contract
+Delegate the responsibility to a system that can handle this job.
 
 ---
 
@@ -164,10 +165,10 @@ Not feasible? Get a fraction.. 10 percent from every transaction
 
 ---
 
-# Roadmap / Application:
+# Roadmap / Application
 Distribute x amount of money every months to all organizations
 
-# Recognitions:
+# Recognition
 Chad Whitacre + Nadia Eghbal + Pia Mancini
 
 ---
