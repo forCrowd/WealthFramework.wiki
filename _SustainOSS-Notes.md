@@ -3,7 +3,7 @@
 1. Introduce a License/Intellectual Property tax for all Software/IP related transactions
 2. Create a system that you can rate different licenses/patent types/contracts
 e.g.: https://sustainoss.forcrowd.org/?
-3. Redistribute the collected taxes back to all organizations as a tax return/income, based on the license that they use
+3. Redistribute the collected taxes back to all organizations as a tax return / subsidy / income, based on the license that they use
 
 ---
 
