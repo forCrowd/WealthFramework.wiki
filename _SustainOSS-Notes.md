@@ -5,8 +5,6 @@
 e.g.: https://sustainoss.forcrowd.org/?
 3. Redistribute the collected taxes back to all organizations as a tax return / subsidy / income, based on the license that they use
 
----
-
 # Trigger - Motivation
 
 As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. It didn't work, but triggered this study instead.
