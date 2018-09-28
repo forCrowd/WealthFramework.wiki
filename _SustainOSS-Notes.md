@@ -29,11 +29,12 @@ A basic definition of the problem can be defined as follows;
   * Maximizes the accessibility to knowledge (and freedom)
   * Doesn't set a price
   * Returns a very limited income
-
 * Commercial / proprietary license approach
   * Limits the accessibility to knowledge
   * By using a paywall
   * And returns a high profit income
+
+---
 
                          Proprietary    Open Source    Hybrid?
       Has a cost         Yes            Yes
