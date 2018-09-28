@@ -9,7 +9,7 @@ e.g.: https://sustainoss.forcrowd.org/?
 
 # Trigger - Motivation
 
-As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. That didn't work, instead it triggered this study.
+As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. It didn't work, but triggered this study instead.
 
 This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
 
@@ -21,11 +21,19 @@ Open Source licenses are legal contracts for organizations / initiatives to shar
 
 Choosing to share the knowledge or not is a separate decision. Its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, motivations or also other details like how the organization should be managed, diversity policies etc.
 
-This study is only going focus licenses from "sharing the knowledge" perspective and assume all other parameters are the same.
+This article is only going focus licenses from "sharing the knowledge" perspective and assume all other parameters are the same.
 
 A basic definition of the problem can be defined as follows;
-* Commercial / proprietary license approach, limits the accessibility to knowledge (and freedom), to ensure the income
-* Open source license approach, maximizes the accessibility to knowledge and in result, gets a limited income
+
+* Open source license approach
+  * Maximizes the accessibility to knowledge (and freedom)
+  * Doesn't set a price
+  * Returns a very limited income
+
+* Commercial / proprietary license approach
+  * Limits the accessibility to knowledge
+  * By using a paywall
+  * And returns a high profit income
 
                          Proprietary    Open Source    Hybrid?
       Has a cost         Yes            Yes
@@ -39,14 +47,14 @@ Our target should be to create a hybrid system, that allows us to maximize the a
 
 # Importance
 
-We can continue to compare these two approaches, by looking at from society / overall perspective.  
-(Why maximizing the accessibility to knowledge is important?)
+Has open source more benefits in overall / to society than proprietary software?
+Why is maximizing the accessibility to knowledge important?
 
 ## "Overlapping investments" (Reinventing the wheel) issue
 
-In the current market, most of the organizations prefers to keep their "knowledge" to themselves, due to the fact that there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counter-productive on an overall level; this approach reduces the collaboration chance between the organizations and it requires from every organization to spend a similar time and energy to reach a certain level.
+In the current market, most of the organizations prefers to keep their "knowledge" to themselves, due to the fact that there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counterproductive from overall perspective by reducing the collaboration chance between the organizations. When the knowledge has not shared, every other organization has to spend a similar investment to get to the same level. In other words, we keep spending our time and energy for reinventing the wheel over and over again.
 
-If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.
+(If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.)
 
 ## Scope of the impact
 
@@ -59,7 +67,7 @@ Secondly, this issue is not only happening in software / software industry, but 
 
 E.g. https://www.opensourceecology.org/gvcs/
 
-Aside from many [other advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages), most important impact of solving the sustainability of open source on nations / global level:
+Aside from many [other advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages), most important impact of solving the sustainability of open source on a global level:
 * Overlapping investments would be limited in all related industries
 * Which would result in increasing the productivity in development process in all areas
 
@@ -77,9 +85,9 @@ This is a part that I could use some help. To be able to convince our audience, 
   * Architectural designs?
 * What would happen if we could increase the share of open source just by 1%, how much money and time could we save?
 
-# Conclusion: Open source vs. proprietary
+# Conclusions - 1: Open source vs. proprietary
 
-Even only by looking to this impact of "sharing the knowledge", we could conclude that "on a society level, open source is better than proprietary license". Therefore, we would expect that society would invest in open source approach much more than proprietary.
+"Sharing the knowledge" clearly has many benefits over "proprietary" approach in overall. 
 
 Question I: Do you agree with this conclusion?
 Question II: If you would have 100 money, how would you distribute?  
@@ -96,18 +104,23 @@ https://sustainoss.forcrowd.org/?
 
 # Reality - Current State - Where are we?
 
-Is there any money in software?
+Since, os is better we would expect that society would invest in open source much more than proprietary. So, let's check the reality.
+
+Is there any money in software industry, and where this money goes to?
+
 * Comparison of Microsoft vs Redhat
 * Chads article: https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
+* %99 vs %1
 
-Why society and market fails to invest in open source?
+# Conclusions - 2: 
+
+Society / market fails to invest in a much better option.
+Q: Do you agree with this conclusion?
 
 # Cause
 
-This is very similar to "Tragedy of the commons". However, the big difference here is that we already have abundance of resources, we're failing to invest in the better option.
-
-https://wealth.forcrowd.org/  
-https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
+The issue seems like very similar to "Tragedy of the commons". However there is big difference; the issue is not that there is a lack of resources, it is more about wrong / inefficient way allocating the resources.
+(we already have abundance of resources, we're failing to invest in the better option.)
 
 To break it down:
 
@@ -133,8 +146,8 @@ Every software consumer (individual / organization) in the market should
 * Compensate the difference by giving extra money to open source (more than 50%, or to come to our results, 9x more to OS)
 * And this has to be repeated by every single consumer, without any exception
 
-https://en.wikipedia.org/wiki/Free-rider_problem  
-https://en.wikipedia.org/wiki/Tragedy_of_the_commons
+(https://en.wikipedia.org/wiki/Free-rider_problem  
+https://en.wikipedia.org/wiki/Tragedy_of_the_commons)
 
 # Solution
 
@@ -147,6 +160,10 @@ sustainoss.forcrowd.org
 Delegate the responsibility to a system that can handle this job.
 
 ---
+
+. Texts:
+https://wealth.forcrowd.org/  
+https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
 
 . Dead-end: Increasing awareness
 We have 20 people in this room, 7billion - 20 = 6.999... left
@@ -173,16 +190,12 @@ Chad Whitacre + Nadia Eghbal + Pia Mancini
 
 ---
 
-# Bonus II:
+# Notes
 
-If you were to get the same salary in each case, what would you prefer?
+Bonus Q: If you were to get the same salary in each case, what would you prefer?
 * To work on a proprietary project
 * To work on a open source project
 * It won't make any difference to me
-
----
-
-# Notes
 
 Open source: turning the tide! / other side of the coin  
 How to debug sustainability of open source?
