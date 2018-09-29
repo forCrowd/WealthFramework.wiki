@@ -50,7 +50,7 @@ A basic definition of the problem can be defined as follows;
 
 In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money / resources, while open source fails to get the same effect.
 
-Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still securing an income that should be equivalent to proprietary case.
+Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still having an income that should be equivalent to proprietary case.
 
 # Importance
 
