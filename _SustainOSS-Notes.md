@@ -92,11 +92,10 @@ This is a part that I could use some help. To be able to convince our audience, 
   * Architectural designs?
 * What would happen if we could increase the share of open source just by 1%, how much money and time could we save?
 
-# Conclusions - 1: Open source vs. proprietary
-
-"Sharing the knowledge" clearly has many benefits over "proprietary" approach in overall. 
+*Conclusions - 1*: Open source vs. proprietary: "Sharing the knowledge" has more benefits over "proprietary" approach in overall.
 
 Question I: Do you agree with this conclusion?  
+
 Question II: If you would have 100 money, how would you distribute?  
 Same product, two different licenses  
 https://sustainoss.forcrowd.org/?
