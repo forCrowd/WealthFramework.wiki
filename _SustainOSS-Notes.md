@@ -2,13 +2,13 @@
 
 * Problem
   * From society / overall perspective, open source licenses have more benefits (are more efficient) compare to proprietary licenses
-  * Therefore, the expectation from society is to invest in open source more in comparison (should get at least 50%)
-  * In reality, the picture is upside down; proprietary approach gets %99 and open source gets %1
+  * Therefore, the expectation from society is to invest in open source more in comparison (should get at least 50% of the resources)
+  * In reality, the picture is upside down; proprietary approach gets %99 of the resources and open source gets %1
 * Cause
   * Complexity of the market; amount of information that is required to understand what is a good investment (how to make a good resource allocation) is simply massive
   * Responsibility of the consumers: (without an exception) each consumer has to constantly gather and compare all the options in the market to fulfill their role
 * Solution
-  * To shift the responsibility from consumers; introduce a License/Intellectual Property tax for all Software/IP related transactions
+  * To shift the responsibility from consumers; introduce a license / intellectual property (IP) tax for all software / IP related transactions
   * To reduce the complexity; create a system that allows us to rate all different licenses/patent types/contracts
 e.g.: https://sustainoss.forcrowd.org/?
   * And redistribute the collected taxes back to all organizations as a tax return / subsidy / income, based on their license rating
