@@ -19,7 +19,7 @@ Open Source licenses are legal contracts for organizations / initiatives to shar
 
 Choosing to share the knowledge or not is a separate decision. Its pros and cons can be compared with each other, and won't affect the rest of the parameters; the cost, the value, motivations or also other details like how the organization should be managed, diversity policies etc.
 
-This article is only going focus licenses from "sharing the knowledge" perspective and assume all other parameters are the same.
+This article is only going to focus licenses from "sharing the knowledge" perspective and assume all other parameters are the same.
 
 A basic definition of the problem can be defined as follows;
 
@@ -42,7 +42,7 @@ A basic definition of the problem can be defined as follows;
 
 In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money / resources, while open source fails to get the same effect.
 
-Our target should be to create a hybrid system, that allows us to maximize the accessibility to knowledge, while still securing an income that should be equivalent to proprietary case.
+Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still securing an income that should be equivalent to proprietary case.
 
 # Importance
 
@@ -51,7 +51,7 @@ Why is maximizing the accessibility to knowledge important?
 
 ## Overlapping investments
 
-In the current market, most of the organizations prefers to keep their "knowledge" to themselves, due to the fact that there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counterproductive from overall perspective by reducing the collaboration chance between the organizations. When the knowledge has not shared, every other organization has to spend a similar investment to get to the same level. In other words, we keep spending our time and energy for reinventing the wheel over and over again.
+In the current market, most of the organizations prefers to keep their "knowledge" to themselves, due to the fact that there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counterproductive from overall perspective by reducing the collaboration chance between the organizations. When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, we keep spending our time and energy for reinventing the wheel over and over again.
 
 (If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.)
 
@@ -155,7 +155,7 @@ We can solve the complexity of the market by developing new tools.
 Use license itself as a differentiator  
 sustainoss.forcrowd.org
 
-## b. New social contract
+## b. A new social contract
 Delegate the responsibility to a system that can handle this job.
 
 ---
@@ -190,6 +190,12 @@ Chad Whitacre + Nadia Eghbal + Pia Mancini
 ---
 
 # Notes
+
+Pricing
+Not directly important for SustainOSS but Wealth aims to solve it
+Proprietary approach has a fixed price - income - cost = profit
+OS approach asks us find out how much to pay/donate
+An improvement: Every OS initiative should share the costs
 
 Bonus Q: If you were to get the same salary in each case, what would you prefer?
 * To work on a proprietary project
