@@ -70,7 +70,7 @@ Secondly, this issue is not only happening in software / software industry, but 
 * Inventions, discoveries
 * Designs
 * Formulas
-* Any type of content, movies, music, books etc. - Pricing issue, not overlapping investments
+* Any type of content, movies, music, books etc. (Only "Pricing" issue, not overlapping investments)
 
 E.g. https://www.opensourceecology.org/gvcs/
 
@@ -96,17 +96,19 @@ This is a part that I could use some help. To be able to convince our audience, 
 
 "Sharing the knowledge" clearly has many benefits over "proprietary" approach in overall. 
 
-Question I: Do you agree with this conclusion?
+Question I: Do you agree with this conclusion?  
 Question II: If you would have 100 money, how would you distribute?  
 Same product, two different licenses  
 https://sustainoss.forcrowd.org/?
 
 # Objectives
 
-(We should be creating a system that it aims:)
+Our main goal should be to make "open source / sharing the knowledge" the default option.
+
+In other words, our objectives:
 * ~~To support existing projects / maintainers~~
 * To allow / encourage every organization, commercial or not, to share their knowledge
-* Therefore, to let all creators (developers) to contribute to open source / global knowledge
+* Therefore, to let all creators, regardless of their motivation, to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
 
 # Reality - Current State - Where are we?
