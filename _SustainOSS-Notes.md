@@ -1,13 +1,21 @@
 # TL;DR
 
-1. Introduce a License/Intellectual Property tax for all Software/IP related transactions
-2. Create a system that you can rate different licenses/patent types/contracts
+* Problem
+  * From society / overall perspective, open source licenses have more benefits (are more efficient) compare to proprietary licenses
+  * Therefore, the expectation from society is to invest in open source more in comparison (should get at least 50%)
+  * In reality, the picture is upside down; proprietary approach gets %99 and open source gets %1
+* Cause
+  * Complexity of the market; amount of information that is required to understand what is a good investment (how to make a good resource allocation) is simply massive
+  * Responsibility of the consumers: (without an exception) each consumer has to constantly gather and compare all the options in the market to fulfill their role
+* Solution
+  * To shift the responsibility from consumers; introduce a License/Intellectual Property tax for all Software/IP related transactions
+  * To reduce the complexity; create a system that allows us to rate all different licenses/patent types/contracts
 e.g.: https://sustainoss.forcrowd.org/?
-3. Redistribute the collected taxes back to all organizations as a tax return / subsidy / income, based on the license that they use
+  * And redistribute the collected taxes back to all organizations as a tax return / subsidy / income, based on their license rating
 
 # Trigger - Motivation
 
-As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. It didn't work, but triggered this study instead.
+As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. That didn't work, but triggered this study instead.
 
 This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
 
@@ -150,7 +158,7 @@ https://en.wikipedia.org/wiki/Tragedy_of_the_commons)
 
 # Solution
 
-## a. Wealth Framework
+## a. Wealth Framework: An error correction system
 We can solve the complexity of the market by developing new tools.  
 Use license itself as a differentiator  
 sustainoss.forcrowd.org
