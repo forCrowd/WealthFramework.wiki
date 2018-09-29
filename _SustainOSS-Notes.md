@@ -120,9 +120,9 @@ Is there any money in software industry, and where this money goes to?
 * Chads article: https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
 * %99 vs %1
 
-# Conclusions - 2: 
-
+**Conclusions**  
 Society / market fails to invest in a much better option.
+
 Q: Do you agree with this conclusion?
 
 # Cause
@@ -201,10 +201,10 @@ Chad Whitacre + Nadia Eghbal + Pia Mancini
 # Notes
 
 Pricing
-Not directly important for SustainOSS but Wealth aims to solve it
-Proprietary approach has a fixed price - income - cost = profit
-OS approach asks us find out how much to pay/donate
-An improvement: Every OS initiative should share the costs
+* Not directly important for SustainOSS but Wealth aims to solve it
+* Proprietary approach has a fixed price - income - cost = profit
+* OS approach asks us find out how much to pay/donate
+* An improvement: Every OS initiative should share the costs
 
 Bonus Q: If you were to get the same salary in each case, what would you prefer?
 * To work on a proprietary project
