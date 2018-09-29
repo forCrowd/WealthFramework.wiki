@@ -9,7 +9,7 @@
   * Responsibility of the consumers: (without an exception) each consumer has to constantly gather and compare all the options in the market to fulfill their role
 * Solution
   * To shift the responsibility from consumers; introduce a license / intellectual property (IP) tax for all software / IP related transactions
-  * To reduce the complexity; create a system that allows us to rate all different licenses/patent types/contracts
+  * To reduce the complexity; create a system that allows us to rate all different licenses / patent types / contracts  
 e.g.: https://sustainoss.forcrowd.org/?
   * And redistribute the collected taxes back to all organizations as a tax return / subsidy / income, based on their license rating
 
