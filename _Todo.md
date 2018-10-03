@@ -2,7 +2,8 @@
 
 live server sort order?
 
-PRs? case-viewer -> move router part out?
+decimalValue degistiginde yeniden hesaplama yapmamasi lazim
+zamanla artmasi gereken decimalValue ve initialValue degil, sadece item.income()
 
 versions? changelog.md?
 
