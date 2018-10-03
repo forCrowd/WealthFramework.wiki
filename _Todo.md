@@ -1,5 +1,7 @@
 [[_Internal]]
 
+this.elementItemCount == 0 ? this.elementItemCount = this.selectedElement.ElementItemSet.length : this.elementItemCount += 1;
+
 live server sort order?
 
 decimalValue degistiginde yeniden hesaplama yapmamasi lazim
