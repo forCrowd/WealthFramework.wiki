@@ -1,13 +1,14 @@
 [[_Internal]]
 
-this.elementItemCount == 0 ? this.elementItemCount = this.selectedElement.ElementItemSet.length : this.elementItemCount += 1;
-
-live server sort order?
+decimalValue() and rating() default values?
 
 decimalValue degistiginde yeniden hesaplama yapmamasi lazim
+
 zamanla artmasi gereken decimalValue ve initialValue degil, sadece item.income()
 
-versions? changelog.md?
++++
+
+live server sort order?
 
 +++
 
