@@ -1,17 +1,5 @@
 [[_Internal]]
 
-decimalValue() and rating() default values?
-
-decimalValue degistiginde yeniden hesaplama yapmamasi lazim
-
-zamanla artmasi gereken decimalValue ve initialValue degil, sadece item.income()
-
-+++
-
-live server sort order?
-
-+++
-
 Wealth - Backbone comparison
 
 \core\auth.service.ts
