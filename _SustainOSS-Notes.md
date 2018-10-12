@@ -1,23 +1,31 @@
 # TL;DR
 
-* Problem
-  * From society / overall perspective, open source licenses have more benefits (are more efficient) compare to proprietary licenses
-  * Therefore, the expectation from society is to invest in open source more in comparison (should get at least 50% of the resources)
-  * In reality, the picture is upside down; proprietary approach gets %99 of the resources and open source gets %1
+* Problem  
+From society / overall perspective, open source licenses have more benefits compare to proprietary licenses. Therefore, the expectation from "open source" to capture more than 50% of the value from the market. In reality, the picture is upside down; proprietary approach gets %99 of the value, and open source gets %1.
+
 * Cause
-  * Complexity of the market; amount of information that is required to understand what is a good investment (how to make a good resource allocation) is simply massive
-  * Responsibility of the consumers: (without an exception) each consumer has to constantly gather and compare all the options in the market to fulfill their role
+  * Complexity of the market: Even though "license" is a quite important parameter, it is one of the many side details that an organization can have. In order to shift the market to a direction of society's best interest, every purchase / transaction has to take these details into consideration. However, the amount of information in the market that needs to be collected to achieve this, is simply massive.
+  * Burden of the consumers: Secondly, since at least majority of the purchases / transactions need to be correct, and there is no central place to handle this responsibility, we are expecting from every consumer to constantly collect and process massive amount of options that the market offers, to fulfill their task.
+
 * Solution
-  * To shift the responsibility from consumers; introduce a license / intellectual property (IP) tax for all software / IP related transactions
-  * To reduce the complexity; create a system that allows us to rate all different licenses / patent types / contracts  
-e.g.: https://sustainoss.forcrowd.org/?
-  * And redistribute the collected taxes back to all organizations as a tax return / subsidy / income, based on their license rating
+  * To shift the responsibility from consumers: We could create a central point to handle this "investment" responsibility by introducing a license / intellectual property (IP) tax for all software / IP related transactions.
+  * To reduce the complexity: To manage this new central pool, we could create an application that allows us to rate all different licenses / contracts, and redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license rating.
+
+As an example: https://sustainoss.forcrowd.org
+
+---
 
 # Trigger - Motivation
 
-As a software developer, after I realized the importance of Open Source licenses, I wanted to work for open source projects full-time and tried to get an income out of it. That didn't work, but triggered this study instead.
+As a software developer, after I realized the importance of open source, I wanted to work for open source projects full-time and tried to get an income out of it. Unfortunately that didn't work, but triggered this study instead.
 
-This is my attempt to explain the "Sustainability of Open Source" issue, and experiments for a long-term solution.
+My starting argument was the following:
+
+If an organization gets a certain amount of income while using proprietary license, and since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
+
+However, in reality, this wasn't seem to be the case.
+
+This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
 
 # Definition
 
@@ -33,11 +41,11 @@ A basic definition of the problem can be defined as follows;
 
 * Open source license approach
   * Maximizes the accessibility to knowledge (and freedom)
-  * Doesn't set a price
-  * Captures a very limited income
+  * While doesn't set a price for the product / service
+  * And in return, captures a very limited income
 * Commercial / proprietary license approach
   * Limits the accessibility to knowledge
-  * By using a paywall
+  * By keeping it behind a paywall
   * And captures a high profit income
 
 ---
