@@ -40,12 +40,13 @@ This article is only going to focus licenses from "sharing the knowledge" perspe
 A basic definition of the problem can be defined as follows;
 
 * Open source license approach
-  * Maximizes the accessibility to knowledge (and freedom)
+  * Maximizes the rights and the accessibility to knowledge
   * While doesn't set a price for the product / service
   * And in return, captures a very limited income
+
 * Commercial / proprietary license approach
-  * Limits the accessibility to knowledge
-  * By keeping it behind a paywall
+  * Limits the rights and the accessibility to knowledge
+  * By using a paywall
   * And captures a high profit income
 
 ---
