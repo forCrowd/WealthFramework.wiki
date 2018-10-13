@@ -117,8 +117,9 @@ https://sustainoss.forcrowd.org/?
 
 The question that we should try to answer is; why the current economic system / market / society fails to put the resources into a better option?
 
-the payment is not enforced
-the price is not defined
+Additional burdens
+* the payment is not enforced
+* the price is not defined
 
 ## a. Complexity of the market: Information overload
 
