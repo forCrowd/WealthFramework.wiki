@@ -49,7 +49,7 @@ A basic version of the problem can be defined as follows;
   * By using a paywall
   * And captures a high profit income
 
----
+_According to Gratipay, [open source captures less than %1 of the market](https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e)_
 
                          Proprietary    Open Source    Hybrid?
       Has a cost         Yes            Yes
@@ -61,7 +61,7 @@ In other words, in proprietary case, if your product becomes successful, without
 
 Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still having an income that should be equivalent to proprietary case.
 
-# Revisiting the Benefits (Importance)
+# Benefits
 
 Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach. Here is a quick look at the most important one.
 
@@ -99,30 +99,15 @@ To make this case more solid, further studies needed that can focus on the follo
 
 # Objectives
 
-Our main goal should be to make "open source" approach the default option.
+Our main goal should be to make "open source" approach the default option, and to let open source captures at least %50 of the market.
 
-In other words, our objectives:
+In other words, our objectives could be summed up as:
 * ~~To support existing projects / maintainers~~
 * To allow / encourage every organization, commercial or not, to share their knowledge
 * Therefore, to let all creators, regardless of their motivation, to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
 
 ---
-
-# Reality - Current State - Where are we?
-
-Since, os is better we would expect that society would invest in open source much more than proprietary. So, let's check the reality.
-
-Is there any money in software industry, and where this money goes to?
-
-* Comparison of Microsoft vs Redhat
-* Chads article: https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e
-* %99 vs %1
-
-**Conclusions**  
-Society / market fails to invest in a much better option.
-
-Q: Do you agree with this conclusion?
 
 ## Question
 
