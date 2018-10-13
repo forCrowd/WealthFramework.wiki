@@ -61,14 +61,17 @@ In other words, in proprietary case, if your product becomes successful, without
 
 Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still having an income that should be equivalent to proprietary case.
 
-# Importance
+# Revisiting the Benefits (Importance)
 
-Has open source more benefits in overall / to society than proprietary software?
-Why is maximizing the accessibility to knowledge important?
+Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach. Here is a quick look at the most important one.
 
 ## Overlapping investments
 
-In the current market, most of the organizations prefers to keep their "knowledge" to themselves, since there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counterproductive from overall perspective by reducing the collaboration chance between the organizations. When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, we keep spending our time and energy for reinventing the wheel over and over again.
+In the current market, for majority of the organizations, since there is no clear gain in sharing their knowledge, the default option is to use "proprietary" approach.
+
+In the long term, this results in every organization to become a silo, reduces the collaboration chance between them and gets highly counterproductive from overall perspective.
+
+When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, today, we keep spending our time and energy for reinventing the wheel over and over again.
 
 (If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.)
 
@@ -79,45 +82,34 @@ Secondly, this issue is not only happening in software / software industry, but 
 * Inventions, discoveries
 * Designs
 * Formulas
-* Any type of content, movies, music, books etc. (Only "Pricing" issue, not overlapping investments)
 
 E.g. https://www.opensourceecology.org/gvcs/
 
-Aside from many [other advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages), most important impact of solving the sustainability of open source on a global level:
-* Overlapping investments would be limited in all related industries
-* Which would result in increasing the productivity in development process in all areas
+The impact of solving the sustainability of open source issue on a global level would limit "overlapping investments" in all related industries, which would increase our productivity in knowledge related areas.
 
-(Image - E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.  
-(Image - Global knowledge db)
+### Further studies
 
-### Bonus: Help Wanted!
-
-This is a part that I could use some help. To be able to convince our audience, we need some estimations:
+To make this case more solid, further studies needed that can focus on the following questions / estimations:
 
 * What are the estimated sizes of the overlapping investments?
   * Software industry?
   * Pharmaceutical industry?
   * Automotive industry? 50 companies? http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
   * Architectural designs?
-* What would happen if we could increase the share of open source just by 1%, how much money and time could we save?
 
-**Conclusions - Open source vs. proprietary**: "Sharing the knowledge" has more benefits over "proprietary" approach in overall.
-
-Question I: Do you agree with this conclusion?  
-
-Question II: If you would have 100 money, how would you distribute?  
-Same product, two different licenses  
-https://sustainoss.forcrowd.org/?
+* How much time and money could we save, if could increase the share of open source, by %1, %10, %20 etc.?
 
 # Objectives
 
-Our main goal should be to make "open source / sharing the knowledge" the default option.
+Our main goal should be to make "open source" approach the default option.
 
 In other words, our objectives:
 * ~~To support existing projects / maintainers~~
 * To allow / encourage every organization, commercial or not, to share their knowledge
 * Therefore, to let all creators, regardless of their motivation, to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
+
+---
 
 # Reality - Current State - Where are we?
 
@@ -133,6 +125,14 @@ Is there any money in software industry, and where this money goes to?
 Society / market fails to invest in a much better option.
 
 Q: Do you agree with this conclusion?
+
+## Question
+
+Imagine 
+
+If you would have 100 money, how would you distribute?  
+Same product, two different licenses  
+https://sustainoss.forcrowd.org/?
 
 # Cause
 
@@ -209,7 +209,11 @@ Chad Whitacre + Nadia Eghbal + Pia Mancini
 
 # Notes
 
+(Image - E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.  
+(Image - Global knowledge db)
+
 Pricing
+* Any type of content, movies, music, books etc. (Only "Pricing" issue, not overlapping investments)
 * Not directly important for SustainOSS but Wealth aims to solve it
 * Proprietary approach has a fixed price - income - cost = profit
 * OS approach asks us find out how much to pay/donate
