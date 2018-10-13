@@ -6,8 +6,6 @@ BASIT BIR DEMO OLUSTURMAYA BAK. KISS, BABY!
 
 +++
 
-wealthframework!
-
 check these one more time
 https://github.com/forCrowd/WealthEconomy/pull/158/files
 
