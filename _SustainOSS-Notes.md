@@ -9,7 +9,7 @@ From society / overall perspective, open source licenses have more benefits comp
 
 * Solution
   * To shift the responsibility from consumers: We could create a central point to handle this "investment" responsibility by introducing a license / intellectual property (IP) tax for all software / IP related transactions.
-  * To reduce the complexity: To manage this new central pool, we could create an application that allows us to rate all different licenses / contracts, and redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license rating.
+  * To reduce the complexity: To manage this new resource pool collectively, we could build an application that allows us to rate all different licenses / contracts, and redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license rating.
 
 As an example: https://sustainoss.forcrowd.org
 
@@ -72,8 +72,6 @@ In the current market, for majority of the organizations, since there is no clea
 In the long term, this results in every organization to become a silo, reduces the collaboration chance between them and gets highly counterproductive from overall perspective.
 
 When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, today, we keep spending our time and energy for reinventing the wheel over and over again.
-
-(If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.)
 
 ## The scope
 
@@ -208,6 +206,8 @@ Chad Whitacre + Nadia Eghbal + Pia Mancini
 ---
 
 # Notes
+
+(If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.)
 
 (Image - E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.  
 (Image - Global knowledge db)
