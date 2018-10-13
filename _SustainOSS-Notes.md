@@ -68,7 +68,7 @@ Why is maximizing the accessibility to knowledge important?
 
 ## Overlapping investments
 
-In the current market, most of the organizations prefers to keep their "knowledge" to themselves, due to the fact that there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counterproductive from overall perspective by reducing the collaboration chance between the organizations. When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, we keep spending our time and energy for reinventing the wheel over and over again.
+In the current market, most of the organizations prefers to keep their "knowledge" to themselves, since there is no clear gain in sharing it. In the long term, this 'over-protection' becomes highly counterproductive from overall perspective by reducing the collaboration chance between the organizations. When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, we keep spending our time and energy for reinventing the wheel over and over again.
 
 (If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.)
 
