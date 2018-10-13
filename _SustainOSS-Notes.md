@@ -1,4 +1,4 @@
-# TL;DR
+# TL;DR x
 
 * Problem  
 From society / overall perspective, open source licenses have more benefits compare to proprietary licenses. Therefore, the expectation from "open source" to capture more than 50% of the value from the market. In reality, the picture is upside down; proprietary approach gets %99 of the value, and open source gets %1.
