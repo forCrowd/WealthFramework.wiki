@@ -95,12 +95,10 @@ To make this case more solid, we could study further by focusing on the followin
 
 # Objectives
 
-Our objectives should be
+Our objectives should be the following:
 
+* ~~To support existing open source projects / initiatives~~
 * To make open source approach the default option in the market
-* Let open source captures at least %50 of the market
-
-* ~~To support existing projects / maintainers~~
-* To allow / encourage every organization, commercial or not, to share their knowledge
+* To encourage every organization, commercial or not, to share their knowledge
 * Therefore, to let all creators, regardless of their motivation, to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
