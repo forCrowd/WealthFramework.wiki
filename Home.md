@@ -1,3 +1,3 @@
-Welcome to the Wealth Economy wiki!
+Welcome to the Wealth Framework wiki!
 
 - [[Getting Started]]
