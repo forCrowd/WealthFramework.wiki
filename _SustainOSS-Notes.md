@@ -3,7 +3,7 @@
 * Problem  
 From society / overall perspective, open source licenses have more benefits compare to proprietary licenses. Therefore, the expectation from "open source" to capture more than 50% of the value from the market. In reality, the picture is upside down; proprietary approach gets %99 of the value, and open source gets %1.
 
-* Cause
+* Causes
   * Complexity of the market: Even though "license" is a quite important parameter, it is one of the many side details that an organization can have. In order to shift the market to a direction of society's best interest, every purchase / transaction has to take these details into consideration. However, the amount of information in the market that needs to be collected to achieve this, is simply massive.
   * Burden of the consumers: Secondly, since at least majority of the purchases / transactions need to be correct, and there is no central place to handle this responsibility, we are expecting from every consumer to constantly collect and process massive amount of options that the market offers, to fulfill their task.
 
@@ -81,7 +81,7 @@ The impact of solving the sustainability of open source issue on a global level 
 
 ### Further studies
 
-To make this case more solid, further studies needed that can focus on the following questions / estimations:
+To make this case more solid, we could study further by focusing on the following questions / estimations:
 
 * What are the estimated sizes of the overlapping investments?
   * Software industry?
@@ -93,9 +93,11 @@ To make this case more solid, further studies needed that can focus on the follo
 
 # Objectives
 
-Our main goal should be to make "open source" approach the default option, and to let open source captures at least %50 of the market.
+Our objectives should be
 
-In other words, our objectives could be summed up as:
+* To make open source approach the default option in the market
+* Let open source captures at least %50 of the market
+
 * ~~To support existing projects / maintainers~~
 * To allow / encourage every organization, commercial or not, to share their knowledge
 * Therefore, to let all creators, regardless of their motivation, to contribute to open source / global knowledge
@@ -111,12 +113,12 @@ If you would have 100 money, how would you distribute?
 Same product, two different licenses  
 https://sustainoss.forcrowd.org/?
 
-# Cause
+# Causes
 
-The issue seems like very similar to "Tragedy of the commons". However there is big difference; the issue is not that there is a lack of resources, it is more about wrong / inefficient way allocating the resources.
-(we already have abundance of resources, we're failing to invest in the better option.)
+The question that we should try to answer is; why the current economic system / market / society fails to put the resources into a better option?
 
-To break it down:
+the payment is not enforced
+the price is not defined
 
 ## a. Complexity of the market: Information overload
 
