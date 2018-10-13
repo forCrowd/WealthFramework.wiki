@@ -21,7 +21,7 @@ As a software developer, after I realized the importance of open source, I wante
 
 My starting argument was the following:
 
-If an organization gets a certain amount of income while using proprietary license, and since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
+If an organization gets a certain amount of income while using proprietary license, since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
 
 However, in reality, this wasn't seem to be the case.
 
