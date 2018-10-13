@@ -37,7 +37,7 @@ Choosing to share the knowledge or not is a separate decision and its pros and c
 
 This article is only going to focus licenses from "sharing the knowledge" perspective and assume all other parameters are the same.
 
-A basic definition of the problem can be defined as follows;
+A basic version of the problem can be defined as follows;
 
 * Open source license approach
   * Maximizes the rights and the accessibility to knowledge
