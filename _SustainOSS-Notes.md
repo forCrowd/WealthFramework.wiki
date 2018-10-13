@@ -15,7 +15,7 @@ As an example: https://sustainoss.forcrowd.org
 
 ---
 
-# Trigger - Motivation
+# Intro
 
 As a software developer, after I realized the importance of open source, I wanted to work for open source projects full-time and tried to get an income out of it. Unfortunately that didn't work, but triggered this study instead.
 
@@ -27,7 +27,7 @@ However, in reality, this wasn't seem to be the case.
 
 This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
 
-# Definition
+# Problem
 
 Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
 
