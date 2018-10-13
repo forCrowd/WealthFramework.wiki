@@ -1,3 +1,3 @@
 * [[_Todo]]
-* [[_SustainOSS Notes]]
+* [[_Sustain_Part1]]
 * [[_Content Notes]]
