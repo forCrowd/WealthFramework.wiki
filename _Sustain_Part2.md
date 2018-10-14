@@ -26,16 +26,19 @@ open source shoes)
 
 On the other side of the table is the consumers, the people who decides which organizations get the most resources. Here, the question that we will try to answer is; how do we as consumers, fail to invest into a better option?
 
-We create this picture through our purchases, every transaction that we make contributes to this result. To be able to make a good decision, first, we need to know what options do we have.
+We create this picture through our purchases, every transaction that we make contributes to this result. If we want to push organizations to open source option, we should have make more purchases (which for most open source initiatives, this means making donations - which is another challenge that we are going to cover later) that uses open source approach.
 
-Aside from the main product,
-* license
-* environment friendly
-* taking care of the employee - equal pay
+_Here, do you also get the same "Separation of concerns" smell? Every "purchase" covers "satisfying the needs" and also "investment" concern. Should we...?_
+
+This means that next to the product / service that we are going to purchase, we also need to know what license the organization uses, which is one of the many side details that the organization can have.
+
+When we think about all the options of all the organizations, making a purchase / investment becomes a quite complex process.
+
+We could summarize the problem by asking these two questions:
+* How many people in the World owns a PC or a smartphone?
+* And how many of that people knows what is an open source license?
 
 ---
-
-and, in order to shift the market to a direction of our best interest, every purchase / transaction has to take these details into consideration.
 
 ## a. Complexity of the market (Information overload)
 
@@ -69,6 +72,7 @@ Every software consumer (individual / organization) in the market should
 https://en.wikipedia.org/wiki/Tragedy_of_the_commons)
 
 # Solution
+
 
 ## a. Wealth Framework: An error correction system
 We can solve the complexity of the market by developing new tools.  
