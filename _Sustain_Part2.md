@@ -10,13 +10,36 @@ https://sustainoss.forcrowd.org/?
 
 # Causes
 
-The question that we should try to answer is; why the current economic system / market / society fails to put the resources into a better option?
+What we know so far is, that even though open source is a better option compare to proprietary approach, when it comes to capturing the values, the ratio is about %1 vs. %99.
 
-Additional burdens
-* the payment is not enforced
-* the price is not defined
+On one side of the table, there are organizations, which majority of them don't have an inherent incentive to share their knowledge;
+* Open sourcing the knowledge doesn't necessarily lower the costs,
+* It doesn't necessarily increase the sales
+* And you give away your knowledge to everyone
 
-## a. Complexity of the market: Information overload
+In short, it's an unnecessary risk in the competition.
+
+For the business side, the question that we can ask; can we create an incentive to share their knowledge?
+
+(This means that open source could only be developed by people who has no financial motivation, which we can consider them exceptional idealist, but not regular business people.
+open source shoes)
+
+On the other side of the table is the consumers, the people who decides which organizations get the most resources. Here, the question that we will try to answer is; how do we as consumers, fail to invest into a better option?
+
+We create this picture through our purchases, every transaction that we make contributes to this result. To be able to make a good decision, first, we need to know what options do we have.
+
+Aside from the main product,
+* license
+* environment friendly
+* taking care of the employee - equal pay
+
+---
+
+and, in order to shift the market to a direction of our best interest, every purchase / transaction has to take these details into consideration.
+
+## a. Complexity of the market (Information overload)
+
+Even though "license" is a quite important parameter, it is one of the many side details that an organization can have. However, the amount of information in the market that needs to be collected to achieve this, is simply massive.
 
 On the other side, number of organizations, their products and the amount of distinctive information that is required to make a good decision is simply massive.
 
@@ -29,6 +52,10 @@ In short, current system expects from every individual consumers to gather, proc
 In the current system, most of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
 
 In other words, this reality is created by us, the consumers. Each purchase that we make, PC, smartphone contributes to this picture. Each consumer, individually, and not collectively, is responsible on figuring out on how to distribute the resources in a most efficient way.
+
+Additional burdens
+* the payment is not enforced vs. payment is pre-purchase
+* the price is not defined
 
 Example:
 Every software consumer (individual / organization) in the market should
