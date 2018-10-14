@@ -15,18 +15,21 @@ What we know so far is, that even though open source is a better option compare 
 On one side of the table, there are organizations, which majority of them don't have an inherent incentive to share their knowledge;
 * Open sourcing the knowledge doesn't necessarily lower the costs,
 * It doesn't necessarily increase the sales
-* And you give away your knowledge to everyone
 
-In short, it's an unnecessary risk in the competition.
-
-For the business side, the question that we can ask; can we create an incentive to share their knowledge?
+In short, it's an unnecessary risk to take in the competition.
 
 (This means that open source could only be developed by people who has no financial motivation, which we can consider them exceptional idealist, but not regular business people.
 open source shoes)
+(the cost of production and the organizations that went extinct...)
+
+For the business side, the question that we can ask; can we create an incentive to share their knowledge?
 
 On the other side of the table is the consumers, the people who decides which organizations get the most resources. Here, the question that we will try to answer is; how do we as consumers, fail to invest into a better option?
 
-We create this picture through our purchases, every transaction that we make contributes to this result. If we want to push organizations to open source option, we should have make more purchases (which for most open source initiatives, this means making donations - which is another challenge that we are going to cover later) that uses open source approach.
+## a. Complexity of the market (Information overload)
+
+We create this picture through our purchases, every transaction that we make contributes to this result. If we want to push organizations into certain direction, we should be spending more money in open source approach.
+( making more purchases in that area. For most open source initiatives, this actually means making donations, which is another challenge that we are going to cover later. )
 
 _Here, do you also get the same "Separation of concerns" smell? Every "purchase" covers "satisfying the needs" and also "investment" concern. Should we...?_
 
@@ -37,6 +40,18 @@ When we think about all the options of all the organizations, making a purchase 
 We could summarize the problem by asking these two questions:
 * How many people in the World owns a PC or a smartphone?
 * And how many of that people knows what is an open source license?
+
+The burden:
+* If you purchased a software with proprietary license
+
+* You should know all the licenses
+* You should evaluate them and (hopefully?) come to the conclusion that open source is better
+* And you should donate some money to an alternative
+
+* you should total cost
+* you should know how many users there are?
+
+and then marketing?
 
 ---
 
