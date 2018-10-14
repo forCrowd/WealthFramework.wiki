@@ -75,6 +75,9 @@ https://en.wikipedia.org/wiki/Tragedy_of_the_commons)
 
 
 ## a. Wealth Framework: An error correction system
+
+every transaction is broken!
+
 We can solve the complexity of the market by developing new tools.  
 Use license itself as a differentiator  
 sustainoss.forcrowd.org
