@@ -7,11 +7,11 @@ From society / overall perspective, open source licenses have more benefits comp
 
 * Causes
   * Complexity of the market: Even though "license" is a quite important parameter, it is one of the many side details that an organization can have. In order to shift the market to a direction of society's best interest, every purchase / transaction has to take these details into consideration. However, the amount of information in the market that needs to be collected to achieve this, is simply massive.
-  * Burden of the consumers: Secondly, since at least majority of the purchases / transactions need to be "correct", and there is no central place to handle this responsibility, we are expecting from every consumer to constantly collect and process massive amount of options that the market offers, to fulfill their task.
+  * Burden of the consumers: Secondly, since at least majority of the purchases / transactions need to be "correct", and there is no central place to handle this responsibility, we are expecting from every consumer to constantly collect and process massive amount of options that the market offers, to fulfill their task. As a result, we start losing the facts and "marketing" starts filling the gap.
 
 * Solution
   * To shift the responsibility from consumers: We could create a central point to handle this "investment" responsibility by introducing a license / intellectual property (IP) tax for all software / IP related transactions.
-  * To reduce the complexity: To manage this new resource pool collectively, we could build an application that allows us to rate all different licenses / contracts, and redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license rating.
+  * To reduce the complexity: We could introduce a rating system for all types of licenses, that might be open to anyone who wants to give ratings to each license. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.
 
 As an example: https://sustainoss.forcrowd.org
 
