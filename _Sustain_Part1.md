@@ -61,15 +61,13 @@ _According to Gratipay, [open source captures less than %1 of the market](https:
       Accessibility      No/limited     Maximum			
       Income             99%            %1
 
-In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money / resources, while open source fails to get the same effect.
-
-(Another way of revealing the problem can be to ask this question; how can we hire best minds and talents to contribute to open source?)
+In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money / resources, therefore best minds and talents, while open source fails to get the same effect.
 
 Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still having an income that should be equivalent to proprietary case.
 
 # Benefits
 
-Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach. Here is a quick look at the most important one.
+Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach. Here is a quick review of one of the most important ones.
 
 ## Overlapping investments
 
@@ -96,7 +94,7 @@ To make this case more solid, we could study further by focusing on the followin
   * Automotive industry? 50 companies? http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
   * Architectural designs?
 
-* How much time and money could we save, if could increase the share of open source, by %1, %10, %20 etc.?
+* How much time and money could we save when we increase the share of open source by %1, %10, %20 etc.?
 
 # Objectives
 
