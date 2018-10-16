@@ -1,13 +1,5 @@
 [[_Internal]] [[_Sustain_Part1]]
 
-## Question
-
-Imagine 
-
-If you would have 100 money, how would you distribute?  
-Same product, two different licenses  
-https://sustainoss.forcrowd.org/?
-
 # Causes
 
 What we know so far is, that even though open source is a better option compare to proprietary approach, when it comes to capturing the values, the ratio is about %1 vs. %99.
@@ -16,37 +8,40 @@ On one side of the table, there are organizations, which majority of them don't 
 
 For business side, the question that we can ask; can we create an incentive to share their knowledge?
 
-On the other side of the table is the consumers, the people who decides which organizations get the most resources. Here, the question that we will try to answer is; how the consumers fail to invest into a better option?
+On the other side of the table is the consumers, the people who decides which organizations get the most resources. Here, the question that we need to answer is; how the consumers fail to invest into an option that is significantly better?
 
-We create this final result through our purchases, every transaction that we make contributes to this result. If we want to push organizations to use open source licenses, or in any direction that is in the best interests of society, we should be spending more money in that area.
+***
+
+We create this final picture through our purchases, every transaction that we make contributes to this result. If we want to push organizations to use open source licenses, or in any direction that is in the best interests of society, we should be spending more money in that area.
 
 As a result, first the existing open source initiatives would become financially stronger, later when the amounts are getting significant, other commercial organizations would start following the example and we would see a transformation in the market.
 
 However, this means every consumer, ideally without any exception, has certain responsibilities.
 
-Requires knowledge (Complexity of the market): Every consumer that is making a software related purchase, should know all types of licenses and understand the benefits of open source software. However, license is one of the side details about the product / organization. When it comes to this, we can count many other details as well. Basically we are expecting people from other domains (healthcare, education, food etc.) to know a detail about software / intellectual property. Impractical.. - every consumer to be cross domain experts
+*Requires knowledge (Complexity of the market):* Every consumer that is making a software related purchase, should know all types of licenses and understand the benefits of open source software. However, license is one of the side details about the product / organization. When it comes to this, we can count many other details as well. Basically we are expecting people from other domains (healthcare, education, food etc.) to know a detail about software / intellectual property. Impractical.. - every consumer to be cross domain experts
 
-We could summarize the problem by asking these two questions:
+We could summarize this problem by asking these two questions:
 * How many people in the World owns a PC or a smartphone?
 * And how many of them knows what is an open source license?
 
-Requires an investment mentality: Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support. This means, when we use an open source software, we should think about it from investment point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
+*Requires an investment mentality:* Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support. This means, when we use an open source software, we should think about it from investment point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
 
-Missing metrics - unknown price / share: Another difficulty is that even if we want to support it, usually it's not clear how much the initiative actually needs. What is the total amount of costs, how many users out there and what is the share of every consumer? Should we support them monthly or annually? A quick take-away from this item could be, that open source initiatives could take an action and try to collect / share this information to help the rest of us (Open Collective).
+*Missing metrics - unknown share per person (price):* Another difficulty is that even if we want to support it, usually it's not clear how much the initiative actually needs. What is the total amount of costs, how many users out there and what is the share of every consumer? Should we support them monthly or annually? A quick take-away from this item could be, that open source initiatives could take an action and try to collect / share this information to help the rest of us (Open Collective).
 
 Due to these difficulties, consumers fail to fulfill this responsibility, we start losing the facts, this gives a rise to "Marketing" and we start looking at packages and colors.
 
 # Solution
-
-
 
 ## a. Wealth Framework: An error correction system
 
 every transaction is broken!
 
 We can solve the complexity of the market by developing new tools.  
-Use license itself as a differentiator  
-sustainoss.forcrowd.org
+Use license itself as a differentiation
+
+If you would have 100 money, how would you distribute?  
+Same product, two different licenses  
+https://sustainoss.forcrowd.org
 
 ## b. A new social contract
 Delegate the responsibility to a system that can handle this job.
