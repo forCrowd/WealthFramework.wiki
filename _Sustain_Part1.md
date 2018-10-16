@@ -91,7 +91,8 @@ To make this case more solid, we could study further by focusing on the followin
 * What are the estimated sizes of the overlapping investments?
   * Software industry?
   * Pharmaceutical industry?
-  * Automotive industry? 50 companies? http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
+  * Automotive industry?  
+http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
   * Architectural designs?
 
 * How much time and money could we save when we increase the share of open source by %1, %10, %20 etc.?
