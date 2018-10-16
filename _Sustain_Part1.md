@@ -59,7 +59,7 @@ _According to Gratipay, [open source captures less than %1 of the market](https:
       Has a cost         Yes            Yes
       Creates a value    Yes            Yes
       Accessibility      No/limited     Maximum			
-      Income             Yes            Limited			
+      Income             99%            %1
 
 In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money / resources, while open source fails to get the same effect.
 
