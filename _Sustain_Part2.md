@@ -16,19 +16,28 @@ On one side of the table, there are organizations, which majority of them don't 
 * Open sourcing the knowledge doesn't necessarily lower the costs,
 * It doesn't necessarily increase the sales
 
-In short, it's an unnecessary risk to take in the competition.
-
-(This means that open source could only be developed by people who has no financial motivation, which we can consider them exceptional idealist, but not regular business people.
-open source shoes)
-(the cost of production and the organizations that went extinct...)
+Basically, it's an unnecessary risk to take in the competition.
 
 For the business side, the question that we can ask; can we create an incentive to share their knowledge?
 
 On the other side of the table is the consumers, the people who decides which organizations get the most resources. Here, the question that we will try to answer is; how do we as consumers, fail to invest into a better option?
 
+(The short answer is..)
+
 ## a. Complexity of the market (Information overload)
 
-We create this picture through our purchases, every transaction that we make contributes to this result. If we want to push organizations into certain direction, we should be spending more money in open source approach.
+We create this picture through our purchases, every transaction that we make contributes to this result. If we want to push organizations to use open source licenses, we should be spending more money in that area. As a result, first the existing open source initiatives would get stronger, then if the amounts are getting bigger, other commercial organizations would start following the example and we would see a transformation in the market.
+
+However, this means every consumer, ideally without any exception (otherwise we fall into the case that we call "Free Rider Problem") has certain responsibilities.
+
+Every consumer that makes a software related purchase should:
+* Know all types of licenses, understand the benefits of open source (and presumably will conclude open source is better),
+* 
+
++++
+
+However, in order to achieve this, every consumer should be aware of the importance of open source licenses. 
+
 ( making more purchases in that area. For most open source initiatives, this actually means making donations, which is another challenge that we are going to cover later. )
 
 _Here, do you also get the same "Separation of concerns" smell? Every "purchase" covers "satisfying the needs" and also "investment" concern. Should we...?_
@@ -39,7 +48,7 @@ When we think about all the options of all the organizations, making a purchase 
 
 We could summarize the problem by asking these two questions:
 * How many people in the World owns a PC or a smartphone?
-* And how many of that people knows what is an open source license?
+* And how many of them knows what is an open source license?
 
 The burden:
 * If you purchased a software with proprietary license
@@ -163,3 +172,7 @@ Now please choose red color
 * (Shows 10 organizations, 5 red, 5 blue, that get random income on each turn - no differentiator)
 Now please choose one of the colors you like (still, red or blue)
 (If blue gets more votes, blue organizations will start getting more income and if the difference between the organizations will become too much, red organizations will become blue, or vice versa)
+
+(This means that open source could only be developed by people who has no financial motivation, which we can consider them exceptional idealist, but not regular business people.
+open source shoes)
+(the cost of production and the organizations that went extinct...)
