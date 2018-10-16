@@ -18,15 +18,15 @@ As a result, first the existing open source initiatives would become financially
 
 However, this means every consumer, ideally without any exception, has certain responsibilities.
 
-*Requires knowledge (Complexity of the market):* Every consumer that is making a software related purchase, should know all types of licenses and understand the benefits of open source software. However, license is one of the side details about the product / organization. When it comes to this, we can count many other details as well. Basically we are expecting people from other domains (healthcare, education, food etc.) to know a detail about software / intellectual property. Impractical.. - every consumer to be cross domain experts
+**Requires knowledge (Complexity of the market):** Every consumer that is making a software related purchase, should know all types of licenses and understand the benefits of open source software. However, license is one of the side details about the product / organization. When it comes to this, we can count many other details as well. Basically we are expecting people from other domains (healthcare, education, food etc.) to know a detail about software / intellectual property. Impractical.. - every consumer to be cross domain experts
 
 We could summarize this problem by asking these two questions:
 * How many people in the World owns a PC or a smartphone?
 * And how many of them knows what is an open source license?
 
-*Requires an investment mentality:* Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support. This means, when we use an open source software, we should think about it from investment point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
+**Requires an investment mentality:** Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support. This means, when we use an open source software, we should think about it from investment point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
 
-*Missing metrics - unknown share per person (price):* Another difficulty is that even if we want to support it, usually it's not clear how much the initiative actually needs. What is the total amount of costs, how many users out there and what is the share of every consumer? Should we support them monthly or annually? A quick take-away from this item could be, that open source initiatives could take an action and try to collect / share this information to help the rest of us (Open Collective).
+**Missing metrics - unknown share per person (price):** Another difficulty is that even if we want to support it, usually it's not clear how much the initiative actually needs. What is the total amount of costs, how many users out there and what is the share of every consumer? Should we support them monthly or annually? A quick take-away from this item could be, that open source initiatives could take an action and try to collect / share this information to help the rest of us (Open Collective).
 
 Due to these difficulties, consumers fail to fulfill this responsibility, we start losing the facts, this gives a rise to "Marketing" and we start looking at packages and colors.
 
