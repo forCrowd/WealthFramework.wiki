@@ -35,7 +35,7 @@ This is my attempt to explain the "Sustainability of Open Source" issue, and exp
 
 Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
 
-**"Motivations are different behind Open Source and Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a certain cost to build their product / service, and they aim to deliver a certain amount of value by their solution.
+**"Motivations are different behind Open Source and Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a certain cost to build their product / service, and they aim to deliver a certain value by their solution.
 
 Choosing to share the knowledge or not is a separate decision and its pros and cons can be compared with each other. This choice won't affect the rest of the parameters; the cost, the value, motivations or also other details like how the organization should be managed, diversity policies etc.
 
