@@ -43,6 +43,10 @@ When it comes to open source, even if we want to support it, it's usually not cl
 * How many users they have, and what is the share of every consumer?
 * Should we support them one time or in a recurring method?
 
+### Free-rider problem
+
+And again, all these responsibilities need to be done by every, or at least majority of the consumers, to we don't fall into ["Free-rider problem"](https://en.wikipedia.org/wiki/Free-rider_problem).
+
 ***
 
 Due to these difficulties, consumers fail to fulfill this responsibility, we start losing the facts, this gives a rise to "Marketing" and we start looking at packages and colors.
