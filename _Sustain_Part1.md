@@ -37,9 +37,9 @@ Open Source licenses are legal contracts for organizations / initiatives to shar
 
 **"Motivations are different behind Open Source and Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a certain cost to build their product / service, and they aim to deliver a certain value by their solution.
 
-Choosing to share the knowledge or not is a separate decision and its pros and cons can be compared with each other. This choice won't affect the rest of the parameters; the cost, the value, motivations or also other details like how the organization should be managed, diversity policies etc.
+Choosing to share the knowledge or not is a separate decision. This choice won't affect the rest of the parameters; the cost, the value, motivations or also other details like how the organization should be managed, diversity policies etc.
 
-This article is only going to focus licenses from "sharing the knowledge" perspective and assume all other parameters are the same.
+This study is going to look at licenses only as "contracts about knowledge" and assume all other parameters are the same.
 
 A basic version of the problem can be defined as follows;
 
