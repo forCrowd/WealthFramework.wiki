@@ -29,7 +29,15 @@ We could summarize this problem by asking these two questions:
 
 **Requires an investment mentality:** Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support. This means, when we use an open source software, we should think about it from investment point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
 
-**Missing metrics - unknown share per person (price):** Another difficulty is that even if we want to support it, usually it's not clear how much the initiative actually needs. What is the total amount of costs, how many users out there and what is the share of every consumer? Should we support them monthly or annually? A quick take-away from this item could be, that open source initiatives could take an action and try to collect / share this information to help the rest of us (Open Collective).
+**Missing metrics - unknown share per person (price):** Another difficulty is about "cost per unit".
+
+For proprietary case, the deal is clear, you pay a certain amount, you use the software.
+
+When it comes to open source, even if we want to support it, usually it's not clear how much the initiative actually needs.
+
+What is the total amount of costs, how many users out there and what is the share of every consumer? Should we support them monthly or annually?
+
+A quick take-away from this item could be, that open source initiatives could take an action and try to collect / share this information to help the rest of us (Open Collective).
 
 Due to these difficulties, consumers fail to fulfill this responsibility, we start losing the facts, this gives a rise to "Marketing" and we start looking at packages and colors.
 
