@@ -61,7 +61,7 @@ _According to Gratipay, [open source captures less than %1 of the value that it 
       Accessibility      No/limited     Maximum			
       Income             99%            %1
 
-In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money / resources, therefore best minds and talents, while open source fails to get the same effect.
+In other words, in proprietary case, if your product becomes successful, without requiring an extra effort, you start accessing the money, therefore you will have the resources to hire best minds and talents, while open source fails to get the same effect.
 
 Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still having an income that should be equivalent to proprietary case.
 
