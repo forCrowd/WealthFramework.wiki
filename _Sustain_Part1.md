@@ -69,7 +69,7 @@ Our target should be to create a hybrid solution, that allows us to maximize the
 
 Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach. Here is a quick review of one of the most important ones.
 
-## Overlapping investments
+### Overlapping investments
 
 In the current market, for majority of the organizations, since there is no clear gain in sharing their knowledge, the default option is to use "proprietary" approach.
 
@@ -77,7 +77,7 @@ In the long term, this results in every organization to become a silo, reduces t
 
 When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, today, we keep spending our time and energy for reinventing the wheel over and over again.
 
-## The scope
+### The scope
 
 Secondly, this issue is not only happening in software / software industry, but it’s about every type of Intellectual Property, like inventions, discoveries, designs and formulas.  
 E.g. https://www.opensourceecology.org/gvcs/
