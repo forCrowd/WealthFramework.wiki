@@ -16,10 +16,10 @@ every license is a contract between the organization and the consumers
 
 use license as differentiation
 
-domain knowledge - computers - data processing and comparison
-investment mentality - agreement - same conclusion, same behavior
-price - computers - calculations
-free rider - agreement - same conclusion, same behavior
+* domain knowledge - computers - data processing and comparison
+* investment mentality - agreement - same conclusion, same behavior
+* price - computers - calculations
+* free rider - agreement - same conclusion, same behavior
 
   * License tax: To shift the responsibility from consumers, we could centralize this "investment" responsibility by introducing a license / intellectual property (IP) tax for all related transactions.  
 e.g. [Tax incentives for electric vehicles in the EU](https://www.acea.be/publications/article/overview-of-incentives-for-buying-electric-vehicles)
