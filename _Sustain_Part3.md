@@ -2,12 +2,32 @@
 
 # Solution
 
-## a. Wealth Framework: An error correction system
+assumption: if we could ask everyone in the world about licenses, the result would be the same
 
 every transaction is broken!
 
-We can solve the complexity of the market by developing new tools.  
-Use license itself as a differentiation
+all transactions / purchases done without knowing all the options..
+
+can we improve transactions?
+
+can we make consumers life easier?
+
+every license is a contract between the organization and the consumers
+
+use license as differentiation
+
+domain knowledge - computers - data processing and comparison
+investment mentality - agreement - same conclusion, same behavior
+price - computers - calculations
+free rider - agreement - same conclusion, same behavior
+
+  * License tax: To shift the responsibility from consumers, we could centralize this "investment" responsibility by introducing a license / intellectual property (IP) tax for all related transactions.  
+e.g. [Tax incentives for electric vehicles in the EU](https://www.acea.be/publications/article/overview-of-incentives-for-buying-electric-vehicles)
+
+  * Rating system: We could introduce a rating system, that allows us to give ratings to each license; more the benefits, higher the score. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.  
+e.g. https://sustainoss.forcrowd.org
+
+## a. Wealth Framework: An error correction system
 
 If you would have 100 money, how would you distribute?  
 Same product, two different licenses  
