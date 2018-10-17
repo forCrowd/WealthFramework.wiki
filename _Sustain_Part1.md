@@ -53,7 +53,7 @@ A basic version of the problem can be defined as follows;
   * By using a paywall
   * And captures a high profit income
 
-_According to Gratipay, [open source captures less than %1 of the market](https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e)_
+_According to Gratipay, [open source captures less than %1 of the value that it creates](https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e)_
 
                          Proprietary    Open Source    Hybrid?
       Has a cost         Yes            Yes
