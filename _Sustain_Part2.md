@@ -21,7 +21,7 @@ As a result, first the existing open source initiatives would become financially
 
 However, this means every consumer, ideally without any exception, has certain responsibilities.
 
-### Domain Knowledge
+### Domain knowledge
 
 We are expecting from every consumer that is making a software related purchase, regardless of their own expertise, to have a knowledge about software / intellectual properties; differences between the licenses and the benefits of using open source licenses.
 
@@ -29,7 +29,7 @@ To make this problem clear, we can ask these two questions:
 * How many people owns a PC or a smartphone globally?
 * And how many of them knows what is an open source license?
 
-### Investment Mentality
+### Investment mentality
 
 Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support. This means, when we use an open source software, we should think about it from investment point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
 
