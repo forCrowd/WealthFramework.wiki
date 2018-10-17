@@ -2,7 +2,10 @@
 
 # Causes
 
-What we know so far is, that even though open source is a better option compare to proprietary approach, when it comes to capturing the values, the ratio is about %1 vs. %99.
+What we know so far is;
+* We spend a quite a lot of money on software; close to 1 trillion dollars / year
+* Open source is a better option compare to proprietary approach in overall
+* But when it comes to capturing the values, the ratio is about %1 vs. %99.
 
 On one side of the table, there are organizations, which majority of them don't have an inherent incentive to share their knowledge; it doesn't necessarily lower the costs, or increase the sales. It's an unnecessary risk to take in the competition.
 
