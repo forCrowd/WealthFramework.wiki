@@ -1,3 +1,5 @@
+[[_Internal]] [[_Sustain_Part1]] [[_Sustain_Part2]]
+
 # Solution
 
 ## a. Wealth Framework: An error correction system
