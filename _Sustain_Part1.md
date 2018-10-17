@@ -82,7 +82,7 @@ When the knowledge has not shared, every other organization has to make a simila
 Secondly, this issue is not only happening in software / software industry, but it’s about every type of Intellectual Property, like inventions, discoveries, designs and formulas.  
 E.g. https://www.opensourceecology.org/gvcs/
 
-The impact of solving the sustainability of open source issue on a global level would limit "overlapping investments" in all related industries, which would increase our productivity in knowledge related areas.
+The impact of solving the sustainability of open source issue on a global level would limit "overlapping investments" in all knowledge related industries, which would increase our productivity in these areas.
 
 ### Further studies
 
