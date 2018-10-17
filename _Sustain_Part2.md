@@ -49,4 +49,4 @@ And again, all these responsibilities need to be done by every, or at least majo
 
 ***
 
-Due to these difficulties, consumers fail to fulfill this responsibility, we start losing the facts, this gives a rise to "Marketing" and we start looking at packages and colors.
+Due to these difficulties, consumers fail to fulfill this responsibility, this gives a rise to "Marketing" and we start looking at packages and colors, instead of facts.
