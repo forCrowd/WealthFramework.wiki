@@ -66,7 +66,7 @@ Our target should be to create a hybrid solution, that allows us to maximize the
 
 # Benefits
 
-Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach. Here is a quick review of one of the most important ones.
+Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach on an enterprise level. On the other hand, it gets even better when we look at it from a society level.
 
 ### Overlapping investments
 
