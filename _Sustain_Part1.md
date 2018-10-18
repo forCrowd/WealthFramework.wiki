@@ -72,7 +72,7 @@ Open source has [many advantages](https://opensource.com/article/17/8/enterprise
 
 In the current market, for majority of the organizations, since there is no clear gain in sharing their knowledge, the default option is to use "proprietary" approach.
 
-In the long term, this results in every organization to become a silo, reduces the collaboration chance between them and gets highly counterproductive from overall perspective.
+In the long term, this results in every organization to become a silo; it reduces the collaboration chance between them and gets highly counterproductive from an overall perspective.
 
 When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, today, we keep spending our time and energy for reinventing the wheel over and over again.
 
