@@ -32,9 +32,9 @@ This is my attempt to explain the "Sustainability of Open Source" issue, and exp
 
 # Problem
 
-Open Source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
+Open source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
 
-**"Motivations are different behind Open Source and Proprietary" argument**: Every organization, whether they use proprietary or open source license, has a certain cost to build their product / service, and they aim to deliver a certain value by their solution.
+**"Motivations are different behind open source and proprietary" argument**: Every organization, whether they use proprietary or open source license, has a certain cost to build their product / service, and they aim to deliver a certain value by their solution.
 
 Choosing to share the knowledge or not is a separate decision. This choice won't affect the rest of the parameters; the cost, the value, motivations or also other details like how the organization should be managed, diversity policies etc.
 
@@ -78,7 +78,7 @@ When the knowledge has not shared, every other organization has to make a simila
 
 ### The scope
 
-Secondly, this issue is not only happening in software / software industry, but it’s about every type of Intellectual Property, like inventions, discoveries, designs and formulas.  
+Secondly, this issue is not only happening in software / software industry, but it’s about every type of intellectual property, like inventions, discoveries, designs and formulas.  
 E.g. https://www.opensourceecology.org/gvcs/
 
 The impact of solving the sustainability of open source issue on a global level would limit "overlapping investments" in all knowledge related industries, which would increase our productivity in these areas.
