@@ -2,6 +2,43 @@
 
 # Solution
 
+It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without knowing all their options.
+
+To resolve this, we could use a two-part solution.
+
+## Resource allocation system
+
+First, we need build a system that delivers a more efficient result than the current one.
+
+Imagine the following case: An organization builds a software and would like try the market by releasing it as two versions. One with open source license and the other one with proprietary license.
+
+If you would have 100 money to spend, how would you distribute it to these two versions?
+
+All other parameters are the same and the license is our only differentiation. If we would like the organization to share their knowledge, we would give weight to "open source" side and this would have determined the results.
+
+Licenses are contracts between the organization and the consumers; if the license is restrict, it means it is a bad deal for us and vice versa.
+
+* List all licenses
+* Vote for each license based on their benefits
+
+We are not going to cover "number of sales" parameter at the moment.
+
+Here is a prototype..
+
+***
+
+* First, we need to build a system that delivers a better result than the current one
+* Secondly, make a one-time agreement with consumers to start u
+* Build a resource allocation system that delivers a more efficient result
+* And make a one-time agreement with all consumers to use this new system to shift the responsibility
+
+***
+
+* Build a system that delivers a more efficient resource distribution, by using licenses as a differentiation
+* Create a new social contract to partially shift the responsibility from consumers to this new system
+
+***
+
 assumption: if we could ask everyone in the world about licenses, the result would be the same
 
 every transaction is broken!
@@ -23,10 +60,11 @@ use license as differentiation
 
 ---
 
-* License tax: To shift the responsibility from consumers, we could centralize this "investment" responsibility by introducing a license / intellectual property (IP) tax for all related transactions.  
+* Solution
+  * License tax: To shift the "investment" responsibility from consumers, we could centralize this role by introducing a license / intellectual property (IP) tax for all related transactions.  
 e.g. [Tax incentives for electric vehicles in the EU](https://www.acea.be/publications/article/overview-of-incentives-for-buying-electric-vehicles)
 
-* Rating system: We could introduce a rating system, that allows us to give ratings to each license; more the benefits, higher the score. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.  
+  * Rating system: We could introduce a rating system, that allows us to give ratings to each license; more the benefits, higher the score. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.  
 e.g. https://sustainoss.forcrowd.org
 
 ## a. Wealth Framework: An error correction system
