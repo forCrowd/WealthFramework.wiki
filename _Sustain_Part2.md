@@ -48,7 +48,7 @@ When it comes to open source, even if we want to support it, it's usually not cl
 
 ### Free-rider problem
 
-And again, all these responsibilities need to be done by every, or at least majority of the consumers, so we don't fall into ["Free-rider problem"](https://en.wikipedia.org/wiki/Free-rider_problem).
+And again, at least majority of the consumers should be **constantly** taking these actions, so we don't fall into ["Free-rider problem"](https://en.wikipedia.org/wiki/Free-rider_problem).
 
 ***
 
