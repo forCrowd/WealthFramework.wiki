@@ -22,18 +22,20 @@ In the market, there are two software products, that are completely identical ex
 
 To make the case simple, let's assume consumers will be paying 100 money for each product, even for open source version. And this amount also includes our newly introduced tax as 10 money for each transaction.
 
-After two transactions to both versions, we would have the following result;
-. Open source: 90 money
-. Proprietary: 90 money
-. Collected taxes: 20 money
+After two transactions to both versions, we would have the following result:
+* Open source: 90 money
+* Proprietary: 90 money
+* Collected taxes: 20 money
 
-Now we have 20 money in our system that we can redistribute. What is going to make the difference is the license itself; the contract between the organization and the consumers. If we want to push organizations to use more "open source" licenses, we can give more weight to open source option and distribute the taxes back.
+Now we have 20 money in our system that we can redistribute. What is going to make the difference is the license itself. We can vote each option based on their benefits. More benefits, higher the  score, more money from the pool
 
-In other words, we need to vote each license based on their benefits. If open source license gets better votes, it's gets more money from the pool.
+If we want to push organizations to "open source" side, we can give more weight to it, and vice versa. After the votes, we can distribute the taxes back to the organizations based on their license choice.
 
 For example:
-. Open source 75% -> 20 * 75% = 15 money -> 90 + 15 = 105 money
-. Proprietary 25% -> 20 * 25% = 5 money  -> 90 + 5 = 95 money
+* Open source gets 75% score: 20 * 75% = 15 money -> 90 + 15 = 105 money
+* Proprietary get 25% score:  20 * 25% = 5 money  -> 90 + 5 = 95 money
+
+After distributing the taxes back to the organizations, we made 10 money difference between the options. If we can keep doing this for each transaction, the gap will get bigger. Then, we can assume that that organization who prefers proprietary license will change their license choice, pick open source license, so the result will become even.
 
 An important remark here is, that our system only acts as a sort of filtering / error correction system, which is different than how we normally use the taxes. We intercept the transaction, correct it and redistribute it back to the same organizations.
 
