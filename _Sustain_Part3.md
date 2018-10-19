@@ -4,7 +4,63 @@
 
 It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without knowing all their options.
 
+To resolve this issue, we could use a two-part solution;
+* Introducing a tax for all software / intellectual property transactions
+* And building a system that is responsible for redistributing these taxes
+
+### License tax
+
+Tax system allows us to avoid Free-rider problem. It creates a social contract for all parties involved. By doing so, we can shift the burden from consumers to a centralized system.
+
+### Resource allocation system
+
+To be able to convince our dear consumers to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
+
+Imagine the following case:
+
+In the market, there are two identical software products, except their licenses. One uses an open source license and the other one proprietary.
+
+To make the case simple, let's assume consumers will be paying 100 money for each product, even for open source version, and this amount also includes our newly introduced tax as 10 money for each transaction.
+
+After two transactions to both versions, we would have the following result;
+. Open source: 90 money
+. Proprietary: 90 money
+. Collected taxes: 20 money
+
+Now we have 20 money in our system that we can use (to make a difference). What is going to make the difference is the license itself.
+
+Licenses are contracts between organizations and consumers. If the organization offers a restricted license, in the end it's a bad deal for consumers, and it's the other way around, if they prefer to share their knowledge with an open source license.
+
+If we want to push organizations to use more "open source" licenses, we can give more weight to open source option.
+
+In other words, we need to vote each license based on their benefits. If open source license gets better votes, it's gets more money from the pool.
+
+For example:
+. Open source 75% -> 20 * 75% = 15 money -> 90 + 15 = 105 money
+. Proprietary 25% -> 20 * 25% = 5 money  -> 90 + 5 = 95 money
+
+An important remark here is, that our system only acts as a sort of filtering / error correction system, which is different than how we normally use the tax system. We intercept the transaction, correct it and redistribute it back to the same organizations.
+
+In the following link, you can find a basic prototype:
+...
+
+metric for sales?
+save anonymously
+future?
+
++++
+
+**License tax** By introducing a license tax for all software related transactions, we could shift this responsibility from consumers to a centralized system.
+
+The tax rates could increase gradually. During the testing 
+
+One of the solutions could be:
+
+* Introduce a software tax f
+
 To resolve this, we could use a two-part solution.
+
+
 
 ## Resource allocation system
 
@@ -45,7 +101,7 @@ every transaction is broken!
 
 all transactions / purchases done without knowing all the options..
 
-can we improve transactions?
+can we improve transactions? introduce an error correction system? a shortcut?
 
 can we make consumers life easier?
 
@@ -57,6 +113,15 @@ use license as differentiation
 * investment mentality - agreement - same conclusion, same behavior
 * price - computers - calculations
 * free rider - agreement - same conclusion, same behavior
+
+We expect them to..
+Process data
+Come to same conclusion
+
+Two main categories: repetitive task whic should result in a similar result..
+Massive data
+
+Everyone should agree
 
 ---
 
@@ -155,5 +220,29 @@ _Here, do you also get the same "Separation of concerns" smell? Every "purchase"
 
 **Requires knowledge (Complexity of the market):** Every consumer that is making a software related purchase, should know all types of licenses and understand the benefits of open source software. However, license is one of the side details about the product / organization. When it comes to this, we can count many other details as well. Basically we are expecting people from other domains (healthcare, education, food etc.) to know a detail about software / intellectual property. Impractical.. - every consumer to be cross domain experts
 
-
 A quick take-away from this item could be, that open source initiatives could take an action and try to collect / share this information to help the rest of us (Open Collective).
+
+understanding the size the problem leads to changing in target aud. - instead of companies, we should go to policy makers
+
+Here, we will accept this assumption; if all consumers in the World would know about licenses and understand the benefits of open source, we would come to the same conclusion
+
+From dev org point: i wanna switch to open source but i cannot - i am tired of developing the same apps
+
+is giving up a choice?
+
+Why organizations should okay with this?
+Because it's not a threat..? Always a foundation..
+
+What if an org doesnt want more money? Lock it and keep the money in treasury?
+
++++
+
+Philosophical questions:
+* if an organization makes money with prop, if they switch to open source does this make them less valuable?
+
++++
+
+The tax rates could increase gradually
+* Testing phase: 1 ~ 2 years, a symbolic amount, %0.01
+* Second phase: Next 5 years, %5
+* Third phase: Based on 
