@@ -52,4 +52,4 @@ And again, at least majority of the consumers should be **constantly** taking th
 
 ***
 
-Due to these difficulties, consumers fail to fulfill this responsibility, this gives a rise to "Marketing" and we start looking at packages and colors, instead of facts.
+Due to these difficulties, consumers fail to fulfill this responsibility. This leads to the rise of **Marketing** and we start picking packages and colors over facts.
