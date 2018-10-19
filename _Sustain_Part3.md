@@ -8,30 +8,26 @@ To resolve this issue, we could use a two-part solution;
 * Introducing a tax for all software / intellectual property transactions
 * And building a system that is responsible for redistributing these taxes
 
-### License tax
+### Using the tax system
 
-Tax system allows us to avoid Free-rider problem. It creates a social contract for all parties involved. By doing so, we can shift the burden from consumers to a centralized system.
+Tax systems allow us to avoid **Free-rider problem**, we create a social contract for all parties involved. By doing so, we can partially shift the burden from consumers to a centralized system.
 
 ### Resource allocation system
 
-To be able to convince our dear consumers to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
+To be able to convince the consumers side to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
 
 Imagine the following case:
 
-In the market, there are two identical software products, except their licenses. One uses an open source license and the other one proprietary.
+In the market, there are two software products, that are completely identical except their licenses. One uses an open source license and the other one proprietary.
 
-To make the case simple, let's assume consumers will be paying 100 money for each product, even for open source version, and this amount also includes our newly introduced tax as 10 money for each transaction.
+To make the case simple, let's assume consumers will be paying 100 money for each product, even for open source version. And this amount also includes our newly introduced tax as 10 money for each transaction.
 
 After two transactions to both versions, we would have the following result;
 . Open source: 90 money
 . Proprietary: 90 money
 . Collected taxes: 20 money
 
-Now we have 20 money in our system that we can use (to make a difference). What is going to make the difference is the license itself.
-
-Licenses are contracts between organizations and consumers. If the organization offers a restricted license, in the end it's a bad deal for consumers, and it's the other way around, if they prefer to share their knowledge with an open source license.
-
-If we want to push organizations to use more "open source" licenses, we can give more weight to open source option.
+Now we have 20 money in our system that we can redistribute. What is going to make the difference is the license itself; the contract between the organization and the consumers. If we want to push organizations to use more "open source" licenses, we can give more weight to open source option and distribute the taxes back.
 
 In other words, we need to vote each license based on their benefits. If open source license gets better votes, it's gets more money from the pool.
 
@@ -39,7 +35,7 @@ For example:
 . Open source 75% -> 20 * 75% = 15 money -> 90 + 15 = 105 money
 . Proprietary 25% -> 20 * 25% = 5 money  -> 90 + 5 = 95 money
 
-An important remark here is, that our system only acts as a sort of filtering / error correction system, which is different than how we normally use the tax system. We intercept the transaction, correct it and redistribute it back to the same organizations.
+An important remark here is, that our system only acts as a sort of filtering / error correction system, which is different than how we normally use the taxes. We intercept the transaction, correct it and redistribute it back to the same organizations.
 
 In the following link, you can find a basic prototype:
 ...
@@ -246,3 +242,8 @@ The tax rates could increase gradually
 * Testing phase: 1 ~ 2 years, a symbolic amount, %0.01
 * Second phase: Next 5 years, %5
 * Third phase: Based on 
+
++++
+
+Licenses are contracts between organizations and consumers. 
+If the organization offers a restricted license, in the end it's a bad deal for consumers, and it's the other way around, if they prefer to share their knowledge with an open source license.
