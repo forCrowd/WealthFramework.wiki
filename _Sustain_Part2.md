@@ -3,7 +3,7 @@
 # Causes
 
 What we know so far is;
-* We spend around one trillion dollars on software every year
+* We spend some money on software, so we don't lack resources
 * And even though open source is a better option compare to proprietary
 * When it comes to capturing the values, the ratio is about %1 vs. %99.
 
