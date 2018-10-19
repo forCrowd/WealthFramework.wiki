@@ -66,7 +66,7 @@ Our target should be to create a hybrid solution, that allows us to maximize the
 
 # Benefits
 
-Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach on an enterprise level. On the other hand, it gets even better when we look at it from a society level.
+Open source has [many advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach on an enterprise level. On the other hand, if we look at it from a society level, the benefits that we can get, might be more important.
 
 ### Overlapping investments
 
@@ -87,12 +87,11 @@ The impact of solving the sustainability of open source issue on a global level 
 
 To make this case more solid, we could study further by focusing on the following questions / estimations:
 
-* What are the estimated sizes of the overlapping investments?
+* What are the estimated sizes of the overlapping knowledge investments?
   * Software industry?
-  * Pharmaceutical industry?
   * Automotive industry?  
-http://www.oica.net/wp-content/uploads/2012/03/ranking-2011.pdf
   * Architectural designs?
+  * Pharmaceutical industry?
 
 * How much time and money could we save when we increase the share of open source by %1, %10, %20 etc.?
 
