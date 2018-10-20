@@ -1,11 +1,5 @@
 [[_Internal]]
 
-DEFINITION UZERINDEN GEC - IMPORTANCE ILE DEVAM ET - OZGUR'UN DOKUMANI DA AYNI SEKILDE
-
-BASIT BIR DEMO OLUSTURMAYA BAK. KISS, BABY!
-
-+++
-
 check these one more time
 https://github.com/forCrowd/WealthEconomy/pull/158/files
 
