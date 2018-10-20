@@ -28,3 +28,13 @@ To make this case more solid, we could study further by focusing on the followin
   * Pharmaceutical industry?
 
 * How much time and money could we save when we increase the share of open source by %1, %10, %20 etc.?
+
+# Objectives
+
+Therefore our objectives should be the following:
+
+* ~~To support existing open source projects / initiatives~~
+* To make open source approach the default option in the market
+* To encourage every organization, commercial or not, to share their knowledge
+* To let all creators, regardless of their motivation, to contribute to open source / global knowledge
+* And to make all types of intellectual properties to be accessible by all
