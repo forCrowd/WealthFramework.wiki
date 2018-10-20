@@ -14,7 +14,7 @@ Tax systems allow us to avoid **Free-rider problem**, we create a social contrac
 
 ### Resource allocation system
 
-To be able to convince our stakeholder to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
+To be able to convince our stakeholders to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
 
 Imagine the following case:
 
@@ -23,24 +23,30 @@ In the market, there are two software products, that are completely identical ex
 To make the case simple, let's assume consumers will be paying 100 money for each product, even for open source version. And this amount also includes our newly introduced tax as 10 money for each transaction.
 
 After two transactions to both versions, we would have the following result:
-* Open source: 90 money
-* Proprietary: 90 money
+* Open source software: 90 money
+* Proprietary software: 90 money
 * Collected taxes: 20 money
 
-Now we have 20 money in our system that we can redistribute. What is going to make the difference is the license itself. We can vote each option based on their benefits. More benefits, higher the  score, more money from the pool
+Now we have 20 money in our system that we can redistribute. What is going to make the difference is the license itself. We can vote each option based on their benefits. More benefits, higher the  score, more money from the pool.
 
 If we want to push organizations to "open source" side, we can give more weight to it, and vice versa. After the votes, we can distribute the taxes back to the organizations based on their license choice.
 
 For example:
-* Open source gets 75% score: 20 * 75% = 15 money -> 90 + 15 = 105 money
-* Proprietary get 25% score:  20 * 25% = 5 money  -> 90 + 5 = 95 money
+* Open source license gets 75% score: 20 * 75% = 15 money -> 90 + 15 = 105 money
+* Proprietary license gets 25% score: 20 * 25% = 5 money  -> 90 + 5 = 95 money
 
-After distributing the taxes back to the organizations, we made 10 money difference between the options. If we can keep doing this for each transaction, the gap will get bigger. Then, we can assume that that organization who prefers proprietary license will change their license choice, pick open source license, so the result will become even.
+After distributing the taxes back to the organizations, we made 10 money difference between the options. If we can keep doing this for each transaction, the gap will get bigger. Then, we can assume that that organization who prefers proprietary license will change their license choice, pick open source license, so the results will become even.
 
 An important remark here is, that our system only acts as a sort of filtering / error correction system, which is different than how we normally use the taxes. We intercept the transaction, correct it and redistribute it back to the same organizations.
 
+voting system - selected experts, or anyone? the target should be to find the contract with most benefits.
+voting licenses - addresses the complexity - it doesn't matter how many organizations / product that we have
+new metrics - since open source doesn't even register the usage,
+downside - applying a tax to only one industry may result in shrinking it
+
 In the following link, you can find a basic prototype:
 ...
+
 
 metric for sales?
 save anonymously
