@@ -25,6 +25,6 @@ From society / overall perspective, open source licenses have more benefits comp
   * License tax: To shift the "investment" responsibility from consumers, we could centralize this role by introducing a license / intellectual property (IP) tax for all related transactions.  
 e.g. [Tax incentives for electric vehicles in the EU](https://www.acea.be/publications/article/overview-of-incentives-for-buying-electric-vehicles)
 
-  * Rating system: We could introduce a rating system, that allows us to give ratings to each license; more the benefits, higher the score. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.  
+  * License rating system: We could introduce a rating system, that allows us to give ratings to each license; more the benefits, higher the score. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.  
 e.g. https://wealth.forcrowd.org/app/sustain2018
 
