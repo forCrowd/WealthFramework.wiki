@@ -1,5 +1,3 @@
-[[_Internal]] [[_Sustain_Part1]] [[_Sustain_Part2]]
-
 # Solution
 
 It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without truly knowing all their options.
