@@ -1,5 +1,19 @@
 [[_Internal]] [[_Sustain_Part2]] [[_Sustain_Part3]]
 
+This is the special edition of [Wealth Framework](https://wealth.forcrowd.org) for project for [SustainOSS 2018](https://sustainoss.org/) event.
+
+# Intro
+
+As a software developer, after I realized the importance of open source, I wanted to work for open source projects full-time and tried to get an income out of it. Unfortunately that didn't work, but triggered this study instead.
+
+My starting argument was the following:
+
+If an organization gets a certain amount of income while using proprietary license, since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
+
+However, in reality, this wasn't seem to be the case.
+
+This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
+
 # TL;DR
 
 * Problem  
@@ -15,20 +29,6 @@ e.g. [Tax incentives for electric vehicles in the EU](https://www.acea.be/public
 
   * Rating system: We could introduce a rating system, that allows us to give ratings to each license; more the benefits, higher the score. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.  
 e.g. https://sustainoss.forcrowd.org
-
----
-
-# Intro
-
-As a software developer, after I realized the importance of open source, I wanted to work for open source projects full-time and tried to get an income out of it. Unfortunately that didn't work, but triggered this study instead.
-
-My starting argument was the following:
-
-If an organization gets a certain amount of income while using proprietary license, since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
-
-However, in reality, this wasn't seem to be the case.
-
-This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
 
 # Problem
 
