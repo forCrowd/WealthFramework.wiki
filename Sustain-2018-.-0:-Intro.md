@@ -6,7 +6,7 @@ As a software developer, after I realized the importance of open source, I wante
 
 My starting argument was the following:
 
-If an organization gets a certain amount of income while using proprietary license, since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
+If an organization gets a certain amount of income while using proprietary license, and since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
 
 However, in reality, this wasn't seem to be the case.
 
@@ -26,5 +26,5 @@ From society / overall perspective, open source licenses have more benefits comp
 e.g. [Tax incentives for electric vehicles in the EU](https://www.acea.be/publications/article/overview-of-incentives-for-buying-electric-vehicles)
 
   * Rating system: We could introduce a rating system, that allows us to give ratings to each license; more the benefits, higher the score. And, redistribute the collected taxes back to all organizations as a tax return / subsidy, based on their license choice.  
-e.g. https://sustainoss.forcrowd.org
+e.g. https://wealth.forcrowd.org/app/sustain2018
 
