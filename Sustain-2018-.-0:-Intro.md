@@ -1,4 +1,4 @@
-This is the special edition of [Wealth Framework](https://wealth.forcrowd.org) for project for [Sustain Summit 2018](https://sustainoss.org/) event.
+This is the special edition of [Wealth Framework](https://wealth.forcrowd.org) project for [Sustain Summit 2018](https://sustainoss.org/) event.
 
 # Intro
 
