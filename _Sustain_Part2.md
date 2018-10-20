@@ -1,116 +1,55 @@
-[[_Internal]] [[_Sustain_Part1]]
-
-## Question
-
-Imagine 
-
-If you would have 100 money, how would you distribute?  
-Same product, two different licenses  
-https://sustainoss.forcrowd.org/?
+[[_Internal]] [[_Sustain_Part1]] [[_Sustain_Part3]]
 
 # Causes
 
-The question that we should try to answer is; why the current economic system / market / society fails to put the resources into a better option?
+What we know so far is;
+* We spend some money on software, so we don't lack resources
+* And even though open source is a better option compare to proprietary
+* When it comes to capturing the values, the ratio is about %1 vs. %99.
 
-Additional burdens
-* the payment is not enforced
-* the price is not defined
+On one side of the table, there are organizations, which majority of them don't have an inherent incentive to share their knowledge; it doesn't necessarily lower the costs, or increase the sales. It's an unnecessary risk to take in the competition.
 
-## a. Complexity of the market: Information overload
+For business side, the question that we can ask; can we create an incentive to share their knowledge?
 
-On the other side, number of organizations, their products and the amount of distinctive information that is required to make a good decision is simply massive.
+On the other side of the table is the consumers, the people who decides which organizations get the most resources.
 
-In short, current system expects from every individual consumers to gather, process this massive amount of information to make the right decision / purchase.
+Here, the question that we need to answer is; how the consumers fail to invest into an option that is significantly better?
 
-(Current systems expects from consumers to make a decision that they are not even aware of - and marketing fills the gap)
+***
 
-## b. Burden of the consumers
+We create this final picture through our purchases, every transaction that we make contributes to this result. If we want to push organizations to use open source licenses, or in any direction that is in the best interests of society, we should be spending more money in that area.
 
-In the current system, most of the resource (money) distribution is done by consumers, and through their transactions. Therefore every consumer, organization or individual has the responsibility.
+As a result, first the existing open source initiatives would become financially stronger, later when the amounts are getting significant, other commercial organizations would start following the example and we would see a transformation in the market.
 
-In other words, this reality is created by us, the consumers. Each purchase that we make, PC, smartphone contributes to this picture. Each consumer, individually, and not collectively, is responsible on figuring out on how to distribute the resources in a most efficient way.
+However, this means every consumer, ideally without any exception, has certain responsibilities.
 
-Example:
-Every software consumer (individual / organization) in the market should
-* Know that there are different types of licenses
-* Understand the value of open source license compare to proprietary
-* Aware how much money they spend on proprietary / open source software
-* Compensate the difference by giving extra money to open source (more than 50%, or to come to our results, 9x more to OS)
-* And this has to be repeated by every single consumer, without any exception
+### Domain knowledge
 
-(https://en.wikipedia.org/wiki/Free-rider_problem  
-https://en.wikipedia.org/wiki/Tragedy_of_the_commons)
+We are expecting from every consumer that is making a software related purchase, regardless of their own expertise, to have a knowledge about software / intellectual properties. They should know differences between the licenses and the benefits of using open source licenses.
 
-# Solution
+* How many people makes makes a software related purchase globally?
+* And how many of them knows what is an open source license?
 
-## a. Wealth Framework: An error correction system
-We can solve the complexity of the market by developing new tools.  
-Use license itself as a differentiator  
-sustainoss.forcrowd.org
+### Investment mentality
 
-## b. A new social contract
-Delegate the responsibility to a system that can handle this job.
+Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support.
 
----
+This means, when we use an open source software, instead of taking it granted, we should look at it from **investment** point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
 
-. Texts:
-https://wealth.forcrowd.org/  
-https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
+### Cost per consumer
 
-. Dead-end: Increasing awareness
-We have 20 people in this room, 7billion - 20 = 6.999... left
-Complexity of the market - 100 consumers vs producers
-We're losing the good bits in too much information
+In proprietary case, the organization makes their calculation and comes with a fixed price for their product / service.
 
-. New - alternative way:
-. Same product, prop & open source license options
-. Consumer makes a purchase
-. Can we intercept this purchase?
-Say 50 percent will go directly
-The other 50 percent will be distributed after our filter..
+When it comes to open source, even if we want to support it, it's usually not clear how much the initiative actually needs.
 
-Paint .net as an example
-Not feasible? Get a fraction.. 10 percent from every transaction
+* What is the total amount of their costs?
+* How many users they have, and what is the share of every consumer?
+* Should we support them one time or in a recurring method?
 
----
+### Free-rider problem
 
-# Roadmap / Application
-Distribute x amount of money every months to all organizations
+And again, at least majority of the consumers should be **constantly** taking these actions, so we don't fall into ["Free-rider problem"](https://en.wikipedia.org/wiki/Free-rider_problem).
 
-# Recognition
-Chad Whitacre + Nadia Eghbal + Pia Mancini
+***
 
----
-
-# Notes
-
-(If there are 100 software organizations in the market that develops CRM applications, there might be 100 different versions of CRM applications that have been developed from scratch.)
-
-(Image - E.g. Instead of having 100 CRM applications with an average of Level 5, we could have 15 CRM applications with Level 25.  
-(Image - Global knowledge db)
-
-Pricing
-* Any type of content, movies, music, books etc. (Only "Pricing" issue, not overlapping investments)
-* Not directly important for SustainOSS but Wealth aims to solve it
-* Proprietary approach has a fixed price - income - cost = profit
-* OS approach asks us find out how much to pay/donate
-* An improvement: Every OS initiative should share the costs
-
-Bonus Q: If you were to get the same salary in each case, what would you prefer?
-* To work on a proprietary project
-* To work on a open source project
-* It won't make any difference to me
-
-Open source: turning the tide! / other side of the coin  
-How to debug sustainability of open source?
-
-Evan Vue js 16K month
-
-Game version
-* Please scan the barcode (Display how many users are connected)
-* (Show blue and red dots on the screen)
-Please choose the blue color
-Now please choose red color
-* (Shows 10 organizations, 5 red, 5 blue, that get random income on each turn - no differentiator)
-Now please choose one of the colors you like (still, red or blue)
-(If blue gets more votes, blue organizations will start getting more income and if the difference between the organizations will become too much, red organizations will become blue, or vice versa)
+Due to these difficulties, consumers fail to fulfill this responsibility. This leads to the rise of **Marketing** and we start picking packages and colors over facts.
