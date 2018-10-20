@@ -1,16 +1,16 @@
 # Solution
 
-It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without truly knowing all their options.
+It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without truly knowing their options.
 
 To resolve this issue, we could use a two-part solution;
 * Introducing a tax for all software / intellectual property transactions
 * And building a system that is responsible for redistributing these taxes
 
-### Using the tax system
+### Introducing a license tax
 
 Tax systems allow us to avoid **Free-rider problem**, we create a social contract for all parties involved. By doing so, we can partially shift the burden from consumers to a centralized system.
 
-### Resource allocation system
+### Building a rating / resource allocation system
 
 To be able to convince our stakeholders to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
 
@@ -20,7 +20,7 @@ In the market, there are two software products, that are completely identical ex
 
 To make the case simple, let's assume consumers will be paying 100 money for each product, even for open source version. And this amount also includes our newly introduced tax as 10 money for each transaction.
 
-After two transactions to both versions, we would have the following result:
+After two transactions with each products, we would have the following result:
 * Open source software: 90 money
 * Proprietary software: 90 money
 * Collected taxes: 20 money
