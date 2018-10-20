@@ -1,7 +1,7 @@
 # Causes
 
 What we know so far is;
-* We spend some money on software, so we don't lack resources
+* We spend money on software, so the issue is not about a lack of resources,
 * And even though open source is a better option compare to proprietary
 * When it comes to capturing the values, the ratio is about %1 vs. %99.
 
@@ -23,9 +23,9 @@ However, this means every consumer, ideally without any exception, has certain r
 
 ### Domain knowledge
 
-We are expecting from every consumer that is making a software related purchase, regardless of their own expertise, to have a knowledge about software / intellectual properties. They should know differences between the licenses and the benefits of using open source licenses.
+We are expecting from every consumer that is making a software related purchase, regardless of their own situation / expertise, to have a knowledge about software / intellectual properties. They should know the differences between licenses and the benefits of open source approach.
 
-* How many people makes makes a software related purchase globally?
+* How many people makes a software related purchase globally?
 * And how many of them knows what is an open source license?
 
 ### Investment mentality
@@ -36,10 +36,10 @@ This means, when we use an open source software, instead of taking it granted, w
 
 ### Cost per consumer
 
-In proprietary case, the organization makes their calculation and comes with a fixed price for their product / service.
+In proprietary case, organizations put some effort to come up a fixed price for their product / service.
 
-When it comes to open source, even if we want to support it, it's usually not clear how much the initiative actually needs.
-
+When it comes to open source, even if we want to support it, it's usually not clear how much the initiative actually needs. 
+Consumers have to figure this out:
 * What is the total amount of their costs?
 * How many users they have, and what is the share of every consumer?
 * Should we support them one time or in a recurring method?
@@ -50,4 +50,4 @@ And again, at least majority of the consumers should be **constantly** taking th
 
 ***
 
-Due to these difficulties, consumers fail to fulfill this responsibility. This leads to the rise of **Marketing** and we start picking packages and colors over facts.
+Due to these difficulties, it almost becomes impossible for consumers to fulfill this "investment" responsibility. Marketing starts filling this gap and we are being influenced by brands, packages and colors, instead of facts.
