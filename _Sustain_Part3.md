@@ -14,7 +14,7 @@ Tax systems allow us to avoid **Free-rider problem**, we create a social contrac
 
 ### Resource allocation system
 
-To be able to convince the consumers side to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
+To be able to convince our stakeholder to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
 
 Imagine the following case:
 
