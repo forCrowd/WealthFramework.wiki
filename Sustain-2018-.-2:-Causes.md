@@ -54,4 +54,4 @@ Due to these difficulties, it almost becomes impossible for consumers to fulfill
 
 Consumers don't have time and energy to deal with these details, so we start making our purchases by looking at brands, packages and colors, and **Marketing** starts filling the gap.
 
-[3: Solution](https://github.com/forCrowd/WealthFramework/wiki/Sustain-2018-.-3%3A-Solution)
+[3. Solution](https://github.com/forCrowd/WealthFramework/wiki/Sustain-2018-.-3%3A-Solution)
