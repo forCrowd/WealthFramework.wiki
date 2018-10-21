@@ -11,3 +11,5 @@ If companies that I worked for could get an income through building proprietary 
 However, in reality, this wasn't seem to be the case, and I wanted to have a closer look at it.
 
 This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
+
+[[Sustain 2018 . 1: Problem]]
