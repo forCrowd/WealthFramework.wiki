@@ -76,3 +76,5 @@ Therefore our objectives should be the following:
 * To encourage every organization, commercial or not, to share their knowledge
 * To let all creators, regardless of their motivation, to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
+
+[[Sustain 2018 . 2: Causes]]
