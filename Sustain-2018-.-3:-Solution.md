@@ -2,9 +2,7 @@
 
 It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without truly knowing their options.
 
-Here is the experimental ideas part.
-
-To resolve this issue, we could use a two-part solution;
+And here is the experimental ideas part; to resolve this issue, we could use a two-part solution;
 * Introducing a tax for all software / intellectual property transactions
 * And building a system that is responsible for redistributing these taxes
 
@@ -32,18 +30,25 @@ Now we have 20 money in our system that we can redistribute. What is going to ma
 If we want to push organizations to "open source" side, we can give more weight to it, and vice versa. After the votes, we can distribute the taxes back to the organizations based on their license choice.
 
 For example:
-* Open source license gets 75% score: 20 * 75% = 15 money -> 90 + 15 = 105 money
-* Proprietary license gets 25% score: 20 * 25% = 5 money  -> 90 + 5 = 95 money
+* Open source license gets 75% score
+  * Open source software gets 20 * 75% = 15 money from the pool
+  * And gets 90 + 15 = 105 money income in total
+* Proprietary license gets 25% score
+  * Proprietary software gets 20 * 25% = 5 money from the pool
+  * And gets 90 + 5 = 95 money income in total
 
-After distributing the taxes back to the organizations, we made 10 money difference between the products' income. If we can keep doing this for each transaction, the gap will get bigger. Then, we can assume that that organization who prefers proprietary license will change their license choice, pick an open source license, so the amount that they get from the pool will become even.
+After distributing the taxes back to the organizations, we made 10 money difference between the products' income. If we can keep doing this for each transaction, the gap will get bigger. Then, we can assume that the organization who prefers proprietary license will change their license choice, pick an open source license, so the amount that they get from the pool will become even.
 
 Please note that the system only acts as a sort of filtering / error correction system, which is different than how we normally use the taxes. We intercept the transaction, correct it and redistribute it back to the same organizations.
 
-Here is a basic prototype that shows both "Current" and "Proposed" states. When you vote for a license, your changes will be saved with an anonymous account - no cookies, no personal info:
+Here is a basic prototype that shows both "Current" and "Proposed" states.
+* When you vote for a license, your changes will be saved with an anonymous account - no cookies, no personal info
+* At the moment, it only shows the distribution of "Collected taxes" (10 money), not the full amounts (100 money)
+
 https://wealth.forcrowd.org/app/sustain2018
 
 Some quick remarks:
-* Organizations get an income from this pool based on their "Sales". This means that we may need metrics to understand "Number of usage" for software / intellectual properties.
+* Organizations get an income from this pool based on their "Sales". This means that we may need new metrics to understand "Number of usage" for software / intellectual properties.
 * When actually implementing such a system, we could increase the tax rates gradually, instead of sudden changes.
 * "Voting the licenses" could be open to anyone or to some selected experts.
 * In open source community, most permissive licenses (MIT) are widely used, but this should not mean that they should be getting the highest score. Our target should be to find the most optimum licenses, not the most popular ones.
