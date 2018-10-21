@@ -2,8 +2,6 @@
 
 # Notes
 
-* Legal complications / Lawsuits
-
 * "Separation of concerns" smell? Every "purchase" also covers "investment" concern?
 * Cost per consumer - open source initiatives could do more for metrics?
 * understanding the size the problem leads to changing in target aud. - instead of companies, we should go to policy makers
@@ -14,7 +12,11 @@
 * Licenses are contracts between organizations and consumers. If the organization offers a restricted license, in the end it's a bad deal for consumers, and it's the other way around, if they prefer to share their knowledge with an open source license.
 * downside - applying a tax to only one industry may result in shrinking it
 * taxing donations?
-* It wasn't possible to do open source with pyhsical items - the cost of production and the orgs that went extinct
+* It wasn't possible to do open source with physical items - the cost of production and the orgs that went extinct
+* License stock market
+* "derivatives" case (forking another organization's IP for commercial purposes)
+* Or sharing the income within contributors
+* Number of sales / usage / new metrics
 
 Titles
 * Open source: turning the tide! / other side of the coin  
@@ -41,20 +43,9 @@ Now please choose one of the colors you like (still, red or blue)
 (If blue gets more votes, blue organizations will start getting more income and if the difference between the organizations will become too much, red organizations will become blue, or vice versa)
 
 Questions:
+* Why I can't fork Facebook?
 * If an organization makes money with prop, if they switch to open source does this make them less valuable?
 
 Texts:
 * https://wealth.forcrowd.org/  
 * https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
-
-+++
-
-With this approach, we would address the following issues:
-* We create a financial incentive for organizations to share their knowledge
-* In the long run, it becomes possible to reach our "Objectives"
-* And see a transformation from proprietary to open source approach in the market
-* Again, by introducing taxes, we would address
-
-* It also becomes possible to reach newly defined 
-* By centralizing the "resource allocation" responsibility, we can reduce the complexity and address "Domain Knowledge" and "Cost per Consumer" problems
-* By introducing taxes, we would be addressing "Free-rider"
