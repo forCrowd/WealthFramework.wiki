@@ -59,7 +59,7 @@ We could improve our case by studying existing strategies. For example, [Tax inc
 
 Some quick notes / remarks about the system:
 * We are going to cover "Number of sales / usage" parameter at a later stage.
-* When actually implementing such a system, ideally we would increase the tax rates gradually, instead of sudden changes, giving enough time for all parties to adapt themselves.
+* When actually implementing such a system, ideally we would increase the tax rates gradually, instead of sudden changes. This would give enough time for all parties to adapt themselves.
 * "Voting the licenses" option could be open to anyone or to some selected experts.
 * Existing licenses may not be the most optimum ones and this process may lead some new type of licenses.
 
