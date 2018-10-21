@@ -77,4 +77,4 @@ Therefore our objectives should be the following:
 * To let all creators, regardless of their motivation, to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
 
-[[Sustain 2018 . 2: Causes]]
+[2. Causes](https://github.com/forCrowd/WealthFramework/wiki/Sustain-2018-.-2%3A-Causes)
