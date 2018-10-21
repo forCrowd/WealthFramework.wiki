@@ -46,6 +46,10 @@ In the long term, this results in every organization to become a silo; it reduce
 
 When the knowledge has not shared, every other organization has to make a similar investment to get to the same level. In other words, today, we keep spending our time and energy for reinventing the wheel over and over again.
 
+### Lawsuits / Legal implications
+
+(Will be covered later on, but you know what I mean)
+
 ### The scope
 
 Secondly, this issue is not only happening in software / software industry, but it’s about every type of intellectual property, like inventions, discoveries, designs and formulas.  
