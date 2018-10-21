@@ -2,7 +2,7 @@
 
 It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without truly knowing their options.
 
-And here is the experimental ideas part; to resolve this issue, we could use a two-part solution;
+And here is the experimental ideas part. To resolve this issue, we could use a two-part solution;
 * Introducing a tax for all software / intellectual property transactions
 * And building a system that is responsible for redistributing these taxes
 
