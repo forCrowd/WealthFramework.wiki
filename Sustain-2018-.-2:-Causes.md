@@ -1,9 +1,8 @@
 # Causes
 
-What we know so far is;
-* We spend money on software, so the issue is not about a lack of resources,
-* Even though open source is a better option compare to proprietary
-* When it comes to capturing the values, the ratio is about %1 vs. %99.
+What we know so far, is that even though open source is a better alternative, when it comes to capturing the values, the ratio is about %1 vs. %99.
+
+This means, that the issue is not about that we lack resources for open source, we spend money on software in general, but more about the allocation of these resources.
 
 On one side of the table, there are organizations, which majority of them don't have an inherent incentive to share their knowledge; it doesn't necessarily lower the costs, or increase the sales. It's an unnecessary risk to take in the competition.
 
@@ -25,24 +24,25 @@ However, this means every consumer, ideally without any exception, has certain r
 
 We are expecting from every consumer that is making a software related purchase, regardless of their own situation / expertise, to have a knowledge about software / intellectual properties. They should know the differences between licenses and the benefits of open source approach.
 
-* How many people makes a software related purchase globally?
+* How many individuals and organizations make a software related purchase globally?
 * And how many of them knows what is an open source license?
 
 ### Investment mentality
 
 Even though open source knowledge has a cost to build, it is usually free to use and relies on donations / explicit support.
 
-This means, when we use an open source software, instead of taking it granted, we should look at it from **investment** point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
+This means, when we use an open source software, instead of taking it granted, we should look at it from an **investment** point of view and actively supporting the initiative by making donations, which requires a huge shift in mentality.
 
 ### Cost per consumer
 
-In proprietary case, organizations put some effort to come up a fixed price for their product / service.
+In proprietary case, organizations put some effort to come up with a fixed price for their product / service.
 
-When it comes to open source, even if we want to support it, it's usually not clear how much the initiative actually needs. 
-Consumers have to figure this out:
-* What is the total amount of their costs?
-* How many users they have, and what is the share of every consumer?
-* Should we support them one time or in a recurring method?
+When it comes to open source, even if we want to support it, it's usually not clear how much the initiative actually needs.
+
+Consumers have to figure these details out:
+* What are the initial and running costs of this initiative?
+* How many users they have, and what is my share in it?
+* Should I support them one time or in a recurring method?
 
 ### Free-rider problem
 
@@ -50,4 +50,6 @@ And again, at least majority of the consumers should be **constantly** taking th
 
 ***
 
-Due to these difficulties, it almost becomes impossible for consumers to fulfill this "investment" responsibility. Marketing starts filling this gap and we are being influenced by brands, packages and colors, instead of facts.
+Due to these difficulties, it almost becomes impossible for consumers to fulfill this "resource allocation" responsibility.
+
+Consumers don't have time and energy to deal with these details, so we start making our purchases by looking at brands, packages and colors, and **Marketing** starts filling the gap.
