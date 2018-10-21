@@ -1,6 +1,6 @@
 # Intro
 
-Couple of years ago, as a software developer, I wanted to find open source projects that I can work full-time.
+As a software developer, couple of years ago, I started searching for open source projects that I can work full-time.
 
 My logic was simple; If companies that I worked for could get an income through building proprietary softwares, since open source is a better alternative, there should be enough open source organizations out there that should be making at least similar amounts of money.
 
