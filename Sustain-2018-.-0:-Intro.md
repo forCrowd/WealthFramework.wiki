@@ -2,13 +2,13 @@ This is the special edition of [Wealth Framework](https://wealth.forcrowd.org) p
 
 # Intro
 
-As a software developer, after I realized the importance of open source, I wanted to work for open source projects full-time and tried to get an income out of it. Unfortunately that didn't work, but triggered this study instead.
+As a software developer, after I realized the importance of open source, I wanted to find open source projects that I can work full-time.
 
-My starting argument was the following:
+My argument was simple:
 
-If an organization gets a certain amount of income while using proprietary license, and since open source is a better alternative, by switching to open source license, the organization should be able to get at least same or more income.
+If companies that I worked for could get an income through developing proprietary software, since open source is a better alternative, there should be enough open source organizations out there that should be making at least similar amounts of money.
 
-However, in reality, this wasn't seem to be the case.
+However, in reality, this wasn't seem to be the case, and I wanted to have a closer look at it.
 
 This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
 
