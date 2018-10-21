@@ -40,7 +40,7 @@ On the other hand, we should also study the benefits of sharing the knowledge on
 
 ### Overlapping investments
 
-In the current market, since there is no clear gain in sharing their knowledge, for majority of the organizations the default option is to use "proprietary" approach.
+In the current market, since there is no clear gain in sharing the knowledge, for majority of the organizations the default option is to use "proprietary" approach.
 
 In the long term, this results in every organization to become a silo; it reduces the collaboration chance between them and gets highly counterproductive from an overall perspective.
 
