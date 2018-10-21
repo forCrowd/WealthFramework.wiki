@@ -46,3 +46,15 @@ Questions:
 Texts:
 * https://wealth.forcrowd.org/  
 * https://docs.google.com/document/d/1RjKxZOSuzLdHlcZP2hzFITQYyLaR-ZH9S2jTuNJkQBs/edit#heading=h.lhotgj25ek1k
+
++++
+
+With this approach, we would address the following issues:
+* We create a financial incentive for organizations to share their knowledge
+* In the long run, it becomes possible to reach our "Objectives"
+* And see a transformation from proprietary to open source approach in the market
+* Again, by introducing taxes, we would address
+
+* It also becomes possible to reach newly defined 
+* By centralizing the "resource allocation" responsibility, we can reduce the complexity and address "Domain Knowledge" and "Cost per Consumer" problems
+* By introducing taxes, we would be addressing "Free-rider"
