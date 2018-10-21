@@ -53,3 +53,5 @@ And again, at least majority of the consumers should be **constantly** taking th
 Due to these difficulties, it almost becomes impossible for consumers to fulfill this "resource allocation" responsibility.
 
 Consumers don't have time and energy to deal with these details, so we start making our purchases by looking at brands, packages and colors, and **Marketing** starts filling the gap.
+
+[[Sustain 2018 . 2: Causes]]
