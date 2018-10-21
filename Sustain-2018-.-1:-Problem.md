@@ -48,7 +48,7 @@ When the knowledge has not shared, every other organization has to make a simila
 
 ### Lawsuits / Legal implications
 
-(Will be covered later on)
+(This one will be covered later on)
 
 ### The scope
 
