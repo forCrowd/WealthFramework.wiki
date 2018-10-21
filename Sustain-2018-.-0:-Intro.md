@@ -1,15 +1,11 @@
-This is a special section for [Sustain Summit 2018](https://sustainoss.org/) event.
+# 0. Intro
 
-# Intro
+Couple of years ago, as a software developer, I wanted to find open source projects that I can work full-time.
 
-As a software developer, after I realized the importance of open source, I wanted to find open source projects that I can work full-time.
+My logic was simple; If companies that I worked for could get an income through building proprietary softwares, since open source is a better alternative, there should be enough open source organizations out there that should be making at least similar amounts of money.
 
-My argument was simple:
+However, in reality, this wasn't seem to be the case.
 
-If companies that I worked for could get an income through building proprietary softwares, since open source is a better alternative, there should be enough open source organizations out there that should be making at least similar amounts of money.
+Since then I'm trying to study this topic, and wanted write down about my conclusions and ideas before [Sustain Summit 2018](https://sustainoss.org/) event.
 
-However, in reality, this wasn't seem to be the case, and I wanted to have a closer look at it.
-
-This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
-
-[[Sustain 2018 . 1: Problem]]
+[1. Problem](https://github.com/forCrowd/WealthFramework/wiki/Sustain-2018-.-1%3A-Problem)
