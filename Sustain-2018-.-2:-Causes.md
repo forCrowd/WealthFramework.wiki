@@ -2,7 +2,7 @@
 
 What we know so far is;
 * We spend money on software, so the issue is not about a lack of resources,
-* And even though open source is a better option compare to proprietary
+* Even though open source is a better option compare to proprietary
 * When it comes to capturing the values, the ratio is about %1 vs. %99.
 
 On one side of the table, there are organizations, which majority of them don't have an inherent incentive to share their knowledge; it doesn't necessarily lower the costs, or increase the sales. It's an unnecessary risk to take in the competition.
