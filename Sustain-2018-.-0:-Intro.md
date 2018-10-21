@@ -6,13 +6,13 @@ As a software developer, after I realized the importance of open source, I wante
 
 My argument was simple:
 
-If companies that I worked for could get an income through developing proprietary software, since open source is a better alternative, there should be enough open source organizations out there that should be making at least similar amounts of money.
+If companies that I worked for could get an income through building proprietary softwares, since open source is a better alternative, there should be enough open source organizations out there that should be making at least similar amounts of money.
 
 However, in reality, this wasn't seem to be the case, and I wanted to have a closer look at it.
 
 This is my attempt to explain the "Sustainability of Open Source" issue, and experimental ideas for a long-term solution.
 
-# TL;DR
+## Summary
 
 * Problem  
 From society / overall perspective, open source licenses have more benefits compare to proprietary licenses. Therefore, the expectation from "open source" to capture more than 50% of the value from the market. In reality, the picture is upside down; proprietary approach gets %99 of the value, and open source gets %1.
