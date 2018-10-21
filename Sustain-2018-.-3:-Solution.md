@@ -4,13 +4,13 @@ It seems like the bottleneck in our system is the consumers and their transactio
 
 And here is the experimental ideas part. To resolve this issue, we could use a two-part solution;
 * Introducing a tax for all software / intellectual property transactions
-* And building a system that is responsible for redistributing these taxes
+* And building a system that is responsible for calculating the tax returns / subsidies
 
 ### Introducing a license tax
 
-Tax systems allow us to avoid **Free-rider problem**, we create a social contract for all parties involved. By doing so, we can partially shift the burden from consumers to a centralized system.
+Tax systems allow us to avoid **Free-rider problem**. It's a social contract for all parties involved. By doing so, we can partially shift the burden from consumers to a centralized system.
 
-### Building a rating / resource allocation system
+### Building a resource allocation system
 
 To be able to convince our stakeholders to accept this new tax, we should be able to build a system that delivers a more efficient result compare to the current one.
 
@@ -25,7 +25,7 @@ After two transactions with each products, we would have the following result:
 * Proprietary software: 90 money
 * Collected taxes: 20 money
 
-Now we have 20 money in our system that we can redistribute. What is going to make the difference is the license itself. We can vote each option based on their benefits. More benefits, higher the  score, more money from the pool.
+Now we have 20 money in our pool that we can redistribute. What is going to make the difference is the license itself. We can vote each option based on their benefits. More benefits, higher the score, more money from the pool.
 
 If we want to push organizations to "open source" side, we can give more weight to it, and vice versa. After the votes, we can distribute the taxes back to the organizations based on their license choice.
 
@@ -53,8 +53,18 @@ You can find a basic prototype below, that shows both "Current" and "Proposed" s
 
 https://wealth.forcrowd.org/app/sustain2018
 
-Some quick remarks:
-* Size of the income that the organizations can get from this pool, should also be determined by their "Sales". This means that we may need new metrics to understand "Number of usage" for software / intellectual properties.
-* When actually implementing such a system, we could increase the tax rates gradually, instead of sudden changes.
-* "Voting the licenses" could be open to anyone or to some selected experts.
-* In open source community, most permissive licenses (MIT) are widely used, but this should not mean that they should be getting the highest score. Our target should be to find the most optimum licenses, not the most popular ones.
+With this type of approach, we could create a financial incentive for organizations to share their knowledge and it could be possible to see a transformation in the market, from proprietary to open source licenses.
+
+We could improve our case by studying existing strategies. For example, [Tax incentives for electric vehicles in the EU](https://www.acea.be/publications/article/overview-of-incentives-for-buying-electric-vehicles)
+
+Some quick notes / remarks about the system:
+* We are going to cover "Number of sales / usage" parameter at a later stage.
+* When actually implementing such a system, ideally we would increase the tax rates gradually, instead of sudden changes, giving enough time for all parties to adapt themselves.
+* "Voting the licenses" option could be open to anyone or to some selected experts.
+* Existing licenses may not be the most optimum ones and this process may lead some new type of licenses.
+
+## Roadmap
+
+1. Build a web application that lists all licenses, collects the votes and shows the current and proposed states, so anyone can play and see the results.
+2. Create a small fund to actually distribute some money to the registered initiatives, to get a real experience
+3. When all reaches to a stable level, contact with experts / policy makers to discuss the possible implementations.
