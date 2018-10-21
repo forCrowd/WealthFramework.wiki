@@ -2,6 +2,8 @@
 
 # Notes
 
+* Legal complications / Lawsuits
+
 * "Separation of concerns" smell? Every "purchase" also covers "investment" concern?
 * Cost per consumer - open source initiatives could do more for metrics?
 * understanding the size the problem leads to changing in target aud. - instead of companies, we should go to policy makers
