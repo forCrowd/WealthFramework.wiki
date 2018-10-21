@@ -32,11 +32,11 @@ In other words, in proprietary case, if your product becomes successful, without
 
 Our target should be to create a hybrid solution, that allows us to maximize the accessibility to knowledge, while still having an income that should be equivalent to proprietary case.
 
-# Benefits
+## Revisiting the Benefits
 
 Open source has [many known advantages](https://opensource.com/article/17/8/enterprise-open-source-advantages) over proprietary approach on an enterprise level.
 
-On the other hand, we should also study the benefits of sharing the knowledge on a society level in general.
+On the other hand, sharing the knowledge across organizations, in other words on a global scale may have greater benefits.
 
 ### Overlapping investments
 
@@ -63,7 +63,7 @@ To make this case more solid, we could study further by focusing on the followin
 
 * How much time and money could we save when we increase the share of open source by %1, %10, %20 etc.?
 
-# Objectives
+## Revisiting the Objectives
 
 Therefore our objectives should be the following:
 
