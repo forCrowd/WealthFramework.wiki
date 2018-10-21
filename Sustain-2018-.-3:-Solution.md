@@ -44,5 +44,6 @@ https://wealth.forcrowd.org/app/sustain2018
 
 Some quick remarks:
 * Organizations get an income from this pool based on their "Sales". This means that we may need metrics to understand "Number of usage" for software / intellectual properties.
+* When actually implementing such a system, we could increase the tax rates gradually, instead of sudden changes.
 * "Voting the licenses" could be open to anyone or to some selected experts.
 * In open source community, most permissive licenses (MIT) are widely used, but this should not mean that they should be getting the highest score. Our target should be to find the most optimum licenses, not the most popular ones.
