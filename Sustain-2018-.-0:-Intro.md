@@ -1,4 +1,4 @@
-# 0. Intro
+# Intro
 
 Couple of years ago, as a software developer, I wanted to find open source projects that I can work full-time.
 
