@@ -1,3 +1,5 @@
+[[_Internal]]
+
 # Problem
 
 Open source licenses are legal contracts for organizations / initiatives to share their knowledge. The other option that the market offers is proprietary license / approach. In order to understand the problem, these two approaches should be compared to each other.
@@ -76,5 +78,3 @@ Therefore our objectives should be the following:
 * To encourage every organization, commercial or not, to share their knowledge
 * To let all creators, regardless of their motivation, to contribute to open source / global knowledge
 * And to make all types of intellectual properties to be accessible by all
-
-[2. Causes](https://github.com/forCrowd/WealthFramework/wiki/Sustain-2018-.-2%3A-Causes)
