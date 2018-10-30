@@ -1,3 +1,5 @@
+[[_Internal]]
+
 # Solution
 
 It seems like the bottleneck in our system is the consumers and their transactions. They are shaping the picture without truly knowing their options.
