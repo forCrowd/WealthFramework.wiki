@@ -1,0 +1,67 @@
+[[_Internal]]
+
+# Sustain Summit 2008 Notes
+
+## Questions
+* If a commercial software company wants to start using open source license for their products, should they be sacrificing their income?
+* Similarly, if a software developer wants to work for an open source project full-time, should she/he be accepting a lower salary compare to market average?
+* If the answers are "yes", how do we expect from organizations to follow open source example?
+* Or, how do we expect from open source organizations to hire best minds and talents?
+* Similarly, why can't we fork Facebook, Google or Twitter, why can’t we learn from their knowledge? If open source is "better", why most companies don't share their knowledge with us, or each other? What is stopping us / them?
+* In other words, why are the best interests of the organizations and the society are not aligned? And can we align them?
+
+## Problem
+
+Commercial / proprietary license approach
+* Limits the rights and the accessibility to knowledge
+* Sets a price tag for the product and "extracts the value from the market"
+* If they are successful, it captures a high profit income
+
+Open source license approach
+* Maximizes the rights and the accessibility to knowledge
+* As a part of the accessibility, there is no price tag (price is 0) and "expects the value from the market"
+* Even if they are successful, it captures a very limited income
+
+Gratipay: [Open Source Captures 0.02% of the Value it Creates](https://gratipay.news/open-source-captures-almost-none-of-the-value-it-creates-9015eb7e293e)
+
+Can we create a hybrid system, that allows us to "maximize the accessibility to knowledge" and "captures a value that is equivalent to proprietary"?
+
+## Revisiting the benefits
+* Enterprise level benefits: https://opensource.com/article/17/8/enterprise-open-source-advantages
+* Organizations / society / global level benefits
+  * Investment overlaps: We keep reinventing the wheel
+  * Lawsuits
+  * Scope: Not just software but all IP - e.g. [Open Source Ecology](https://www.opensourceecology.org/gvcs/)
+  * What are the estimated sizes investment overlaps and lawsuit costs in software, automotive, architectural, pharmaceutical industries?
+  * How much time and money could we save if we can increase the share of open source by %1, %10, %20 etc.?
+
+## Revisiting the Objectives
+* Not only to support existing open source projects / initiatives, but
+* To make open source approach the default option in the market
+* To encourage every organization, commercial or not, to share their knowledge
+* To let all creators, regardless of their motivation, to contribute to open source / global knowledge
+* And to make all types of intellectual properties to be accessible by all
+
+## Causes: The burden of the consumer
+* How do we create this picture? Bottleneck seems to be the consumers / transactions / purchases
+  * Domain knowledge
+    * How many individuals and organizations make a software related purchase globally?
+    * And how many of them knows what an open source license is?
+  * Investment mentality: We should not take it granted but actively support
+  * Cost per consumer
+    * What are the initial and running costs of this initiative?
+    * How many users they have, or simply what is my share in it?
+    * Should I support them one time or in a recurring method?
+  * Free-rider problem
+* Conclusion: Marketing fills the gap
+
+## Solution
+* Introducing a tax for all software / intellectual property transactions
+* Building a system for license ratings, calculating the tax returns / subsidies
+  * Same product, two versions - 90, 90, 20 - 75% -> 15, 25% 5
+  * Acts as a filtering / correction system
+  * Creates incentive for organizations and achieves market transformation
+
+e.g. [Tax incentives for electric vehicles in the EU](https://www.acea.be/publications/article/overview-of-incentives-for-buying-electric-vehicles)
+
+## Roadmap
