@@ -9,5 +9,3 @@ My logic was simple; If companies that I worked for could get an income through 
 However, in reality, this wasn't seem to be the case.
 
 Since then I'm interested in this topic, and wanted write down about my findings before [Sustain Summit 2018](https://sustainoss.org/) event.
-
-[1. Problem](https://github.com/forCrowd/WealthFramework/wiki/Sustain-2018-.-1%3A-Problem)
