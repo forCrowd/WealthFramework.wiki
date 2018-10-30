@@ -1,3 +1,5 @@
+[[_Internal]]
+
 # Causes
 
 What we know so far, is that even though open source is a better alternative, when it comes to capturing the values, the ratio is about %1 vs. %99.
@@ -53,5 +55,3 @@ And again, at least majority of the consumers should be **constantly** taking th
 Due to these difficulties, it almost becomes impossible for consumers to fulfill this "resource allocation" responsibility.
 
 Consumers don't have time and energy to deal with these details, so we start making our purchases by looking at brands, packages and colors, and **Marketing** starts filling the gap.
-
-[3. Solution](https://github.com/forCrowd/WealthFramework/wiki/Sustain-2018-.-3%3A-Solution)
