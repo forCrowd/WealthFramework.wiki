@@ -3,12 +3,13 @@
 # Sustain Summit 2008 Notes
 
 ## Questions
+* What is our bar for "financially sustainable", at what level can we say "open source is now sustainable"?
 * If a commercial software company wants to start using open source license for their products, should they be sacrificing their income?
 * Similarly, if a software developer wants to work for an open source project full-time, should she/he be accepting a lower salary compare to market average?
 * If the answers are "yes", how do we expect from organizations to follow open source example?
 * Or, how do we expect from open source organizations to hire best minds and talents?
-* Similarly, why can't we fork Facebook, Google or Twitter, why can’t we learn from their knowledge? If open source is "better", why most companies don't share their knowledge with us, or each other? What is stopping us / them?
-* In other words, why are the best interests of the organizations and the society are not aligned? And can we align them?
+* Similarly, why can't we fork Facebook, Google or Twitter, why can’t we learn from their knowledge? If open source is "better", why most companies don't share their knowledge with us, or each other? What are the obstacles?
+* In other words, what do we have to do to align the best interests of the organizations and the society?
 
 ## Problem
 
